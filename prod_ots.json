@@ -117030,12 +117030,17 @@
       "color": "AVENA",
       "created_at": "2026-10-20",
       "created_by": "Jefa de Producción",
-      "estado": "PENDIENTE_CORTAR",
+      "estado": "CORTE_POR_ALISTAR",
       "fecha_ot": "2026-08-25",
       "historial": [
         {
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → PENDIENTE_CORTAR. Motivo: por corte",
           "fecha": "2026-10-20T19:47:49.098Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "fecha": "2026-11-30T22:26:41.439Z",
+          "accion": "Estado cambiado (todas las tallas): PENDIENTE_CORTAR → CORTE_POR_ALISTAR. Motivo: en insumos",
           "user": "Jefa de Producción"
         }
       ],
@@ -117049,7 +117054,8 @@
       "talla": "T8",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 5000
+      "valor_mo": 5000,
+      "fecha_corte": "2026-11-30"
     },
     {
       "cantidad": 12,
@@ -117057,12 +117063,17 @@
       "color": "AVENA",
       "created_at": "2026-10-20",
       "created_by": "Jefa de Producción",
-      "estado": "PENDIENTE_CORTAR",
+      "estado": "CORTE_POR_ALISTAR",
       "fecha_ot": "2026-08-25",
       "historial": [
         {
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → PENDIENTE_CORTAR. Motivo: por corte",
           "fecha": "2026-10-20T19:47:49.098Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "fecha": "2026-11-30T22:26:41.439Z",
+          "accion": "Estado cambiado (todas las tallas): PENDIENTE_CORTAR → CORTE_POR_ALISTAR. Motivo: en insumos",
           "user": "Jefa de Producción"
         }
       ],
@@ -117076,7 +117087,8 @@
       "talla": "T10",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 5000
+      "valor_mo": 5000,
+      "fecha_corte": "2026-11-30"
     },
     {
       "cantidad": 12,
@@ -117084,12 +117096,17 @@
       "color": "AVENA",
       "created_at": "2026-10-20",
       "created_by": "Jefa de Producción",
-      "estado": "PENDIENTE_CORTAR",
+      "estado": "CORTE_POR_ALISTAR",
       "fecha_ot": "2026-08-25",
       "historial": [
         {
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → PENDIENTE_CORTAR. Motivo: por corte",
           "fecha": "2026-10-20T19:47:49.098Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "fecha": "2026-11-30T22:26:41.439Z",
+          "accion": "Estado cambiado (todas las tallas): PENDIENTE_CORTAR → CORTE_POR_ALISTAR. Motivo: en insumos",
           "user": "Jefa de Producción"
         }
       ],
@@ -117103,7 +117120,8 @@
       "talla": "T12",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 5000
+      "valor_mo": 5000,
+      "fecha_corte": "2026-11-30"
     },
     {
       "cantidad": 16,
@@ -117111,12 +117129,17 @@
       "color": "AVENA",
       "created_at": "2026-10-20",
       "created_by": "Jefa de Producción",
-      "estado": "PENDIENTE_CORTAR",
+      "estado": "CORTE_POR_ALISTAR",
       "fecha_ot": "2026-08-25",
       "historial": [
         {
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → PENDIENTE_CORTAR. Motivo: por corte",
           "fecha": "2026-10-20T19:47:49.098Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "fecha": "2026-11-30T22:26:41.439Z",
+          "accion": "Estado cambiado (todas las tallas): PENDIENTE_CORTAR → CORTE_POR_ALISTAR. Motivo: en insumos",
           "user": "Jefa de Producción"
         }
       ],
@@ -117130,7 +117153,8 @@
       "talla": "T14",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 5000
+      "valor_mo": 5000,
+      "fecha_corte": "2026-11-30"
     },
     {
       "cantidad": 16,
@@ -117138,12 +117162,17 @@
       "color": "AVENA",
       "created_at": "2026-10-20",
       "created_by": "Jefa de Producción",
-      "estado": "PENDIENTE_CORTAR",
+      "estado": "CORTE_POR_ALISTAR",
       "fecha_ot": "2026-08-25",
       "historial": [
         {
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → PENDIENTE_CORTAR. Motivo: por corte",
           "fecha": "2026-10-20T19:47:49.098Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "fecha": "2026-11-30T22:26:41.439Z",
+          "accion": "Estado cambiado (todas las tallas): PENDIENTE_CORTAR → CORTE_POR_ALISTAR. Motivo: en insumos",
           "user": "Jefa de Producción"
         }
       ],
@@ -117157,7 +117186,8 @@
       "talla": "T16",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 5000
+      "valor_mo": 5000,
+      "fecha_corte": "2026-11-30"
     },
     {
       "cantidad": 12,
@@ -140491,16 +140521,23 @@
       "fecha_entrega_real": null,
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "estado": "POR_REVISAR",
+      "estado": "CORTE_POR_ALISTAR",
       "nt_corte_satelite": null,
       "nt_ingreso_planta": null,
       "op_effi": null,
       "cumplió_fecha": null,
       "motivo_incumplimiento": "",
       "notas": "",
-      "historial": [],
+      "historial": [
+        {
+          "fecha": "2026-11-30T22:26:41.439Z",
+          "accion": "Estado cambiado (todas las tallas): POR_REVISAR → CORTE_POR_ALISTAR. Motivo: en insumos",
+          "user": "Jefa de Producción"
+        }
+      ],
       "created_at": "2026-11-30",
-      "created_by": "Jefa de Producción"
+      "created_by": "Jefa de Producción",
+      "fecha_corte": "2026-11-30"
     }
   ]
 }
