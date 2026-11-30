@@ -11645,31 +11645,32 @@
     },
     {
       "cantidades": {
-        "AVENA_T10": 12,
-        "AVENA_T12": 12,
-        "AVENA_T14": 16,
-        "AVENA_T16": 16,
-        "AVENA_T8": 12,
-        "CAFE_T10": 12,
-        "CAFE_T12": 12,
-        "CAFE_T14": 15,
-        "CAFE_T16": 15,
-        "CAFE_T8": 12,
+        "GRIS OSCURO_T8": 10,
         "GRIS OSCURO_T10": 10,
         "GRIS OSCURO_T12": 10,
         "GRIS OSCURO_T14": 10,
         "GRIS OSCURO_T16": 10,
-        "GRIS OSCURO_T8": 10,
-        "MARFIL_T10": 12,
-        "MARFIL_T12": 12,
-        "MARFIL_T14": 16,
-        "MARFIL_T16": 16,
-        "MARFIL_T8": 12,
+        "CAFE_T8": 12,
+        "CAFE_T10": 12,
+        "CAFE_T12": 12,
+        "CAFE_T14": 15,
+        "CAFE_T16": 15,
+        "NEGRO_T8": 12,
         "NEGRO_T10": 12,
         "NEGRO_T12": 12,
         "NEGRO_T14": 16,
         "NEGRO_T16": 16,
-        "NEGRO_T8": 12
+        "AVENA_T6": 16,
+        "AVENA_T8": 12,
+        "AVENA_T10": 12,
+        "AVENA_T12": 12,
+        "AVENA_T14": 16,
+        "AVENA_T16": 16,
+        "MARFIL_T8": 12,
+        "MARFIL_T10": 12,
+        "MARFIL_T12": 12,
+        "MARFIL_T14": 16,
+        "MARFIL_T16": 16
       },
       "categoria": "PANTALONES",
       "colores": [
@@ -11720,34 +11721,10 @@
       "receta_id": "rec_pantalon_chicago_1179",
       "referencias": [
         {
-          "cantidades": {
-            "AVENA_T10": 12,
-            "AVENA_T12": 12,
-            "AVENA_T14": 16,
-            "AVENA_T16": 16,
-            "AVENA_T8": 12,
-            "CAFE_T10": 12,
-            "CAFE_T12": 12,
-            "CAFE_T14": 15,
-            "CAFE_T16": 15,
-            "CAFE_T8": 12,
-            "GRIS OSCURO_T10": 10,
-            "GRIS OSCURO_T12": 10,
-            "GRIS OSCURO_T14": 10,
-            "GRIS OSCURO_T16": 10,
-            "GRIS OSCURO_T8": 10,
-            "MARFIL_T10": 12,
-            "MARFIL_T12": 12,
-            "MARFIL_T14": 16,
-            "MARFIL_T16": 16,
-            "MARFIL_T8": 12,
-            "NEGRO_T10": 12,
-            "NEGRO_T12": 12,
-            "NEGRO_T14": 16,
-            "NEGRO_T16": 16,
-            "NEGRO_T8": 12
-          },
+          "nombre": "PANTALON CHICAGO",
+          "ref": "1179",
           "cat": "PANTALONES",
+          "vmo": 5000,
           "colores": [
             "GRIS OSCURO",
             "CAFE",
@@ -11755,17 +11732,43 @@
             "AVENA",
             "MARFIL"
           ],
-          "maquilador_id": "",
-          "nombre": "PANTALON CHICAGO",
-          "ref": "1179",
           "tallas": [
+            "T6",
             "T8",
             "T10",
             "T12",
             "T14",
             "T16"
           ],
-          "vmo": 5000
+          "cantidades": {
+            "GRIS OSCURO_T8": 10,
+            "GRIS OSCURO_T10": 10,
+            "GRIS OSCURO_T12": 10,
+            "GRIS OSCURO_T14": 10,
+            "GRIS OSCURO_T16": 10,
+            "CAFE_T8": 12,
+            "CAFE_T10": 12,
+            "CAFE_T12": 12,
+            "CAFE_T14": 15,
+            "CAFE_T16": 15,
+            "NEGRO_T8": 12,
+            "NEGRO_T10": 12,
+            "NEGRO_T12": 12,
+            "NEGRO_T14": 16,
+            "NEGRO_T16": 16,
+            "AVENA_T6": 16,
+            "AVENA_T8": 12,
+            "AVENA_T10": 12,
+            "AVENA_T12": 12,
+            "AVENA_T14": 16,
+            "AVENA_T16": 16,
+            "MARFIL_T8": 12,
+            "MARFIL_T10": 12,
+            "MARFIL_T12": 12,
+            "MARFIL_T14": 16,
+            "MARFIL_T16": 16
+          },
+          "maquilador_id": ""
         }
       ],
       "subg_estados": {
@@ -11776,6 +11779,7 @@
         "OP-2026-202||NEGRO": "ALISTAMIENTO"
       },
       "tallas": [
+        "T6",
         "T8",
         "T10",
         "T12",
@@ -11801,7 +11805,9 @@
           "solicitud_id": "id_1794666021289_3vj7uejj0"
         }
       ],
-      "updated_at": "2026-10-20"
+      "updated_at": "2026-11-30",
+      "diseno_origen_id": null,
+      "diseno_origen_nombre": null
     },
     {
       "cantidades": {
