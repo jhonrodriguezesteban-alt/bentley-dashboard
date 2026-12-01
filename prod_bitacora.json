@@ -46847,20 +46847,36 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "AVENA",
+      "estado_anterior": "CORTE_POR_ALISTAR",
+      "estado_nuevo": "CORTE_POR_ALISTAR",
       "id": "evt_1796077601442_njs9y",
-      "ts": 1796077601442,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "en insumos",
       "op_id": "OP-2026-202",
       "op_nombre": "PANTALON CHICAGO",
       "referencia": "PANTALON CHICAGO",
-      "color": "AVENA",
       "talla": "todas las tallas",
-      "estado_anterior": "CORTE_POR_ALISTAR",
-      "estado_nuevo": "CORTE_POR_ALISTAR",
-      "bulk": true,
+      "tipo": "estado_ot",
+      "ts": 1796077601442,
       "uds": 84,
-      "motivo": "en insumos"
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1796157879746_yguod",
+      "ts": 1796157879746,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-193",
+      "op_nombre": "CHALECO PUFFY",
+      "referencia": "CHALECO PUFFY",
+      "color": "CAFE",
+      "talla": "todas las tallas",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
+      "bulk": true,
+      "uds": 76,
+      "motivo": "EN TALLER"
     }
   ]
 }
