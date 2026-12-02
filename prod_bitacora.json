@@ -46904,20 +46904,29 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "BEIGE",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
       "id": "evt_1796220544900_evosp",
-      "ts": 1796220544900,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "EN TALLER",
       "op_id": "OP-2026-076",
       "op_nombre": "CHALECO PUFFY",
       "referencia": "CHALECO PUFFY",
-      "color": "BEIGE",
       "talla": "todas las tallas",
-      "estado_anterior": "EN_CONFECCION",
-      "estado_nuevo": "EN_CONFECCION",
-      "bulk": true,
+      "tipo": "estado_ot",
+      "ts": 1796220544900,
       "uds": 112,
-      "motivo": "EN TALLER"
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1796220658973_1222u",
+      "ts": 1796220658973,
+      "user": "Jefa de Producción",
+      "tipo": "satelite_crear",
+      "nombre": "DANIEL ZABALETA",
+      "personas": 3,
+      "capacidad": 0
     }
   ]
 }
