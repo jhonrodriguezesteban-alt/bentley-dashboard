@@ -9287,7 +9287,7 @@
         "OP-2026-120||AZUL OSCURO": "EN_CONFECCION",
         "OP-2026-120||NEGRO": "EN_CONFECCION",
         "OP-2026-120||ROSA": "EN_CONFECCION",
-        "OP-2026-120||VERDE MILITAR": "EN_CONFECCION"
+        "OP-2026-120||VERDE MILITAR": "ALISTAMIENTO"
       },
       "tallas": [
         "T4",
@@ -10581,14 +10581,14 @@
         "CAFE"
       ],
       "consumibles_check": {
+        "rec_chaleco_puffy_1150__c35_21||CAFE": true,
         "rec_chaleco_puffy_1150__c35_21||VERDE MILITAR": true,
         "rec_chaleco_puffy_1150__c35_23": true,
         "rec_chaleco_puffy_1150__c35_26": true,
         "rec_chaleco_puffy_1150__c35_27": true,
         "rec_chaleco_puffy_1150__c35_28": true,
         "rec_chaleco_puffy_1150__c35_29": true,
-        "rec_chaleco_puffy_1150__c35_31": true,
-        "rec_chaleco_puffy_1150__c35_21||CAFE": true
+        "rec_chaleco_puffy_1150__c35_31": true
       },
       "consumibles_desagregado": {
         "rec_chaleco_puffy_1150__c35_21": true
@@ -11645,32 +11645,32 @@
     },
     {
       "cantidades": {
-        "GRIS OSCURO_T8": 10,
-        "GRIS OSCURO_T10": 10,
-        "GRIS OSCURO_T12": 10,
-        "GRIS OSCURO_T14": 10,
-        "GRIS OSCURO_T16": 10,
-        "CAFE_T8": 12,
-        "CAFE_T10": 12,
-        "CAFE_T12": 12,
-        "CAFE_T14": 15,
-        "CAFE_T16": 15,
-        "NEGRO_T8": 12,
-        "NEGRO_T10": 12,
-        "NEGRO_T12": 12,
-        "NEGRO_T14": 16,
-        "NEGRO_T16": 16,
-        "AVENA_T6": 16,
-        "AVENA_T8": 12,
         "AVENA_T10": 12,
         "AVENA_T12": 12,
         "AVENA_T14": 16,
         "AVENA_T16": 16,
-        "MARFIL_T8": 12,
+        "AVENA_T6": 16,
+        "AVENA_T8": 12,
+        "CAFE_T10": 12,
+        "CAFE_T12": 12,
+        "CAFE_T14": 15,
+        "CAFE_T16": 15,
+        "CAFE_T8": 12,
+        "GRIS OSCURO_T10": 10,
+        "GRIS OSCURO_T12": 10,
+        "GRIS OSCURO_T14": 10,
+        "GRIS OSCURO_T16": 10,
+        "GRIS OSCURO_T8": 10,
         "MARFIL_T10": 12,
         "MARFIL_T12": 12,
         "MARFIL_T14": 16,
-        "MARFIL_T16": 16
+        "MARFIL_T16": 16,
+        "MARFIL_T8": 12,
+        "NEGRO_T10": 12,
+        "NEGRO_T12": 12,
+        "NEGRO_T14": 16,
+        "NEGRO_T16": 16,
+        "NEGRO_T8": 12
       },
       "categoria": "PANTALONES",
       "colores": [
@@ -11721,10 +11721,35 @@
       "receta_id": "rec_pantalon_chicago_1179",
       "referencias": [
         {
-          "nombre": "PANTALON CHICAGO",
-          "ref": "1179",
+          "cantidades": {
+            "AVENA_T10": 12,
+            "AVENA_T12": 12,
+            "AVENA_T14": 16,
+            "AVENA_T16": 16,
+            "AVENA_T6": 16,
+            "AVENA_T8": 12,
+            "CAFE_T10": 12,
+            "CAFE_T12": 12,
+            "CAFE_T14": 15,
+            "CAFE_T16": 15,
+            "CAFE_T8": 12,
+            "GRIS OSCURO_T10": 10,
+            "GRIS OSCURO_T12": 10,
+            "GRIS OSCURO_T14": 10,
+            "GRIS OSCURO_T16": 10,
+            "GRIS OSCURO_T8": 10,
+            "MARFIL_T10": 12,
+            "MARFIL_T12": 12,
+            "MARFIL_T14": 16,
+            "MARFIL_T16": 16,
+            "MARFIL_T8": 12,
+            "NEGRO_T10": 12,
+            "NEGRO_T12": 12,
+            "NEGRO_T14": 16,
+            "NEGRO_T16": 16,
+            "NEGRO_T8": 12
+          },
           "cat": "PANTALONES",
-          "vmo": 5000,
           "colores": [
             "GRIS OSCURO",
             "CAFE",
@@ -11732,6 +11757,9 @@
             "AVENA",
             "MARFIL"
           ],
+          "maquilador_id": "",
+          "nombre": "PANTALON CHICAGO",
+          "ref": "1179",
           "tallas": [
             "T6",
             "T8",
@@ -11740,35 +11768,7 @@
             "T14",
             "T16"
           ],
-          "cantidades": {
-            "GRIS OSCURO_T8": 10,
-            "GRIS OSCURO_T10": 10,
-            "GRIS OSCURO_T12": 10,
-            "GRIS OSCURO_T14": 10,
-            "GRIS OSCURO_T16": 10,
-            "CAFE_T8": 12,
-            "CAFE_T10": 12,
-            "CAFE_T12": 12,
-            "CAFE_T14": 15,
-            "CAFE_T16": 15,
-            "NEGRO_T8": 12,
-            "NEGRO_T10": 12,
-            "NEGRO_T12": 12,
-            "NEGRO_T14": 16,
-            "NEGRO_T16": 16,
-            "AVENA_T6": 16,
-            "AVENA_T8": 12,
-            "AVENA_T10": 12,
-            "AVENA_T12": 12,
-            "AVENA_T14": 16,
-            "AVENA_T16": 16,
-            "MARFIL_T8": 12,
-            "MARFIL_T10": 12,
-            "MARFIL_T12": 12,
-            "MARFIL_T14": 16,
-            "MARFIL_T16": 16
-          },
-          "maquilador_id": ""
+          "vmo": 5000
         }
       ],
       "subg_estados": {
@@ -11805,9 +11805,7 @@
           "solicitud_id": "id_1794666021289_3vj7uejj0"
         }
       ],
-      "updated_at": "2026-11-30",
-      "diseno_origen_id": null,
-      "diseno_origen_nombre": null
+      "updated_at": "2026-11-30"
     },
     {
       "cantidades": {
@@ -17113,6 +17111,7 @@
         "AZUL OSCURO"
       ],
       "consumibles_check": {
+        "rec_conjunto_chilly_1153__c51_21": true,
         "rec_conjunto_chilly_1153__c51_22": true,
         "rec_conjunto_chilly_1153__c51_23": true,
         "rec_conjunto_chilly_1153__c51_24": true,
@@ -17121,8 +17120,7 @@
         "rec_conjunto_chilly_1153__c51_27": true,
         "rec_conjunto_chilly_1153__c51_28": true,
         "rec_conjunto_chilly_1153__c51_31": true,
-        "rec_conjunto_chilly_1153__c51_32": true,
-        "rec_conjunto_chilly_1153__c51_21": true
+        "rec_conjunto_chilly_1153__c51_32": true
       },
       "cortador": "Corte Carbajal",
       "corte_ok_color": {
