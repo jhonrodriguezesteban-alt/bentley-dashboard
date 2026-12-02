@@ -46879,20 +46879,29 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "VERDE MILITAR",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
       "id": "evt_1796157930229_8kixe",
-      "ts": 1796157930229,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "EN TALLER",
       "op_id": "OP-2026-193",
       "op_nombre": "CHALECO PUFFY",
       "referencia": "CHALECO PUFFY",
-      "color": "VERDE MILITAR",
       "talla": "todas las tallas",
-      "estado_anterior": "EN_CONFECCION",
-      "estado_nuevo": "EN_CONFECCION",
-      "bulk": true,
+      "tipo": "estado_ot",
+      "ts": 1796157930229,
       "uds": 100,
-      "motivo": "EN TALLER"
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1796220520137_2z27b",
+      "ts": 1796220520137,
+      "user": "Jefa de Producción",
+      "tipo": "satelite_crear",
+      "nombre": "ANGELICA VALDERRAMA",
+      "personas": 2,
+      "capacidad": 0
     }
   ]
 }
