@@ -47034,20 +47034,36 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "SILLY GOOSE - AZUL OSCURO",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
       "id": "evt_1796309363780_wwajz",
+      "motivo": "EN TALLER",
+      "op_id": "OP-2026-242",
+      "op_nombre": "RANGLAND SOFT",
+      "referencia": "RANGLAND SOFT",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
       "ts": 1796309363780,
-      "user": "Jefa de Producción",
+      "uds": 100,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1796311420916_1snem",
+      "ts": 1796311420916,
+      "user": "Carolina Telles",
       "tipo": "estado_ot",
       "op_id": "OP-2026-242",
       "op_nombre": "RANGLAND SOFT",
       "referencia": "RANGLAND SOFT",
-      "color": "SILLY GOOSE - AZUL OSCURO",
+      "color": "NEGRO- NASHVILLE (LETRA ROJA)",
       "talla": "todas las tallas",
-      "estado_anterior": "EN_CONFECCION",
-      "estado_nuevo": "EN_CONFECCION",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "bulk": true,
       "uds": 100,
-      "motivo": "EN TALLER"
+      "motivo": "ENTREGADO"
     }
   ]
 }
