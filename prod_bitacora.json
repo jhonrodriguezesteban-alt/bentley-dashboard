@@ -47594,52 +47594,63 @@
       "user": "Jefa de Producción"
     },
     {
-      "id": "evt_1796319191224_s9w6n",
-      "ts": 1796319191224,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
-      "op_id": "OP-2026-073",
-      "op_nombre": "BLUSA JEN",
-      "referencia": "BLUSA JEN",
+      "bulk": true,
       "color": "CAFE",
-      "talla": "todas las tallas",
       "estado_anterior": "EN_CONFECCION",
       "estado_nuevo": "EN_CONFECCION",
-      "bulk": true,
-      "uds": 100,
-      "motivo": "EN TALLER"
-    },
-    {
-      "id": "evt_1796319212078_miupw",
-      "ts": 1796319212078,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "id": "evt_1796319191224_s9w6n",
+      "motivo": "EN TALLER",
       "op_id": "OP-2026-073",
       "op_nombre": "BLUSA JEN",
       "referencia": "BLUSA JEN",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1796319191224,
+      "uds": 100,
+      "user": "Jefa de Producción"
+    },
+    {
+      "bulk": true,
       "color": "NEGRO",
-      "talla": "todas las tallas",
       "estado_anterior": "EN_CONFECCION",
       "estado_nuevo": "EN_CONFECCION",
-      "bulk": true,
-      "uds": 99,
-      "motivo": "EN TALLER"
-    },
-    {
-      "id": "evt_1796319228908_fncne",
-      "ts": 1796319228908,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "id": "evt_1796319212078_miupw",
+      "motivo": "EN TALLER",
       "op_id": "OP-2026-073",
       "op_nombre": "BLUSA JEN",
       "referencia": "BLUSA JEN",
-      "color": "TAUPE",
       "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1796319212078,
+      "uds": 99,
+      "user": "Jefa de Producción"
+    },
+    {
+      "bulk": true,
+      "color": "TAUPE",
       "estado_anterior": "EN_CONFECCION",
       "estado_nuevo": "EN_CONFECCION",
-      "bulk": true,
+      "id": "evt_1796319228908_fncne",
+      "motivo": "EN TALLER",
+      "op_id": "OP-2026-073",
+      "op_nombre": "BLUSA JEN",
+      "referencia": "BLUSA JEN",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1796319228908,
       "uds": 100,
-      "motivo": "EN TALLER"
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1796319885659_522tt",
+      "ts": 1796319885659,
+      "user": "Jefa de Producción",
+      "tipo": "editar_op_refs",
+      "op_id": "OP-2026-213",
+      "nombre": "VESTIDO KIKI",
+      "categoria": "VESTIDOS",
+      "colores": 6,
+      "refs": 1
     }
   ]
 }
