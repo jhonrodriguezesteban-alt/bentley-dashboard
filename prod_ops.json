@@ -173,14 +173,14 @@
       "cortador": "CARVAJAL",
       "created_at": "2026-01-21",
       "created_by": "migrado_matriz",
-      "estado_op": "COMPLETADO",
+      "estado_op": "PAGO_PENDIENTE",
       "fecha_op": "2026-01-21",
       "id": "OP-0005",
       "migrado": true,
       "nombre_producto": "CAMICHAQUETA SAN POLO HOMBRE",
       "numero": 5,
       "subg_estados": {
-        "OP-0005||ROJO": "ARCHIVADO"
+        "OP-0005||ROJO": "PAGO_PENDIENTE"
       },
       "tallas": [
         "M",
@@ -1052,11 +1052,11 @@
         }
       ],
       "subg_estados": {
-        "OP-0021||BEIGE": "CORTE_POR_ALISTAR",
-        "OP-0021||GRIS": "CORTE_POR_ALISTAR",
-        "OP-0021||NEGRO": "CORTE_POR_ALISTAR",
-        "OP-0021||ROSA": "CORTE_POR_ALISTAR",
-        "OP-0021||TAUPE": "CORTE_POR_ALISTAR"
+        "OP-0021||BEIGE": "EN_CONFECCION",
+        "OP-0021||GRIS": "EN_CONFECCION",
+        "OP-0021||NEGRO": "EN_CONFECCION",
+        "OP-0021||ROSA": "EN_CONFECCION",
+        "OP-0021||TAUPE": "EN_CONFECCION"
       },
       "tallas": [
         "T6",
@@ -7812,8 +7812,8 @@
         }
       ],
       "subg_estados": {
-        "OP-2026-106||BEIGE": "CORTE_POR_ALISTAR",
-        "OP-2026-106||NEGRO": "CORTE_POR_ALISTAR"
+        "OP-2026-106||BEIGE": "EN_CONFECCION",
+        "OP-2026-106||NEGRO": "EN_CONFECCION"
       },
       "tallas": [
         "T4",
@@ -13204,9 +13204,9 @@
         "OP-2026-213||BEIGE": "EN_CONFECCION",
         "OP-2026-213||CAFE": "EN_CONFECCION",
         "OP-2026-213||GRIS JASPED": "EN_CONFECCION",
-        "OP-2026-213||NEGRO": "CORTE_POR_ALISTAR",
-        "OP-2026-213||ROSA": "CORTE_POR_ALISTAR",
-        "OP-2026-213||TAUPE": "CORTE_POR_ALISTAR",
+        "OP-2026-213||NEGRO": "EN_CONFECCION",
+        "OP-2026-213||ROSA": "EN_CONFECCION",
+        "OP-2026-213||TAUPE": "EN_CONFECCION",
         "OP-2026-213||VINOTINTO": "POR_REVISAR"
       },
       "tallas": [
