@@ -47450,19 +47450,35 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "TAUPE",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
       "id": "evt_1796317565753_kq6lx",
-      "ts": 1796317565753,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "EN TALLER",
       "op_id": "OP-2026-213",
       "op_nombre": "VESTIDO KIKI",
       "referencia": "VESTIDO KIKI",
-      "color": "TAUPE",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1796317565753,
+      "uds": 80,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1796317637970_duvmq",
+      "ts": 1796317637970,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-106",
+      "op_nombre": "VESTIDO NAPOLES",
+      "referencia": "VESTIDO NAPOLES",
+      "color": "BEIGE",
       "talla": "todas las tallas",
       "estado_anterior": "EN_CONFECCION",
       "estado_nuevo": "EN_CONFECCION",
       "bulk": true,
-      "uds": 80,
+      "uds": 110,
       "motivo": "EN TALLER"
     }
   ]
