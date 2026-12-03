@@ -47642,15 +47642,31 @@
       "user": "Jefa de Producción"
     },
     {
-      "id": "evt_1796319885659_522tt",
-      "ts": 1796319885659,
-      "user": "Jefa de Producción",
-      "tipo": "editar_op_refs",
-      "op_id": "OP-2026-213",
-      "nombre": "VESTIDO KIKI",
       "categoria": "VESTIDOS",
       "colores": 6,
-      "refs": 1
+      "id": "evt_1796319885659_522tt",
+      "nombre": "VESTIDO KIKI",
+      "op_id": "OP-2026-213",
+      "refs": 1,
+      "tipo": "editar_op_refs",
+      "ts": 1796319885659,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1796325767526_ovmwl",
+      "ts": 1796325767526,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-201",
+      "op_nombre": "SET BOMBER CORTA",
+      "referencia": "SET BOMBER CORTA",
+      "color": "VINOTINTO",
+      "talla": "todas las tallas",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
+      "bulk": true,
+      "uds": 80,
+      "motivo": "EN TALLER"
     }
   ]
 }
