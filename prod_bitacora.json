@@ -47322,20 +47322,36 @@
       "user": "Carolina Telles"
     },
     {
+      "bulk": true,
+      "color": "BEIGE",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1796314270770_wpi9b",
-      "ts": 1796314270770,
-      "user": "Carolina Telles",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-121",
       "op_nombre": "ABRIGO FROZEN",
       "referencia": "ABRIGO FROZEN",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1796314270770,
+      "uds": 96,
+      "user": "Carolina Telles"
+    },
+    {
+      "id": "evt_1796317310428_cf63f",
+      "ts": 1796317310428,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-213",
+      "op_nombre": "VESTIDO KIKI",
+      "referencia": "VESTIDO KIKI",
       "color": "BEIGE",
       "talla": "todas las tallas",
-      "estado_anterior": "ENTREGADO",
-      "estado_nuevo": "ENTREGADO",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
       "bulk": true,
-      "uds": 96,
-      "motivo": "ENTREGADO"
+      "uds": 80,
+      "motivo": "EN TALLER"
     }
   ]
 }
