@@ -47817,20 +47817,36 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "ROSA",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1796396930310_9yjip",
-      "ts": 1796396930310,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-194",
       "op_nombre": "HOODIE RANGLAND PAÑO ALGODON ABIERTO",
       "referencia": "HOODIE RANGLAND PAÑO ALGODON ABIERTO",
-      "color": "ROSA",
       "talla": "todas las tallas",
-      "estado_anterior": "ENTREGADO",
-      "estado_nuevo": "ENTREGADO",
-      "bulk": true,
+      "tipo": "estado_ot",
+      "ts": 1796396930310,
       "uds": 108,
-      "motivo": "ENTREGADO"
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1796401718073_sv24b",
+      "ts": 1796401718073,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-240",
+      "op_nombre": "CONJUNTO CHILLY",
+      "referencia": "CONJUNTO CHILLY",
+      "color": "AZUL OSCURO",
+      "talla": "todas las tallas",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
+      "bulk": true,
+      "uds": 75,
+      "motivo": "EN TALLER"
     }
   ]
 }
