@@ -47833,19 +47833,35 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "AZUL OSCURO",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
       "id": "evt_1796401718073_sv24b",
-      "ts": 1796401718073,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "EN TALLER",
       "op_id": "OP-2026-240",
       "op_nombre": "CONJUNTO CHILLY",
       "referencia": "CONJUNTO CHILLY",
-      "color": "AZUL OSCURO",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1796401718073,
+      "uds": 75,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1796401752357_4b3y3",
+      "ts": 1796401752357,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-249",
+      "op_nombre": "CONJUNTO DAKOTA",
+      "referencia": "CONJUNTO DAKOTA",
+      "color": "NEGRO",
       "talla": "todas las tallas",
       "estado_anterior": "EN_CONFECCION",
       "estado_nuevo": "EN_CONFECCION",
       "bulk": true,
-      "uds": 75,
+      "uds": 96,
       "motivo": "EN TALLER"
     }
   ]
