@@ -10882,8 +10882,8 @@
       ],
       "trazos_color_solicitado": {
         "AZUL BEBE": true,
-        "ROSA": true,
-        "CAFE": true
+        "CAFE": true,
+        "ROSA": true
       },
       "trazos_solicitudes": [
         {
@@ -10892,9 +10892,9 @@
           "solicitud_id": "id_1794666677881_patvzzdnc"
         },
         {
-          "solicitud_id": "id_1796334935149_q4bevjmi9",
           "fecha": "2026-12-03",
-          "lineas": 1
+          "lineas": 1,
+          "solicitud_id": "id_1796334935149_q4bevjmi9"
         }
       ],
       "updated_at": "2026-11-25"
@@ -11349,36 +11349,36 @@
     },
     {
       "cantidades": {
-        "CAFE_T6": 5,
-        "CAFE_T8": 5,
-        "CAFE_T10": 10,
-        "CAFE_T12": 10,
-        "CAFE_T14": 10,
-        "CAFE_T16": 10,
-        "GRIS CLARO_T6": 10,
-        "GRIS CLARO_T8": 10,
-        "GRIS CLARO_T10": 17,
-        "GRIS CLARO_T12": 17,
-        "GRIS CLARO_T14": 17,
-        "GRIS CLARO_T16": 17,
-        "AZUL BEBE_T6": 10,
-        "AZUL BEBE_T8": 10,
         "AZUL BEBE_T10": 18,
         "AZUL BEBE_T12": 18,
         "AZUL BEBE_T14": 18,
         "AZUL BEBE_T16": 18,
-        "NEGRO_T6": 10,
-        "NEGRO_T8": 10,
+        "AZUL BEBE_T6": 10,
+        "AZUL BEBE_T8": 10,
+        "CAFE_T10": 10,
+        "CAFE_T12": 10,
+        "CAFE_T14": 10,
+        "CAFE_T16": 10,
+        "CAFE_T6": 5,
+        "CAFE_T8": 5,
+        "GRIS CLARO_T10": 17,
+        "GRIS CLARO_T12": 17,
+        "GRIS CLARO_T14": 17,
+        "GRIS CLARO_T16": 17,
+        "GRIS CLARO_T6": 10,
+        "GRIS CLARO_T8": 10,
         "NEGRO_T10": 20,
         "NEGRO_T12": 20,
         "NEGRO_T14": 20,
         "NEGRO_T16": 20,
-        "VINOTINTO_T6": 5,
-        "VINOTINTO_T8": 5,
+        "NEGRO_T6": 10,
+        "NEGRO_T8": 10,
         "VINOTINTO_T10": 10,
         "VINOTINTO_T12": 10,
         "VINOTINTO_T14": 10,
-        "VINOTINTO_T16": 10
+        "VINOTINTO_T16": 10,
+        "VINOTINTO_T6": 5,
+        "VINOTINTO_T8": 5
       },
       "categoria": "CONJUNTOS",
       "colores": [
@@ -11426,10 +11426,39 @@
       "receta_nombre": "CONJUNTO HOODIE CAPOTA P.A - REF: 1178",
       "referencias": [
         {
-          "nombre": "CONJUNTO MANCHESTER",
-          "ref": "1178",
+          "cantidades": {
+            "AZUL BEBE_T10": 18,
+            "AZUL BEBE_T12": 18,
+            "AZUL BEBE_T14": 18,
+            "AZUL BEBE_T16": 18,
+            "AZUL BEBE_T6": 10,
+            "AZUL BEBE_T8": 10,
+            "CAFE_T10": 10,
+            "CAFE_T12": 10,
+            "CAFE_T14": 10,
+            "CAFE_T16": 10,
+            "CAFE_T6": 5,
+            "CAFE_T8": 5,
+            "GRIS CLARO_T10": 17,
+            "GRIS CLARO_T12": 17,
+            "GRIS CLARO_T14": 17,
+            "GRIS CLARO_T16": 17,
+            "GRIS CLARO_T6": 10,
+            "GRIS CLARO_T8": 10,
+            "NEGRO_T10": 20,
+            "NEGRO_T12": 20,
+            "NEGRO_T14": 20,
+            "NEGRO_T16": 20,
+            "NEGRO_T6": 10,
+            "NEGRO_T8": 10,
+            "VINOTINTO_T10": 10,
+            "VINOTINTO_T12": 10,
+            "VINOTINTO_T14": 10,
+            "VINOTINTO_T16": 10,
+            "VINOTINTO_T6": 5,
+            "VINOTINTO_T8": 5
+          },
           "cat": "CONJUNTOS",
-          "vmo": 1151,
           "colores": [
             "CAFE",
             "GRIS CLARO",
@@ -11437,6 +11466,9 @@
             "NEGRO",
             "VINOTINTO"
           ],
+          "maquilador_id": "",
+          "nombre": "CONJUNTO MANCHESTER",
+          "ref": "1178",
           "tallas": [
             "T6",
             "T8",
@@ -11445,41 +11477,15 @@
             "T14",
             "T16"
           ],
-          "cantidades": {
-            "CAFE_T6": 5,
-            "CAFE_T8": 5,
-            "CAFE_T10": 10,
-            "CAFE_T12": 10,
-            "CAFE_T14": 10,
-            "CAFE_T16": 10,
-            "GRIS CLARO_T6": 10,
-            "GRIS CLARO_T8": 10,
-            "GRIS CLARO_T10": 17,
-            "GRIS CLARO_T12": 17,
-            "GRIS CLARO_T14": 17,
-            "GRIS CLARO_T16": 17,
-            "AZUL BEBE_T6": 10,
-            "AZUL BEBE_T8": 10,
-            "AZUL BEBE_T10": 18,
-            "AZUL BEBE_T12": 18,
-            "AZUL BEBE_T14": 18,
-            "AZUL BEBE_T16": 18,
-            "NEGRO_T6": 10,
-            "NEGRO_T8": 10,
-            "NEGRO_T10": 20,
-            "NEGRO_T12": 20,
-            "NEGRO_T14": 20,
-            "NEGRO_T16": 20,
-            "VINOTINTO_T6": 5,
-            "VINOTINTO_T8": 5,
-            "VINOTINTO_T10": 10,
-            "VINOTINTO_T12": 10,
-            "VINOTINTO_T14": 10,
-            "VINOTINTO_T16": 10
-          },
-          "maquilador_id": ""
+          "vmo": 1151
         }
       ],
+      "subg_estados": {
+        "OP-2026-199||AZUL BEBE": "CORTE_POR_ALISTAR",
+        "OP-2026-199||CAFE": "CORTE_POR_ALISTAR",
+        "OP-2026-199||GRIS CLARO": "CORTE_POR_ALISTAR",
+        "OP-2026-199||NEGRO": "CORTE_POR_ALISTAR"
+      },
       "tallas": [
         "T6",
         "T8",
@@ -11501,15 +11507,7 @@
           "solicitud_id": "id_1795618347874_m6zbuu5ty"
         }
       ],
-      "updated_at": "2026-12-03",
-      "diseno_origen_id": null,
-      "diseno_origen_nombre": null,
-      "subg_estados": {
-        "OP-2026-199||AZUL BEBE": "CORTE_POR_ALISTAR",
-        "OP-2026-199||CAFE": "CORTE_POR_ALISTAR",
-        "OP-2026-199||GRIS CLARO": "CORTE_POR_ALISTAR",
-        "OP-2026-199||NEGRO": "CORTE_POR_ALISTAR"
-      }
+      "updated_at": "2026-12-03"
     },
     {
       "cantidades": {
@@ -12534,9 +12532,9 @@
           "solicitud_id": "id_1793735462185_c8o2md6eh"
         },
         {
-          "solicitud_id": "id_1796334834064_sdre2iglb",
           "fecha": "2026-12-03",
-          "lineas": 2
+          "lineas": 2,
+          "solicitud_id": "id_1796334834064_sdre2iglb"
         }
       ]
     },
@@ -13046,42 +13044,42 @@
     },
     {
       "cantidades": {
-        "NEGRO_T6": 8,
-        "NEGRO_T8": 8,
-        "NEGRO_T10": 16,
-        "NEGRO_T12": 16,
-        "NEGRO_T14": 16,
-        "NEGRO_T16": 16,
-        "BEIGE_T6": 8,
-        "BEIGE_T8": 8,
         "BEIGE_T10": 16,
         "BEIGE_T12": 16,
         "BEIGE_T14": 16,
         "BEIGE_T16": 16,
-        "TAUPE_T6": 8,
-        "TAUPE_T8": 8,
-        "TAUPE_T10": 16,
-        "TAUPE_T12": 16,
-        "TAUPE_T14": 16,
-        "TAUPE_T16": 16,
-        "ROSA_T6": 8,
-        "ROSA_T8": 8,
-        "ROSA_T10": 14,
-        "ROSA_T12": 14,
-        "ROSA_T14": 14,
-        "ROSA_T16": 14,
-        "GRIS JASPED_T6": 4,
-        "GRIS JASPED_T8": 4,
+        "BEIGE_T6": 8,
+        "BEIGE_T8": 8,
+        "CAFE_T10": 16,
+        "CAFE_T12": 16,
+        "CAFE_T14": 16,
+        "CAFE_T16": 16,
+        "CAFE_T6": 8,
+        "CAFE_T8": 8,
         "GRIS JASPED_T10": 12,
         "GRIS JASPED_T12": 12,
         "GRIS JASPED_T14": 12,
         "GRIS JASPED_T16": 12,
-        "CAFE_T6": 8,
-        "CAFE_T8": 8,
-        "CAFE_T10": 16,
-        "CAFE_T12": 16,
-        "CAFE_T14": 16,
-        "CAFE_T16": 16
+        "GRIS JASPED_T6": 4,
+        "GRIS JASPED_T8": 4,
+        "NEGRO_T10": 16,
+        "NEGRO_T12": 16,
+        "NEGRO_T14": 16,
+        "NEGRO_T16": 16,
+        "NEGRO_T6": 8,
+        "NEGRO_T8": 8,
+        "ROSA_T10": 14,
+        "ROSA_T12": 14,
+        "ROSA_T14": 14,
+        "ROSA_T16": 14,
+        "ROSA_T6": 8,
+        "ROSA_T8": 8,
+        "TAUPE_T10": 16,
+        "TAUPE_T12": 16,
+        "TAUPE_T14": 16,
+        "TAUPE_T16": 16,
+        "TAUPE_T6": 8,
+        "TAUPE_T8": 8
       },
       "categoria": "VESTIDOS",
       "colores": [
@@ -13145,10 +13143,45 @@
       "numero": 213,
       "referencias": [
         {
-          "nombre": "VESTIDO KIKI",
-          "ref": "",
+          "cantidades": {
+            "BEIGE_T10": 16,
+            "BEIGE_T12": 16,
+            "BEIGE_T14": 16,
+            "BEIGE_T16": 16,
+            "BEIGE_T6": 8,
+            "BEIGE_T8": 8,
+            "CAFE_T10": 16,
+            "CAFE_T12": 16,
+            "CAFE_T14": 16,
+            "CAFE_T16": 16,
+            "CAFE_T6": 8,
+            "CAFE_T8": 8,
+            "GRIS JASPED_T10": 12,
+            "GRIS JASPED_T12": 12,
+            "GRIS JASPED_T14": 12,
+            "GRIS JASPED_T16": 12,
+            "GRIS JASPED_T6": 4,
+            "GRIS JASPED_T8": 4,
+            "NEGRO_T10": 16,
+            "NEGRO_T12": 16,
+            "NEGRO_T14": 16,
+            "NEGRO_T16": 16,
+            "NEGRO_T6": 8,
+            "NEGRO_T8": 8,
+            "ROSA_T10": 14,
+            "ROSA_T12": 14,
+            "ROSA_T14": 14,
+            "ROSA_T16": 14,
+            "ROSA_T6": 8,
+            "ROSA_T8": 8,
+            "TAUPE_T10": 16,
+            "TAUPE_T12": 16,
+            "TAUPE_T14": 16,
+            "TAUPE_T16": 16,
+            "TAUPE_T6": 8,
+            "TAUPE_T8": 8
+          },
           "cat": "VESTIDOS",
-          "vmo": 1151,
           "colores": [
             "NEGRO",
             "BEIGE",
@@ -13157,6 +13190,9 @@
             "GRIS JASPED",
             "CAFE"
           ],
+          "maquilador_id": "",
+          "nombre": "VESTIDO KIKI",
+          "ref": "",
           "tallas": [
             "T6",
             "T8",
@@ -13165,45 +13201,7 @@
             "T14",
             "T16"
           ],
-          "cantidades": {
-            "NEGRO_T6": 8,
-            "NEGRO_T8": 8,
-            "NEGRO_T10": 16,
-            "NEGRO_T12": 16,
-            "NEGRO_T14": 16,
-            "NEGRO_T16": 16,
-            "BEIGE_T6": 8,
-            "BEIGE_T8": 8,
-            "BEIGE_T10": 16,
-            "BEIGE_T12": 16,
-            "BEIGE_T14": 16,
-            "BEIGE_T16": 16,
-            "TAUPE_T6": 8,
-            "TAUPE_T8": 8,
-            "TAUPE_T10": 16,
-            "TAUPE_T12": 16,
-            "TAUPE_T14": 16,
-            "TAUPE_T16": 16,
-            "ROSA_T6": 8,
-            "ROSA_T8": 8,
-            "ROSA_T10": 14,
-            "ROSA_T12": 14,
-            "ROSA_T14": 14,
-            "ROSA_T16": 14,
-            "GRIS JASPED_T6": 4,
-            "GRIS JASPED_T8": 4,
-            "GRIS JASPED_T10": 12,
-            "GRIS JASPED_T12": 12,
-            "GRIS JASPED_T14": 12,
-            "GRIS JASPED_T16": 12,
-            "CAFE_T6": 8,
-            "CAFE_T8": 8,
-            "CAFE_T10": 16,
-            "CAFE_T12": 16,
-            "CAFE_T14": 16,
-            "CAFE_T16": 16
-          },
-          "maquilador_id": ""
+          "vmo": 1151
         }
       ],
       "subg_estados": {
@@ -13237,9 +13235,7 @@
           "solicitud_id": "id_1795123011757_nj1f8kc62"
         }
       ],
-      "updated_at": "2026-12-03",
-      "diseno_origen_id": null,
-      "diseno_origen_nombre": null
+      "updated_at": "2026-12-03"
     },
     {
       "cantidades": {
@@ -15994,7 +15990,7 @@
       "subg_estados": {
         "OP-2026-240||AZUL OSCURO": "CORTE_POR_ALISTAR",
         "OP-2026-240||GRIS OSCURO": "EN_CONFECCION",
-        "OP-2026-240||MARFIL": "CORTE_POR_ALISTAR",
+        "OP-2026-240||MARFIL": "EN_CONFECCION",
         "OP-2026-240||NEGRO": "EN_CONFECCION"
       },
       "tallas": [
@@ -16163,7 +16159,7 @@
       "subg_estados": {
         "OP-2026-241||AZUL BEBE": "PENDIENTE_CORTAR",
         "OP-2026-241||CAFE": "POR_REVISAR",
-        "OP-2026-241||GRIS CLARO": "EN_CONFECCION",
+        "OP-2026-241||GRIS CLARO": "PAGO_PENDIENTE",
         "OP-2026-241||GRIS OSCURO": "POR_REVISAR",
         "OP-2026-241||MARFIL": "POR_REVISAR"
       },
