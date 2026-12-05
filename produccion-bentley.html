@@ -683,6 +683,108 @@ textarea.form-control{resize:vertical;min-height:80px;}
 <!-- Generación de PDF en el navegador (compartir solicitudes de trazos por WhatsApp) -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style id="liquid-prod">
+/* ===== Bentley · capa "liquid glass" para la app de producción (produccion-bentley.html) =====
+   Solo visual: no cambia estructura, datos ni lógica. Se quita con liquid_prod_tema.quitar()
+   Regla Safari: aquí NO se usa overflow:hidden en contenedores. */
+:root{
+  --bg:#050a1a; --bg2:rgba(255,255,255,.05);
+  --card:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.035) 55%,rgba(255,255,255,.055));
+  --card-hover:linear-gradient(160deg,rgba(255,255,255,.15),rgba(255,255,255,.05) 55%,rgba(255,255,255,.07));
+  --card-border:rgba(255,255,255,.14); --card-border-strong:rgba(255,255,255,.24);
+  --cyan:#3aa0ff; --green:#3ee07a; --red:#ff5f6d; --gold:#ffd84a;
+  --dim:rgba(236,240,255,.55); --text-secondary:rgba(236,240,255,.7);
+  --lq-stroke:rgba(255,255,255,.16);
+  --lq-blur:saturate(170%) blur(22px);
+  --lq-glass:rgba(16,24,52,.72);
+  --lq-ease:cubic-bezier(.22,.8,.24,1);
+}
+body{background:#050a1a!important}
+
+/* --- fondo líquido --- */
+#lq-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(120% 90% at 50% 0%,#0d1836,#050a1a 70%)}
+#lq-bg>div{position:absolute;inset:0;overflow:hidden}
+#lq-bg i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.5;mix-blend-mode:screen;animation:lqflow 30s ease-in-out infinite alternate}
+#lq-bg i:nth-child(1){width:46vw;height:46vw;left:-8vw;top:-10vw;background:#2b5cff}
+#lq-bg i:nth-child(2){width:38vw;height:38vw;right:-6vw;top:14vh;background:#7b4dff;animation-duration:36s;animation-delay:-9s}
+#lq-bg i:nth-child(3){width:34vw;height:34vw;left:30vw;bottom:-14vw;background:#00b39b;opacity:.3;animation-duration:32s;animation-delay:-15s}
+#lq-bg i:nth-child(4){width:20vw;height:20vw;right:24vw;bottom:10vh;background:#ffb800;opacity:.16;animation-duration:26s;animation-delay:-4s}
+@keyframes lqflow{50%{transform:translate(6vw,4vh) scale(1.12)}100%{transform:translate(-4vw,8vh) scale(.94)}}
+@media (prefers-reduced-motion:reduce){#lq-bg i{animation:none}}
+
+/* --- tarjetas de vidrio (sin backdrop-filter: crearía bloque contenedor para hijos position:fixed) --- */
+.card,.kpi-card,.sat-card,.alert-card,.table-wrap,.log-card{
+  background:var(--card)!important;
+  border:1px solid var(--lq-stroke)!important;border-radius:20px!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 18px 44px -26px rgba(0,0,0,.7);
+  transition:transform .4s var(--lq-ease),border-color .4s var(--lq-ease),box-shadow .4s var(--lq-ease),background .4s var(--lq-ease)!important}
+.card:hover,.kpi-card:hover,.sat-card:hover{background:var(--card-hover)!important;border-color:rgba(255,255,255,.26)!important}
+.kpi-card:hover,.sat-card:hover{transform:translateY(-3px)}
+
+/* superficies oscuras fijas escritas en línea → vidrio translúcido (no toca fondos claros de impresión) */
+[style*="background:#0d1117"],[style*="background: #0d1117"],[style*="background:#1c1c1e"],[style*="background: #1c1c1e"],
+[style*="background:#0a0d14"],[style*="background:#111827"],[style*="background:#0f1520"],[style*="background:#1a2032"],
+[style*="background:#080a10"],[style*="background:#141820"],[style*="background:#080b10"],[style*="background:#060c09"],
+[style*="background:#111;"],[style*="background:#111\""]{
+  background:var(--lq-glass)!important}
+[style*="background:#2c2c2e"]{background:rgba(255,255,255,.1)!important}
+/* las listas desplegables nativas necesitan fondo sólido para leerse */
+select option{background:#101833!important;color:#f5f7ff}
+
+/* --- menú lateral flotante (escritorio) --- */
+@media (min-width:769px){
+  #sidebar{top:14px!important;left:14px!important;height:calc(100vh - 28px)!important;border-radius:24px;
+    background:linear-gradient(170deg,rgba(255,255,255,.12),rgba(255,255,255,.03) 60%,rgba(255,255,255,.06)),rgba(8,14,36,.62)!important;
+    border:1px solid var(--lq-stroke)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 24px 60px -24px rgba(0,0,0,.8)}
+  #main{margin-left:calc(var(--sidebar-w) + 28px)!important}
+  #main.sidebar-collapsed{margin-left:88px!important}
+}
+#sidebar-logo,#sidebar-footer{border-color:rgba(255,255,255,.1)!important}
+.nav-item{border-radius:14px!important;transition:background .35s var(--lq-ease),color .35s var(--lq-ease),transform .2s!important}
+.nav-item:hover{background:rgba(255,255,255,.09)!important}
+.nav-item.active{background:rgba(255,255,255,.2)!important;color:#fff!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 6px 18px -8px rgba(58,160,255,.55)}
+
+/* barra superior */
+#topbar{background:linear-gradient(180deg,rgba(8,14,34,.55),rgba(8,14,34,.25))!important;border-bottom:1px solid rgba(255,255,255,.08)!important}
+
+/* --- cifras grandes y encendidas --- */
+.kpi-val{font-size:40px!important;filter:saturate(1.9) brightness(1.12);
+  text-shadow:0 0 20px color-mix(in srgb,currentColor 42%,transparent),0 0 2px color-mix(in srgb,currentColor 30%,transparent)}
+.kpi-val:not(.cyan):not(.green):not(.red):not(.gold){color:#fff}
+.kpi-label{color:rgba(236,240,255,.62)!important}
+.bar-val{font-weight:700;filter:saturate(1.7) brightness(1.1)}
+@media (max-width:420px){.kpi-val{font-size:26px!important}}
+
+/* --- botones, pestañas, chips como píldoras de vidrio --- */
+.btn-primary{background:linear-gradient(180deg,#4aa8ff,#1e7bff)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 22px -8px rgba(30,123,255,.7)!important}
+.btn-ghost,.tab,.mes-pill,.filter-row select,.filter-row input{background:rgba(255,255,255,.08)!important;border:1px solid var(--lq-stroke)!important}
+.tab,.mes-pill{border-radius:999px!important}
+.tab.active,.mes-pill.active{background:#fff!important;color:#0b1430!important;border-color:#fff!important}
+.form-control{background:rgba(255,255,255,.07)!important;border:1px solid var(--lq-stroke)!important;border-radius:12px!important}
+.form-control:focus{border-color:rgba(90,170,255,.7)!important;box-shadow:0 0 0 3px rgba(58,160,255,.22)!important}
+
+/* --- tablas --- */
+th{background:rgba(255,255,255,.06)!important;color:rgba(236,240,255,.65)!important}
+tr:hover td{background:rgba(255,255,255,.05)!important}
+
+/* --- hojas, modales y avisos --- */
+#drawer{background:rgba(14,22,48,.78)!important;-webkit-backdrop-filter:saturate(170%) blur(30px);backdrop-filter:saturate(170%) blur(30px);
+  border-left:1px solid var(--lq-stroke)!important}
+#modal{background:rgba(14,22,48,.82)!important;-webkit-backdrop-filter:saturate(170%) blur(30px);backdrop-filter:saturate(170%) blur(30px);
+  border:1px solid var(--lq-stroke)!important;border-radius:28px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 40px 90px -30px rgba(0,0,0,.85)!important}
+#drawer-overlay,#modal-overlay{background:rgba(3,6,18,.4)!important}
+.toast{background:rgba(14,22,48,.85)!important;-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border:1px solid var(--lq-stroke)!important;border-radius:16px!important}
+.fab{background:linear-gradient(180deg,#4aa8ff,#1e7bff)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 12px 30px -8px rgba(30,123,255,.75)!important}
+
+/* --- entrada suave SOLO al cambiar de módulo (la clase la pone liquid_prod.js; la sincronización no la dispara) --- */
+#page-content.lq-enter>*{animation:lqin .5s var(--lq-ease) both}
+@keyframes lqin{from{opacity:0;transform:translateY(10px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@media (prefers-reduced-motion:reduce){#page-content.lq-enter>*{animation:none}}
+/* menú lateral en celular: mismo tono azul noche */
+@media (max-width:768px){#sidebar{background:linear-gradient(170deg,rgba(255,255,255,.08),rgba(255,255,255,.02)),rgba(10,16,40,.9)!important;border-right:1px solid var(--lq-stroke)!important}}
+</style>
 </head>
 <body>
 
@@ -1133,7 +1235,7 @@ async function _fbMigrarSiVacio(){
 // abiertas con una versión anterior se recargan solas (esperando a que terminen de guardar).
 // Sin esto, una pestaña vieja olvidada en un computador seguía guardando con la lógica
 // anterior y deshaciendo cambios de todos los demás.
-var APP_VERSION = 20261106.2;
+var APP_VERSION = 20261205.1;
 function _vigilarVersionApp(){
   if(!_fbDb) return;
   _fbDb.ref(FB_ROOT+'/app_version').on('value', function(snap){
@@ -22470,6 +22572,26 @@ async function _catalogoQuitarChecklistItem(rid, itemId){
   if(cont) cont.innerHTML = _catalogoChecklistItemsHTML(r);
   await guardarCosteo();
 }
+</script>
+<script id="liquid-prod-js">
+/* Bentley · fondo líquido y entrada suave de módulos para la app de producción (solo visual) */
+(function(){
+  function put(){
+    if(document.getElementById('lq-bg')||!document.body)return;
+    var b=document.createElement('div');b.id='lq-bg';b.setAttribute('aria-hidden','true');
+    b.innerHTML='<div><i></i><i></i><i></i><i></i></div>';
+    document.body.insertBefore(b,document.body.firstChild);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',put);else put();
+  var t=null;
+  document.addEventListener('click',function(e){
+    var n=e.target&&e.target.closest&&e.target.closest('.nav-item');
+    if(!n)return;
+    var pc=document.getElementById('page-content');if(!pc)return;
+    pc.classList.remove('lq-enter');void pc.offsetWidth;pc.classList.add('lq-enter');
+    clearTimeout(t);t=setTimeout(function(){pc.classList.remove('lq-enter')},700);
+  },true);
+})();
 </script>
 </body>
 </html>
