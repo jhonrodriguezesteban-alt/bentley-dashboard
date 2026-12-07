@@ -48121,20 +48121,32 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "AZUL BEBE",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
       "id": "evt_1796662083633_r7z4f",
-      "ts": 1796662083633,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "EN TALLER",
       "op_id": "OP-2026-204",
       "op_nombre": "HOODIE CAROLINA",
       "referencia": "HOODIE CAROLINA",
-      "color": "AZUL BEBE",
       "talla": "todas las tallas",
-      "estado_anterior": "EN_CONFECCION",
-      "estado_nuevo": "EN_CONFECCION",
-      "bulk": true,
+      "tipo": "estado_ot",
+      "ts": 1796662083633,
       "uds": 96,
-      "motivo": "EN TALLER"
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1796664196158_snsst",
+      "ts": 1796664196158,
+      "user": "John Rodriguez",
+      "tipo": "estado_diseno",
+      "diseno_id": "id_4bc75a3530cf42d4",
+      "nombre": "SET HONG KONG DAMA ZARA CAMBIAR TELA HONK KONG",
+      "categoria": "Conjuntos",
+      "marca": "Prime",
+      "estado_anterior": "EN_DISENO_DIGITAL",
+      "estado_nuevo": "EN_CORTE_MUESTRA"
     }
   ]
 }
