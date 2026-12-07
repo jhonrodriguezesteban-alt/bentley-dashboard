@@ -8131,43 +8131,59 @@
       "op_nombre": "HOODIE RANGLAND PAÑO ALGODON ABIERTO"
     },
     {
-      "id": "id_1796334834064_sdre2iglb",
-      "op_id": "OP-2026-208",
-      "op_nombre": "PANTALON VENOM",
       "categoria": "PANTALONES",
-      "creado_por": "Isabel",
       "creado_en": "2026-12-03",
-      "estado": "ENVIADA",
+      "creado_por": "Isabel",
       "enviada_en": "2026-12-03",
+      "estado": "ENVIADA",
+      "id": "id_1796334834064_sdre2iglb",
       "lineas": [
         {
-          "id": "id_1796334795124_revmqam48",
-          "tipo": "TELA_PRINCIPAL",
-          "tipo_custom": "",
-          "tallas": [
-            "T4",
-            "T6"
-          ],
-          "marcadas_por_talla": {
-            "T4": 1,
-            "T6": 1
-          },
-          "cantidad_trazos": 1,
           "ancho_util": 172,
-          "sentido": "DOS_DIRECCIONES",
-          "orientacion": "AL_HILO",
-          "notas": "Trazos para el Carvajal",
+          "cantidad_trazos": 1,
           "colores": [
             "MARFIL"
           ],
           "generado": false,
+          "id": "id_1796334795124_revmqam48",
           "impreso": false,
-          "recogido": false
-        },
-        {
-          "id": "id_1796334823408_g3cycczj4",
+          "marcadas_por_talla": {
+            "T4": 1,
+            "T6": 1
+          },
+          "notas": "Trazos para el Carvajal",
+          "orientacion": "AL_HILO",
+          "recogido": false,
+          "sentido": "DOS_DIRECCIONES",
+          "tallas": [
+            "T4",
+            "T6"
+          ],
           "tipo": "TELA_PRINCIPAL",
           "tipo_custom": "",
+          "imagen_url": "https://raw.githubusercontent.com/jhonrodriguezesteban-alt/bentley-dashboard/main/tecpatron-imgs/trazo_id_1796334795124_revmqam48_1796652811955.jpg",
+          "imagen_url_blob": "tp_1796652813720"
+        },
+        {
+          "ancho_util": 172,
+          "cantidad_trazos": 1,
+          "colores": [
+            "MARFIL"
+          ],
+          "generado": false,
+          "id": "id_1796334823408_g3cycczj4",
+          "impreso": false,
+          "marcadas_por_talla": {
+            "T10": 1,
+            "T12": 1,
+            "T14": 1,
+            "T16": 1,
+            "T8": 1
+          },
+          "notas": "",
+          "orientacion": "AL_HILO",
+          "recogido": false,
+          "sentido": "DOS_DIRECCIONES",
           "tallas": [
             "T8",
             "T10",
@@ -8175,66 +8191,52 @@
             "T14",
             "T16"
           ],
+          "tipo": "TELA_PRINCIPAL",
+          "tipo_custom": ""
+        }
+      ],
+      "op_id": "OP-2026-208",
+      "op_nombre": "PANTALON VENOM"
+    },
+    {
+      "categoria": "BUZOS",
+      "creado_en": "2026-12-03",
+      "creado_por": "Isabel",
+      "enviada_en": "2026-12-03",
+      "estado": "ENVIADA",
+      "id": "id_1796334935149_q4bevjmi9",
+      "lineas": [
+        {
+          "ancho_util": 172,
+          "cantidad_trazos": 1,
+          "colores": [
+            "CAFE"
+          ],
+          "generado": false,
+          "id": "id_1796334927863_q1qfukuzx",
+          "impreso": false,
           "marcadas_por_talla": {
-            "T8": 1,
             "T10": 1,
             "T12": 1,
             "T14": 1,
             "T16": 1
           },
-          "cantidad_trazos": 1,
-          "ancho_util": 172,
-          "sentido": "DOS_DIRECCIONES",
+          "notas": "Trazos para el Carvajal",
           "orientacion": "AL_HILO",
-          "notas": "",
-          "colores": [
-            "MARFIL"
-          ],
-          "generado": false,
-          "impreso": false,
-          "recogido": false
-        }
-      ]
-    },
-    {
-      "id": "id_1796334935149_q4bevjmi9",
-      "op_id": "OP-2026-194",
-      "op_nombre": "HOODIE RANGLAND PAÑO ALGODON ABIERTO",
-      "categoria": "BUZOS",
-      "creado_por": "Isabel",
-      "creado_en": "2026-12-03",
-      "estado": "ENVIADA",
-      "enviada_en": "2026-12-03",
-      "lineas": [
-        {
-          "id": "id_1796334927863_q1qfukuzx",
-          "tipo": "TELA_PRINCIPAL",
-          "tipo_custom": "",
+          "recogido": false,
+          "sentido": "DOS_DIRECCIONES",
           "tallas": [
             "T10",
             "T12",
             "T14",
             "T16"
           ],
-          "marcadas_por_talla": {
-            "T10": 1,
-            "T12": 1,
-            "T14": 1,
-            "T16": 1
-          },
-          "cantidad_trazos": 1,
-          "ancho_util": 172,
-          "sentido": "DOS_DIRECCIONES",
-          "orientacion": "AL_HILO",
-          "notas": "Trazos para el Carvajal",
-          "colores": [
-            "CAFE"
-          ],
-          "generado": false,
-          "impreso": false,
-          "recogido": false
+          "tipo": "TELA_PRINCIPAL",
+          "tipo_custom": ""
         }
-      ]
+      ],
+      "op_id": "OP-2026-194",
+      "op_nombre": "HOODIE RANGLAND PAÑO ALGODON ABIERTO"
     }
   ]
 }
