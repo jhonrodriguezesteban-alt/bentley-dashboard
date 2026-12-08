@@ -30753,6 +30753,18 @@
       "estado": "PAGO_PENDIENTE",
       "fecha_op": "2026-01-21",
       "fecha_ot": "2026-03-19",
+      "historial": [
+        {
+          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → ENTREGADO. Motivo: ENTREGADO",
+          "fecha": "2026-12-08T12:13:56.419Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "accion": "Pasado a Pago desde Alistamiento",
+          "fecha": "2026-12-08T12:17:09.494Z",
+          "user": "Jefa de Producción"
+        }
+      ],
       "id": "OT-12185",
       "migrado": true,
       "motivo_incumplimiento": "",
@@ -30770,19 +30782,7 @@
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
       "unidades_por_llegar": 1,
-      "valor_mo": 0,
-      "historial": [
-        {
-          "fecha": "2026-12-08T12:13:56.419Z",
-          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → ENTREGADO. Motivo: ENTREGADO",
-          "user": "Jefa de Producción"
-        },
-        {
-          "fecha": "2026-12-08T12:17:09.494Z",
-          "accion": "Pasado a Pago desde Alistamiento",
-          "user": "Jefa de Producción"
-        }
-      ]
+      "valor_mo": 0
     },
     {
       "cantidad": 1,
@@ -30796,6 +30796,18 @@
       "estado": "PAGO_PENDIENTE",
       "fecha_op": "2026-01-21",
       "fecha_ot": "2026-03-19",
+      "historial": [
+        {
+          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → ENTREGADO. Motivo: ENTREGADO",
+          "fecha": "2026-12-08T12:13:56.419Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "accion": "Pasado a Pago desde Alistamiento",
+          "fecha": "2026-12-08T12:17:09.495Z",
+          "user": "Jefa de Producción"
+        }
+      ],
       "id": "OT-12186",
       "migrado": true,
       "motivo_incumplimiento": "",
@@ -30813,19 +30825,7 @@
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
       "unidades_por_llegar": 1,
-      "valor_mo": 0,
-      "historial": [
-        {
-          "fecha": "2026-12-08T12:13:56.419Z",
-          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → ENTREGADO. Motivo: ENTREGADO",
-          "user": "Jefa de Producción"
-        },
-        {
-          "fecha": "2026-12-08T12:17:09.495Z",
-          "accion": "Pasado a Pago desde Alistamiento",
-          "user": "Jefa de Producción"
-        }
-      ]
+      "valor_mo": 0
     },
     {
       "cantidad": 1,
@@ -71311,6 +71311,11 @@
           "accion": "Taller asignado: VIVIANA AGUIRRE",
           "fecha": "2026-10-08T15:46:32.833Z",
           "user": "Jefa de Producción"
+        },
+        {
+          "fecha": "2026-12-08T12:17:44.045Z",
+          "accion": "Taller asignado: MAGDA RINCON",
+          "user": "Jefa de Producción"
         }
       ],
       "id": "id_1785529773553_1kkkgl8v9",
@@ -71320,7 +71325,7 @@
       "numero_ot": 12901,
       "op_id": "OP-0059",
       "referencia": "T4",
-      "satelite_id": "sat_16",
+      "satelite_id": "id_1795183403841_8tb45y55f",
       "talla": "T4",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
@@ -71340,6 +71345,11 @@
           "accion": "Taller asignado: VIVIANA AGUIRRE",
           "fecha": "2026-10-08T15:46:32.833Z",
           "user": "Jefa de Producción"
+        },
+        {
+          "fecha": "2026-12-08T12:17:44.052Z",
+          "accion": "Taller asignado: MAGDA RINCON",
+          "user": "Jefa de Producción"
         }
       ],
       "id": "id_1785529773553_kwd1fw6in",
@@ -71349,7 +71359,7 @@
       "numero_ot": 12902,
       "op_id": "OP-0059",
       "referencia": "T6",
-      "satelite_id": "sat_16",
+      "satelite_id": "id_1795183403841_8tb45y55f",
       "talla": "T6",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
@@ -71369,6 +71379,11 @@
           "accion": "Taller asignado: VIVIANA AGUIRRE",
           "fecha": "2026-10-08T15:46:32.833Z",
           "user": "Jefa de Producción"
+        },
+        {
+          "fecha": "2026-12-08T12:17:44.052Z",
+          "accion": "Taller asignado: MAGDA RINCON",
+          "user": "Jefa de Producción"
         }
       ],
       "id": "id_1785529773553_oro239rsd",
@@ -71378,7 +71393,7 @@
       "numero_ot": 12903,
       "op_id": "OP-0059",
       "referencia": "T8",
-      "satelite_id": "sat_16",
+      "satelite_id": "id_1795183403841_8tb45y55f",
       "talla": "T8",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
@@ -71398,6 +71413,11 @@
           "accion": "Taller asignado: VIVIANA AGUIRRE",
           "fecha": "2026-10-08T15:46:32.833Z",
           "user": "Jefa de Producción"
+        },
+        {
+          "fecha": "2026-12-08T12:17:44.052Z",
+          "accion": "Taller asignado: MAGDA RINCON",
+          "user": "Jefa de Producción"
         }
       ],
       "id": "id_1785529773553_narbiq9oe",
@@ -71407,7 +71427,7 @@
       "numero_ot": 12904,
       "op_id": "OP-0059",
       "referencia": "T10",
-      "satelite_id": "sat_16",
+      "satelite_id": "id_1795183403841_8tb45y55f",
       "talla": "T10",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
@@ -71427,6 +71447,11 @@
           "accion": "Taller asignado: VIVIANA AGUIRRE",
           "fecha": "2026-10-08T15:46:32.833Z",
           "user": "Jefa de Producción"
+        },
+        {
+          "fecha": "2026-12-08T12:17:44.052Z",
+          "accion": "Taller asignado: MAGDA RINCON",
+          "user": "Jefa de Producción"
         }
       ],
       "id": "id_1785529773553_nstnn58bh",
@@ -71436,7 +71461,7 @@
       "numero_ot": 12905,
       "op_id": "OP-0059",
       "referencia": "T12",
-      "satelite_id": "sat_16",
+      "satelite_id": "id_1795183403841_8tb45y55f",
       "talla": "T12",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
@@ -71456,6 +71481,11 @@
           "accion": "Taller asignado: VIVIANA AGUIRRE",
           "fecha": "2026-10-08T15:46:32.833Z",
           "user": "Jefa de Producción"
+        },
+        {
+          "fecha": "2026-12-08T12:17:44.052Z",
+          "accion": "Taller asignado: MAGDA RINCON",
+          "user": "Jefa de Producción"
         }
       ],
       "id": "id_1785529773553_wlu270t0f",
@@ -71465,7 +71495,7 @@
       "numero_ot": 12906,
       "op_id": "OP-0059",
       "referencia": "T14",
-      "satelite_id": "sat_16",
+      "satelite_id": "id_1795183403841_8tb45y55f",
       "talla": "T14",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
@@ -71485,6 +71515,11 @@
           "accion": "Taller asignado: VIVIANA AGUIRRE",
           "fecha": "2026-10-08T15:46:32.833Z",
           "user": "Jefa de Producción"
+        },
+        {
+          "fecha": "2026-12-08T12:17:44.052Z",
+          "accion": "Taller asignado: MAGDA RINCON",
+          "user": "Jefa de Producción"
         }
       ],
       "id": "id_1785529773553_8xyijpbzv",
@@ -71494,7 +71529,7 @@
       "numero_ot": 12907,
       "op_id": "OP-0059",
       "referencia": "T16",
-      "satelite_id": "sat_16",
+      "satelite_id": "id_1795183403841_8tb45y55f",
       "talla": "T16",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
@@ -89589,13 +89624,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:13.238Z",
           "accion": "Estado cambiado (todas las tallas): EN_CONFECCION → ENTREGADO. Motivo: ENTREGADO",
+          "fecha": "2026-12-08T12:12:13.238Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:26.309Z",
           "accion": "Pasado a Pago desde Alistamiento",
+          "fecha": "2026-12-08T12:12:26.309Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -89643,13 +89678,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:13.238Z",
           "accion": "Estado cambiado (todas las tallas): EN_CONFECCION → ENTREGADO. Motivo: ENTREGADO",
+          "fecha": "2026-12-08T12:12:13.238Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:26.309Z",
           "accion": "Pasado a Pago desde Alistamiento",
+          "fecha": "2026-12-08T12:12:26.309Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -102773,13 +102808,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:41.975Z",
           "accion": "Estado cambiado (todas las tallas): EN_CONFECCION → ENTREGADO. Motivo: ENTREGADO",
+          "fecha": "2026-12-08T12:12:41.975Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:59.515Z",
           "accion": "Pasado a Pago desde Alistamiento",
+          "fecha": "2026-12-08T12:12:59.515Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -102822,13 +102857,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:41.975Z",
           "accion": "Estado cambiado (todas las tallas): EN_CONFECCION → ENTREGADO. Motivo: ENTREGADO",
+          "fecha": "2026-12-08T12:12:41.975Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:59.515Z",
           "accion": "Pasado a Pago desde Alistamiento",
+          "fecha": "2026-12-08T12:12:59.515Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -102871,13 +102906,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:41.975Z",
           "accion": "Estado cambiado (todas las tallas): EN_CONFECCION → ENTREGADO. Motivo: ENTREGADO",
+          "fecha": "2026-12-08T12:12:41.975Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:59.515Z",
           "accion": "Pasado a Pago desde Alistamiento",
+          "fecha": "2026-12-08T12:12:59.515Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -102920,13 +102955,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:41.975Z",
           "accion": "Estado cambiado (todas las tallas): EN_CONFECCION → ENTREGADO. Motivo: ENTREGADO",
+          "fecha": "2026-12-08T12:12:41.975Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:59.515Z",
           "accion": "Pasado a Pago desde Alistamiento",
+          "fecha": "2026-12-08T12:12:59.515Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -102969,13 +103004,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:41.975Z",
           "accion": "Estado cambiado (todas las tallas): EN_CONFECCION → ENTREGADO. Motivo: ENTREGADO",
+          "fecha": "2026-12-08T12:12:41.975Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:59.515Z",
           "accion": "Pasado a Pago desde Alistamiento",
+          "fecha": "2026-12-08T12:12:59.515Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -103018,13 +103053,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:41.975Z",
           "accion": "Estado cambiado (todas las tallas): EN_CONFECCION → ENTREGADO. Motivo: ENTREGADO",
+          "fecha": "2026-12-08T12:12:41.975Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:12:59.515Z",
           "accion": "Pasado a Pago desde Alistamiento",
+          "fecha": "2026-12-08T12:12:59.515Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -123527,6 +123562,18 @@
       "estado": "EN_CONFECCION",
       "fecha_corte": "2026-11-27",
       "fecha_ot": "2026-09-02",
+      "historial": [
+        {
+          "accion": "Taller asignado: YULLI MORROQUIN",
+          "fecha": "2026-12-07T16:47:45.077Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-07T16:48:03.459Z",
+          "user": "Jefa de Producción"
+        }
+      ],
       "id": "id_1792858161475_ejaey006u",
       "motivo_incumplimiento": "",
       "nombre": "HOODIE CAROLINA",
@@ -123534,23 +123581,11 @@
       "numero_ot": 14141,
       "op_id": "OP-2026-204",
       "referencia": "T4",
+      "satelite_id": "id_1795808111469_d2hvo5jt0",
       "talla": "T4",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "historial": [
-        {
-          "fecha": "2026-12-07T16:47:45.077Z",
-          "accion": "Taller asignado: YULLI MORROQUIN",
-          "user": "Jefa de Producción"
-        },
-        {
-          "fecha": "2026-12-07T16:48:03.459Z",
-          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
-          "user": "Jefa de Producción"
-        }
-      ],
-      "satelite_id": "id_1795808111469_d2hvo5jt0"
+      "valor_mo": 1151
     },
     {
       "cantidad": 8,
@@ -123561,6 +123596,18 @@
       "estado": "EN_CONFECCION",
       "fecha_corte": "2026-11-27",
       "fecha_ot": "2026-09-02",
+      "historial": [
+        {
+          "accion": "Taller asignado: YULLI MORROQUIN",
+          "fecha": "2026-12-07T16:47:45.078Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-07T16:48:03.459Z",
+          "user": "Jefa de Producción"
+        }
+      ],
       "id": "id_1792858161475_mmdc13lf2",
       "motivo_incumplimiento": "",
       "nombre": "HOODIE CAROLINA",
@@ -123568,23 +123615,11 @@
       "numero_ot": 14142,
       "op_id": "OP-2026-204",
       "referencia": "T6",
+      "satelite_id": "id_1795808111469_d2hvo5jt0",
       "talla": "T6",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "historial": [
-        {
-          "fecha": "2026-12-07T16:47:45.078Z",
-          "accion": "Taller asignado: YULLI MORROQUIN",
-          "user": "Jefa de Producción"
-        },
-        {
-          "fecha": "2026-12-07T16:48:03.459Z",
-          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
-          "user": "Jefa de Producción"
-        }
-      ],
-      "satelite_id": "id_1795808111469_d2hvo5jt0"
+      "valor_mo": 1151
     },
     {
       "cantidad": 16,
@@ -123595,6 +123630,18 @@
       "estado": "EN_CONFECCION",
       "fecha_corte": "2026-11-27",
       "fecha_ot": "2026-09-02",
+      "historial": [
+        {
+          "accion": "Taller asignado: YULLI MORROQUIN",
+          "fecha": "2026-12-07T16:47:45.078Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-07T16:48:03.459Z",
+          "user": "Jefa de Producción"
+        }
+      ],
       "id": "id_1792858161475_jcp6i4ql5",
       "motivo_incumplimiento": "",
       "nombre": "HOODIE CAROLINA",
@@ -123602,23 +123649,11 @@
       "numero_ot": 14143,
       "op_id": "OP-2026-204",
       "referencia": "T8",
+      "satelite_id": "id_1795808111469_d2hvo5jt0",
       "talla": "T8",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "historial": [
-        {
-          "fecha": "2026-12-07T16:47:45.078Z",
-          "accion": "Taller asignado: YULLI MORROQUIN",
-          "user": "Jefa de Producción"
-        },
-        {
-          "fecha": "2026-12-07T16:48:03.459Z",
-          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
-          "user": "Jefa de Producción"
-        }
-      ],
-      "satelite_id": "id_1795808111469_d2hvo5jt0"
+      "valor_mo": 1151
     },
     {
       "cantidad": 16,
@@ -123629,6 +123664,18 @@
       "estado": "EN_CONFECCION",
       "fecha_corte": "2026-11-27",
       "fecha_ot": "2026-09-02",
+      "historial": [
+        {
+          "accion": "Taller asignado: YULLI MORROQUIN",
+          "fecha": "2026-12-07T16:47:45.078Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-07T16:48:03.459Z",
+          "user": "Jefa de Producción"
+        }
+      ],
       "id": "id_1792858161475_mbm42hmyd",
       "motivo_incumplimiento": "",
       "nombre": "HOODIE CAROLINA",
@@ -123636,23 +123683,11 @@
       "numero_ot": 14144,
       "op_id": "OP-2026-204",
       "referencia": "T10",
+      "satelite_id": "id_1795808111469_d2hvo5jt0",
       "talla": "T10",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "historial": [
-        {
-          "fecha": "2026-12-07T16:47:45.078Z",
-          "accion": "Taller asignado: YULLI MORROQUIN",
-          "user": "Jefa de Producción"
-        },
-        {
-          "fecha": "2026-12-07T16:48:03.459Z",
-          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
-          "user": "Jefa de Producción"
-        }
-      ],
-      "satelite_id": "id_1795808111469_d2hvo5jt0"
+      "valor_mo": 1151
     },
     {
       "cantidad": 16,
@@ -123663,6 +123698,18 @@
       "estado": "EN_CONFECCION",
       "fecha_corte": "2026-11-27",
       "fecha_ot": "2026-09-02",
+      "historial": [
+        {
+          "accion": "Taller asignado: YULLI MORROQUIN",
+          "fecha": "2026-12-07T16:47:45.078Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-07T16:48:03.460Z",
+          "user": "Jefa de Producción"
+        }
+      ],
       "id": "id_1792858161475_8jhbdstl9",
       "motivo_incumplimiento": "",
       "nombre": "HOODIE CAROLINA",
@@ -123670,23 +123717,11 @@
       "numero_ot": 14145,
       "op_id": "OP-2026-204",
       "referencia": "T12",
+      "satelite_id": "id_1795808111469_d2hvo5jt0",
       "talla": "T12",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "historial": [
-        {
-          "fecha": "2026-12-07T16:47:45.078Z",
-          "accion": "Taller asignado: YULLI MORROQUIN",
-          "user": "Jefa de Producción"
-        },
-        {
-          "fecha": "2026-12-07T16:48:03.460Z",
-          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
-          "user": "Jefa de Producción"
-        }
-      ],
-      "satelite_id": "id_1795808111469_d2hvo5jt0"
+      "valor_mo": 1151
     },
     {
       "cantidad": 16,
@@ -123697,6 +123732,18 @@
       "estado": "EN_CONFECCION",
       "fecha_corte": "2026-11-27",
       "fecha_ot": "2026-09-02",
+      "historial": [
+        {
+          "accion": "Taller asignado: YULLI MORROQUIN",
+          "fecha": "2026-12-07T16:47:45.078Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-07T16:48:03.460Z",
+          "user": "Jefa de Producción"
+        }
+      ],
       "id": "id_1792858161475_kmeqflo46",
       "motivo_incumplimiento": "",
       "nombre": "HOODIE CAROLINA",
@@ -123704,23 +123751,11 @@
       "numero_ot": 14146,
       "op_id": "OP-2026-204",
       "referencia": "T14",
+      "satelite_id": "id_1795808111469_d2hvo5jt0",
       "talla": "T14",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "historial": [
-        {
-          "fecha": "2026-12-07T16:47:45.078Z",
-          "accion": "Taller asignado: YULLI MORROQUIN",
-          "user": "Jefa de Producción"
-        },
-        {
-          "fecha": "2026-12-07T16:48:03.460Z",
-          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
-          "user": "Jefa de Producción"
-        }
-      ],
-      "satelite_id": "id_1795808111469_d2hvo5jt0"
+      "valor_mo": 1151
     },
     {
       "cantidad": 16,
@@ -123731,6 +123766,18 @@
       "estado": "EN_CONFECCION",
       "fecha_corte": "2026-11-27",
       "fecha_ot": "2026-09-02",
+      "historial": [
+        {
+          "accion": "Taller asignado: YULLI MORROQUIN",
+          "fecha": "2026-12-07T16:47:45.078Z",
+          "user": "Jefa de Producción"
+        },
+        {
+          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-07T16:48:03.460Z",
+          "user": "Jefa de Producción"
+        }
+      ],
       "id": "id_1792858161475_zzo7x2mfb",
       "motivo_incumplimiento": "",
       "nombre": "HOODIE CAROLINA",
@@ -123738,23 +123785,11 @@
       "numero_ot": 14147,
       "op_id": "OP-2026-204",
       "referencia": "T16",
+      "satelite_id": "id_1795808111469_d2hvo5jt0",
       "talla": "T16",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "historial": [
-        {
-          "fecha": "2026-12-07T16:47:45.078Z",
-          "accion": "Taller asignado: YULLI MORROQUIN",
-          "user": "Jefa de Producción"
-        },
-        {
-          "fecha": "2026-12-07T16:48:03.460Z",
-          "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
-          "user": "Jefa de Producción"
-        }
-      ],
-      "satelite_id": "id_1795808111469_d2hvo5jt0"
+      "valor_mo": 1151
     },
     {
       "cantidad": 11,
@@ -127730,13 +127765,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:11:12.960Z",
           "accion": "Taller asignado: LEIDY VIVIANA MEZA",
+          "fecha": "2026-12-08T12:11:12.960Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:11:26.808Z",
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-08T12:11:26.808Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -127747,11 +127782,11 @@
       "numero_ot": 14245,
       "op_id": "OP-2026-201",
       "referencia": "T6",
+      "satelite_id": "id_1796252390932_o3w2iwujl",
       "talla": "T6",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "satelite_id": "id_1796252390932_o3w2iwujl"
+      "valor_mo": 1151
     },
     {
       "cantidad": 6,
@@ -127769,13 +127804,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:11:12.960Z",
           "accion": "Taller asignado: LEIDY VIVIANA MEZA",
+          "fecha": "2026-12-08T12:11:12.960Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:11:26.808Z",
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-08T12:11:26.808Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -127786,11 +127821,11 @@
       "numero_ot": 14246,
       "op_id": "OP-2026-201",
       "referencia": "T8",
+      "satelite_id": "id_1796252390932_o3w2iwujl",
       "talla": "T8",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "satelite_id": "id_1796252390932_o3w2iwujl"
+      "valor_mo": 1151
     },
     {
       "cantidad": 9,
@@ -127808,13 +127843,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:11:12.961Z",
           "accion": "Taller asignado: LEIDY VIVIANA MEZA",
+          "fecha": "2026-12-08T12:11:12.961Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:11:26.808Z",
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-08T12:11:26.808Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -127825,11 +127860,11 @@
       "numero_ot": 14247,
       "op_id": "OP-2026-201",
       "referencia": "T10",
+      "satelite_id": "id_1796252390932_o3w2iwujl",
       "talla": "T10",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "satelite_id": "id_1796252390932_o3w2iwujl"
+      "valor_mo": 1151
     },
     {
       "cantidad": 9,
@@ -127847,13 +127882,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:11:12.961Z",
           "accion": "Taller asignado: LEIDY VIVIANA MEZA",
+          "fecha": "2026-12-08T12:11:12.961Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:11:26.808Z",
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-08T12:11:26.808Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -127864,11 +127899,11 @@
       "numero_ot": 14248,
       "op_id": "OP-2026-201",
       "referencia": "T12",
+      "satelite_id": "id_1796252390932_o3w2iwujl",
       "talla": "T12",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "satelite_id": "id_1796252390932_o3w2iwujl"
+      "valor_mo": 1151
     },
     {
       "cantidad": 9,
@@ -127886,13 +127921,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:11:12.961Z",
           "accion": "Taller asignado: LEIDY VIVIANA MEZA",
+          "fecha": "2026-12-08T12:11:12.961Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:11:26.808Z",
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-08T12:11:26.808Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -127903,11 +127938,11 @@
       "numero_ot": 14249,
       "op_id": "OP-2026-201",
       "referencia": "T14",
+      "satelite_id": "id_1796252390932_o3w2iwujl",
       "talla": "T14",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "satelite_id": "id_1796252390932_o3w2iwujl"
+      "valor_mo": 1151
     },
     {
       "cantidad": 9,
@@ -127925,13 +127960,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:11:12.961Z",
           "accion": "Taller asignado: LEIDY VIVIANA MEZA",
+          "fecha": "2026-12-08T12:11:12.961Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:11:26.808Z",
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-08T12:11:26.808Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -127942,11 +127977,11 @@
       "numero_ot": 14250,
       "op_id": "OP-2026-201",
       "referencia": "T16",
+      "satelite_id": "id_1796252390932_o3w2iwujl",
       "talla": "T16",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 1151,
-      "satelite_id": "id_1796252390932_o3w2iwujl"
+      "valor_mo": 1151
     },
     {
       "cantidad": 15,
@@ -142841,13 +142876,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:09:59.816Z",
           "accion": "Taller asignado: MAYERLIN PULIDO MARTINEZ",
+          "fecha": "2026-12-08T12:09:59.816Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:10:21.388Z",
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-08T12:10:21.388Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -142858,11 +142893,11 @@
       "numero_ot": 14671,
       "op_id": "OP-2026-196",
       "referencia": "1155T6",
+      "satelite_id": "id_1791041781458_5lpele44f",
       "talla": "T6",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 9459,
-      "satelite_id": "id_1791041781458_5lpele44f"
+      "valor_mo": 9459
     },
     {
       "cantidad": 8,
@@ -142880,13 +142915,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:09:59.816Z",
           "accion": "Taller asignado: MAYERLIN PULIDO MARTINEZ",
+          "fecha": "2026-12-08T12:09:59.816Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:10:21.388Z",
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-08T12:10:21.388Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -142897,11 +142932,11 @@
       "numero_ot": 14672,
       "op_id": "OP-2026-196",
       "referencia": "1155T8",
+      "satelite_id": "id_1791041781458_5lpele44f",
       "talla": "T8",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 9459,
-      "satelite_id": "id_1791041781458_5lpele44f"
+      "valor_mo": 9459
     },
     {
       "cantidad": 20,
@@ -142919,13 +142954,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:09:59.816Z",
           "accion": "Taller asignado: MAYERLIN PULIDO MARTINEZ",
+          "fecha": "2026-12-08T12:09:59.816Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:10:21.388Z",
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-08T12:10:21.388Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -142936,11 +142971,11 @@
       "numero_ot": 14673,
       "op_id": "OP-2026-196",
       "referencia": "1155T10",
+      "satelite_id": "id_1791041781458_5lpele44f",
       "talla": "T10",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 9459,
-      "satelite_id": "id_1791041781458_5lpele44f"
+      "valor_mo": 9459
     },
     {
       "cantidad": 20,
@@ -142958,13 +142993,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:09:59.816Z",
           "accion": "Taller asignado: MAYERLIN PULIDO MARTINEZ",
+          "fecha": "2026-12-08T12:09:59.816Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:10:21.388Z",
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-08T12:10:21.388Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -142975,11 +143010,11 @@
       "numero_ot": 14674,
       "op_id": "OP-2026-196",
       "referencia": "1155T12",
+      "satelite_id": "id_1791041781458_5lpele44f",
       "talla": "T12",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 9459,
-      "satelite_id": "id_1791041781458_5lpele44f"
+      "valor_mo": 9459
     },
     {
       "cantidad": 20,
@@ -142997,13 +143032,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:09:59.816Z",
           "accion": "Taller asignado: MAYERLIN PULIDO MARTINEZ",
+          "fecha": "2026-12-08T12:09:59.816Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:10:21.388Z",
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-08T12:10:21.388Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -143014,11 +143049,11 @@
       "numero_ot": 14675,
       "op_id": "OP-2026-196",
       "referencia": "1155T14",
+      "satelite_id": "id_1791041781458_5lpele44f",
       "talla": "T14",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 9459,
-      "satelite_id": "id_1791041781458_5lpele44f"
+      "valor_mo": 9459
     },
     {
       "cantidad": 20,
@@ -143036,13 +143071,13 @@
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:09:59.816Z",
           "accion": "Taller asignado: MAYERLIN PULIDO MARTINEZ",
+          "fecha": "2026-12-08T12:09:59.816Z",
           "user": "Jefa de Producción"
         },
         {
-          "fecha": "2026-12-08T12:10:21.388Z",
           "accion": "Estado cambiado (todas las tallas): CORTE_POR_ALISTAR → EN_CONFECCION. Motivo: EN TALLER",
+          "fecha": "2026-12-08T12:10:21.388Z",
           "user": "Jefa de Producción"
         }
       ],
@@ -143053,11 +143088,11 @@
       "numero_ot": 14676,
       "op_id": "OP-2026-196",
       "referencia": "1155T16",
+      "satelite_id": "id_1791041781458_5lpele44f",
       "talla": "T16",
       "unidades_entregadas": 0,
       "unidades_novedad": 0,
-      "valor_mo": 9459,
-      "satelite_id": "id_1791041781458_5lpele44f"
+      "valor_mo": 9459
     },
     {
       "cantidad": 8,
