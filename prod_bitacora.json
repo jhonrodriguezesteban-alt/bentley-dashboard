@@ -48221,19 +48221,35 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "ROSA",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1796731962125_sr62c",
-      "ts": 1796731962125,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-098",
       "op_nombre": "CHAQUETA CAZADORA",
       "referencia": "CHAQUETA CAZADORA",
-      "color": "ROSA",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1796731962125,
+      "uds": 74,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1796732036422_3l0cs",
+      "ts": 1796732036422,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-0019",
+      "op_nombre": "CHAQUETA CAZADORA",
+      "referencia": "ANIMALITOS PROMOCION",
+      "color": "AZUL OSCURO",
       "talla": "todas las tallas",
       "estado_anterior": "ENTREGADO",
       "estado_nuevo": "ENTREGADO",
       "bulk": true,
-      "uds": 74,
+      "uds": 2,
       "motivo": "ENTREGADO"
     }
   ]
