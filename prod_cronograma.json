@@ -4234,7 +4234,7 @@
     },
     {
       "color": "MARFIL -120",
-      "entregado": false,
+      "entregado": true,
       "fecha_compromiso": "2026-11-13",
       "fecha_entrada": "2026-10-30",
       "fecha_inicial": "2026-11-13",
@@ -4250,7 +4250,8 @@
       "op_id": "OP-2026-228",
       "op_nombre": "CAMIBUSO HOUSER",
       "satelite_id": "id_1791041828921_s5369mflr",
-      "uds": 88
+      "uds": 88,
+      "fecha_entrega_real": "2026-12-08"
     },
     {
       "color": "MISO - BEIGE 322",
@@ -5469,18 +5470,14 @@
       "uds": 48
     },
     {
+      "color": "GRIS OSCURO",
+      "entregado": false,
+      "fecha_entrada": "2026-12-08",
       "id": "id_1796732361107_2jwuam3hv",
       "op_id": "OP-0059",
       "op_nombre": "SET FRANKY",
-      "color": "GRIS OSCURO",
       "satelite_id": "id_1795183403841_8tb45y55f",
-      "uds": 72,
-      "fecha_entrada": "2026-12-08",
-      "fecha_compromiso": null,
-      "fecha_inicial": null,
-      "historial": [],
-      "entregado": false,
-      "fecha_entrega_real": null
+      "uds": 72
     }
   ]
 }
