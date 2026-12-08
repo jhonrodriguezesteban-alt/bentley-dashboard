@@ -48161,16 +48161,32 @@
       "user": "John Rodriguez"
     },
     {
-      "id": "evt_1796671826628_5lzzv",
-      "ts": 1796671826628,
-      "user": "John Rodriguez",
-      "tipo": "crear_diseno",
-      "nombre": "COSMETIQUERA ACOLCHADA",
       "categoria": "HOME",
-      "marca": "Prime",
-      "prioridad": 1,
+      "id": "evt_1796671826628_5lzzv",
       "kanban": "EN_DISENO_DIGITAL",
-      "proveedor": "ninguno"
+      "marca": "Prime",
+      "nombre": "COSMETIQUERA ACOLCHADA",
+      "prioridad": 1,
+      "proveedor": "ninguno",
+      "tipo": "crear_diseno",
+      "ts": 1796671826628,
+      "user": "John Rodriguez"
+    },
+    {
+      "id": "evt_1796731821623_5i1t3",
+      "ts": 1796731821623,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-196",
+      "op_nombre": "CHAQUETA RALPH",
+      "referencia": "CHAQUETA RALPH",
+      "color": "BEIGE",
+      "talla": "todas las tallas",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
+      "bulk": true,
+      "uds": 96,
+      "motivo": "EN TALLER"
     }
   ]
 }
