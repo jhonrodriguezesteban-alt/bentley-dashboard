@@ -48253,20 +48253,36 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "GRIS OSCURO",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
       "id": "evt_1796732361271_0972f",
-      "ts": 1796732361271,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "EN TALLER",
       "op_id": "OP-0059",
       "op_nombre": "SET FRANKY",
       "referencia": "SET FRANKY",
-      "color": "GRIS OSCURO",
       "talla": "todas las tallas",
-      "estado_anterior": "EN_CONFECCION",
-      "estado_nuevo": "EN_CONFECCION",
-      "bulk": true,
+      "tipo": "estado_ot",
+      "ts": 1796732361271,
       "uds": 72,
-      "motivo": "EN TALLER"
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1796735642539_rr2yu",
+      "ts": 1796735642539,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-228",
+      "op_nombre": "CAMIBUSO HOUSER",
+      "referencia": "CAMIBUSO HOUSER",
+      "color": "MARFIL -120",
+      "talla": "todas las tallas",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
+      "bulk": true,
+      "uds": 88,
+      "motivo": "ENTREGADO"
     }
   ]
 }
