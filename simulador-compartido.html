@@ -39,6 +39,7 @@ body{padding:18px 22px;color:#f4f6ff;font-family:Inter,-apple-system,BlinkMacSys
 .simc-toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#1d2563;border:1px solid rgba(127,216,255,.4);
   color:#f4f6ff;padding:10px 16px;border-radius:12px;font-size:13px;z-index:960;display:none;max-width:90vw}
 .simc-toast.on{display:block}
+.sim-pt tr.tg td{background:rgba(255,143,163,.10);color:#ffb3c1;border-top:1px solid rgba(255,143,163,.35)}
 </style></head><body>
 
 <div id="sec-caja" class="section-panel">
@@ -586,9 +587,9 @@ function pDet(x){var id=x.id,d=pDec(x),rf=function(r){var y=fila(r);return y?(y.
   default:return x.gg==='C'?ru('Excel de pagos de Yeimy. Escribe en el mes en que pagas cada renglón: sale de diciembre.'):'';}}
 function renderProy(){var box=document.getElementById('sim-proy');if(!box)return;if(!PCOLS.length){box.innerHTML='';return;}
  var N=NC(),cols=[(D.mes||'').slice(0,3)+' '+(D.anio||'')].concat(PCOLS.map(function(c){return c.lbl;})),z=function(){var a=[];for(var i=0;i<N;i++)a.push(0);return a;};
- var ini=z(),fin=z(),net=z(),body='',G=pRub(),P=PI();
+ var ini=z(),fin=z(),net=z(),gas=z(),body='',G=pRub(),P=PI();
  G.forEach(function(g){var sub=z();g.rs.forEach(function(x){for(var i=0;i<N;i++)sub[i]+=pVal(x,i);});
-  for(var i=0;i<N;i++)net[i]+=g.sg*sub[i];var cl=!!PCERR[g.g],st=sub.reduce(function(a,b){return a+b;},0);
+  for(var i=0;i<N;i++){net[i]+=g.sg*sub[i];if(g.sg<0)gas[i]+=sub[i];}var cl=!!PCERR[g.g],st=sub.reduce(function(a,b){return a+b;},0);
   body+='<tr class="gh'+(cl?' cl':'')+'" onclick="simPG(\''+g.g+'\')"><td>'+(g.sg>0?'＋ ':'− ')+g.t+'</td>'+sub.map(function(v){return '<td>'+fmt(v)+'</td>';}).join('')+'<td>'+fmt(st)+'</td></tr>';
   if(!cl)g.rs.forEach(function(x){var t=0,c='';for(var i=0;i<N;i++){var v=pVal(x,i);t+=v;c+=pCell(x,i,v);}var op=!!POPEN[x.id];
    body+='<tr><td class="dr pk'+(op?' op':'')+'" data-p="'+esc(x.id)+'" onclick="simPD(this.dataset.p)" title="'+esc(pTxt(x))+'">'+esc(x.c)+'</td>'+c+'<td class="ro">'+fmt(t)+'</td></tr>';
@@ -609,6 +610,7 @@ function renderProy(){var box=document.getElementById('sim-proy');if(!box)return
    }else{if(!one)its.forEach(function(it){body+=itRow(it);});adds(x).forEach(function(a,ai){body+=adRow(a,ai);});}
    body+='<tr class="ir"><td class="dr2" colspan="'+(N+2)+'"><button class="add" style="margin:2px 0" data-id="'+esc(x.id)+'" onclick="simIN(this.dataset.id)">+ '+(x.id==='nom'?'persona':'renglón')+'</button></td></tr>';});});
  var aj=tot(sec('E')),as=ajSig();net[0]+=aj;if(N>1)net[1]-=as;
+ (function(){var tg=gas.reduce(function(a,b){return a+b;},0);body+='<tr class="sb tg"><td>− Total gasto del mes</td>'+gas.map(function(v){return '<td>'+fmt(v)+'</td>';}).join('')+'<td>'+fmt(tg)+'</td></tr>';})();
  body+='<tr><td class="dr" title="Los ajustes prendidos arriba. Corte/pendiente de cortar y Meta con tarjeta no desaparecen: se pagan el mes siguiente">Ajustes por confirmar (los prendidos)</td><td class="ro">'+fmt(aj)+'</td>'+PCOLS.map(function(c,k){var x=k===0?-as:0;return '<td class="ro'+(x<0?' neg':'')+'">'+fmt(x)+'</td>';}).join('')+'<td class="ro">'+fmt(aj-as)+'</td></tr>';
  var cj=fila('caja');ini[0]=cj?cj[ESC]:0;for(var i=0;i<N;i++){if(i)ini[i]=fin[i-1];fin[i]=ini[i]+net[i];}
  var tr=function(cls,l,a,tt){return '<tr class="'+cls+'"><td>'+l+'</td>'+a.map(function(v){return '<td class="'+(v<0?'neg':'')+'">'+fmt(v)+'</td>';}).join('')+'<td'+(tt==null?'>':' class="'+(tt<0?'neg':'')+'">'+fmt(tt))+'</td></tr>';};
