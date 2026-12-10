@@ -40,7 +40,24 @@ body{padding:18px 22px;color:#f4f6ff;font-family:Inter,-apple-system,BlinkMacSys
   color:#f4f6ff;padding:10px 16px;border-radius:12px;font-size:13px;z-index:960;display:none;max-width:90vw}
 .simc-toast.on{display:block}
 .sim-pt tr.tg td{background:rgba(255,143,163,.10);color:#ffb3c1;border-top:1px solid rgba(255,143,163,.35)}
-</style></head><body>
+/* Movimiento igual al dashboard (liquid/liquid_skin.css): fondo líquido, brillo con el cursor, entrada en cascada */
+body{background:transparent!important}
+#lq-bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(120% 90% at 50% 0%,#0d1836,#050a1a 70%)}
+#lq-bg i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.5;mix-blend-mode:screen;animation:lqflow 30s ease-in-out infinite alternate}
+#lq-bg i:nth-child(1){width:46vw;height:46vw;left:-8vw;top:-10vw;background:#2b5cff}
+#lq-bg i:nth-child(2){width:38vw;height:38vw;right:-6vw;top:14vh;background:#7b4dff;animation-duration:36s;animation-delay:-9s}
+#lq-bg i:nth-child(3){width:34vw;height:34vw;left:30vw;bottom:-14vw;background:#00b39b;opacity:.3;animation-duration:32s;animation-delay:-15s}
+#lq-bg i:nth-child(4){width:20vw;height:20vw;right:24vw;bottom:10vh;background:#ffb800;opacity:.18;animation-duration:26s;animation-delay:-4s}
+@keyframes lqflow{50%{transform:translate(6vw,4vh) scale(1.12)}100%{transform:translate(-4vw,8vh) scale(.94)}}
+.sim-card{position:relative}
+.sim-card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;
+  background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.12),transparent 45%)}
+.sim-card:hover::after{opacity:1}
+.lq-pre{opacity:0!important;transform:translateY(18px) scale(.975)!important;filter:blur(12px)}
+.lq-pre.lq-in{opacity:1!important;transform:none!important;filter:blur(0);
+  transition:opacity .65s ease var(--lqd,0ms),transform .85s cubic-bezier(.2,.9,.25,1.05) var(--lqd,0ms),filter .7s ease var(--lqd,0ms)!important}
+@media (prefers-reduced-motion:reduce){#lq-bg i{animation:none}.lq-pre{opacity:1!important;transform:none!important;filter:none!important}}
+</style></head><body><div id="lq-bg"><i></i><i></i><i></i><i></i></div>
 
 <div id="sec-caja" class="section-panel">
 <style>
@@ -1117,6 +1134,25 @@ function arrancar(){if(arrancado)return;arrancado=true;$('simc-yo').textContent=
     firebase.auth().signInAnonymously().then(escuchar).catch(function(e){console.warn('Firebase auth anónima:',e&&e.code);escuchar();});
   }catch(e){est('sin conexión','err');console.error(e);}}
 if(yo())arrancar();else SIMC.quien(1);
+})();
+</script>
+<script>
+(function(){
+  // brillo que sigue el puntero sobre cada tarjeta (como el dashboard)
+  document.addEventListener('pointermove',function(e){var el=e.target.closest&&e.target.closest('.sim-card');if(!el)return;var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px');},{passive:true});
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  // entrada en cascada: las tarjetas se materializan cuando ya tienen contenido, y las de abajo al llegar con el scroll
+  var hecho=new WeakSet();
+  function mat(list,base){list.forEach(function(el,i){hecho.add(el);el.classList.add('lq-pre');el.style.setProperty('--lqd',Math.min(base+i*70,base+900)+'ms');});
+    requestAnimationFrame(function(){requestAnimationFrame(function(){list.forEach(function(el){el.classList.add('lq-in');});});});
+    setTimeout(function(){list.forEach(function(el){el.classList.remove('lq-pre','lq-in');el.style.removeProperty('--lqd');});},base+list.length*70+1100);}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){var b=[];es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);b.push(e.target);}});if(b.length)mat(b,0);},{rootMargin:'0px 0px -6% 0px',threshold:.06}):null;
+  var n=0;(function esperar(){var cc=document.getElementById('sim-cc');
+    if(!(cc&&cc.innerHTML.length>200)&&n++<80){setTimeout(esperar,150);return;}
+    var cards=[].slice.call(document.querySelectorAll('.sim-card')).filter(function(el){return el.offsetWidth>0&&!hecho.has(el)&&!(el.parentElement&&el.parentElement.closest('.sim-card'));});
+    var vis=cards.filter(function(el){var r=el.getBoundingClientRect();return r.top<innerHeight*1.05;});
+    mat(vis,60);if(io)cards.filter(function(el){return vis.indexOf(el)<0;}).forEach(function(el){io.observe(el);});
+  })();
 })();
 </script>
 </body></html>
