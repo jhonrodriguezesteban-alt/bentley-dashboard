@@ -315,7 +315,7 @@
       "cortador": "Corte Carbajal",
       "created_at": "2026-01-21",
       "created_by": "migrado_matriz",
-      "estado_op": "PAGO_PENDIENTE",
+      "estado_op": "EN_PROCESO",
       "fecha_op": "2026-01-21",
       "id": "OP-0008",
       "migrado": true,
@@ -390,24 +390,24 @@
         }
       ],
       "subg_estados": {
-        "OP-0008||AMARILLO": "PAGO_PENDIENTE",
-        "OP-0008||AZUL BEBE": "PAGO_PENDIENTE",
-        "OP-0008||AZUL OSCURO": "PAGO_PENDIENTE",
-        "OP-0008||BEIGE": "PAGO_PENDIENTE",
-        "OP-0008||BLANCO": "PAGO_PENDIENTE",
-        "OP-0008||CAMEL": "PAGO_PENDIENTE",
-        "OP-0008||CAMUFLADO AZUL": "PAGO_PENDIENTE",
-        "OP-0008||CAMUFLADO VERDE": "PAGO_PENDIENTE",
-        "OP-0008||GRIS CLARO": "PAGO_PENDIENTE",
-        "OP-0008||GRIS OSCURO": "PAGO_PENDIENTE",
-        "OP-0008||LILA": "PAGO_PENDIENTE",
-        "OP-0008||MARFIL": "PAGO_PENDIENTE",
-        "OP-0008||NEGRO": "PAGO_PENDIENTE",
-        "OP-0008||ROJO": "PAGO_PENDIENTE",
-        "OP-0008||ROSA": "PAGO_PENDIENTE",
-        "OP-0008||SALMON": "PAGO_PENDIENTE",
-        "OP-0008||VERDE MANZANA": "PAGO_PENDIENTE",
-        "OP-0008||VERDE MENTA": "PAGO_PENDIENTE"
+        "OP-0008||AMARILLO": "ALISTAMIENTO",
+        "OP-0008||AZUL BEBE": "ALISTAMIENTO",
+        "OP-0008||AZUL OSCURO": "ALISTAMIENTO",
+        "OP-0008||BEIGE": "ALISTAMIENTO",
+        "OP-0008||BLANCO": "ALISTAMIENTO",
+        "OP-0008||CAMEL": "ALISTAMIENTO",
+        "OP-0008||CAMUFLADO AZUL": "ALISTAMIENTO",
+        "OP-0008||CAMUFLADO VERDE": "ALISTAMIENTO",
+        "OP-0008||GRIS CLARO": "ALISTAMIENTO",
+        "OP-0008||GRIS OSCURO": "ALISTAMIENTO",
+        "OP-0008||LILA": "ALISTAMIENTO",
+        "OP-0008||MARFIL": "ALISTAMIENTO",
+        "OP-0008||NEGRO": "ALISTAMIENTO",
+        "OP-0008||ROJO": "ALISTAMIENTO",
+        "OP-0008||ROSA": "ALISTAMIENTO",
+        "OP-0008||SALMON": "ALISTAMIENTO",
+        "OP-0008||VERDE MANZANA": "ALISTAMIENTO",
+        "OP-0008||VERDE MENTA": "ALISTAMIENTO"
       },
       "total_uds": 224,
       "updated_at": "2026-09-19"
@@ -8172,7 +8172,9 @@
         "rec_oversized_capota_1058__c82_25": true,
         "rec_oversized_capota_1058__c82_28": true,
         "rec_oversized_capota_1058__c82_30": true,
-        "rec_oversized_capota_1058__c82_31": true
+        "rec_oversized_capota_1058__c82_31": true,
+        "rec_oversized_capota_1058__c82_32||MORA LECHE": true,
+        "rec_oversized_capota_1058__c82_32||NEGRO": true
       },
       "consumibles_desagregado": {
         "rec_oversized_capota_1058__c82_20": true,
@@ -10447,20 +10449,20 @@
     },
     {
       "cantidades": {
-        "ROSA_T4": 12,
-        "ROSA_T6": 12,
-        "ROSA_T8": 12,
+        "AZUL BEBE_T10": 12,
+        "AZUL BEBE_T12": 12,
+        "AZUL BEBE_T14": 12,
+        "AZUL BEBE_T16": 12,
+        "AZUL BEBE_T4": 12,
+        "AZUL BEBE_T6": 12,
+        "AZUL BEBE_T8": 12,
         "ROSA_T10": 24,
         "ROSA_T12": 24,
         "ROSA_T14": 24,
         "ROSA_T16": 24,
-        "AZUL BEBE_T4": 12,
-        "AZUL BEBE_T6": 12,
-        "AZUL BEBE_T8": 12,
-        "AZUL BEBE_T10": 12,
-        "AZUL BEBE_T12": 12,
-        "AZUL BEBE_T14": 12,
-        "AZUL BEBE_T16": 12
+        "ROSA_T4": 12,
+        "ROSA_T6": 12,
+        "ROSA_T8": 12
       },
       "categoria": "CHAQUETAS",
       "colores": [
@@ -10495,14 +10497,30 @@
       "numero": 192,
       "referencias": [
         {
-          "nombre": "CHAQUETA LENTEJUELAS",
-          "ref": "",
+          "cantidades": {
+            "AZUL BEBE_T10": 12,
+            "AZUL BEBE_T12": 12,
+            "AZUL BEBE_T14": 12,
+            "AZUL BEBE_T16": 12,
+            "AZUL BEBE_T4": 12,
+            "AZUL BEBE_T6": 12,
+            "AZUL BEBE_T8": 12,
+            "ROSA_T10": 24,
+            "ROSA_T12": 24,
+            "ROSA_T14": 24,
+            "ROSA_T16": 24,
+            "ROSA_T4": 12,
+            "ROSA_T6": 12,
+            "ROSA_T8": 12
+          },
           "cat": "CHAQUETAS",
-          "vmo": 1151,
           "colores": [
             "ROSA",
             "AZUL BEBE"
           ],
+          "maquilador_id": "",
+          "nombre": "CHAQUETA LENTEJUELAS",
+          "ref": "",
           "tallas": [
             "T4",
             "T6",
@@ -10512,23 +10530,7 @@
             "T14",
             "T16"
           ],
-          "cantidades": {
-            "ROSA_T4": 12,
-            "ROSA_T6": 12,
-            "ROSA_T8": 12,
-            "ROSA_T10": 24,
-            "ROSA_T12": 24,
-            "ROSA_T14": 24,
-            "ROSA_T16": 24,
-            "AZUL BEBE_T4": 12,
-            "AZUL BEBE_T6": 12,
-            "AZUL BEBE_T8": 12,
-            "AZUL BEBE_T10": 12,
-            "AZUL BEBE_T12": 12,
-            "AZUL BEBE_T14": 12,
-            "AZUL BEBE_T16": 12
-          },
-          "maquilador_id": ""
+          "vmo": 1151
         }
       ],
       "subg_estados": {
