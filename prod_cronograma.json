@@ -3339,7 +3339,7 @@
     },
     {
       "color": "MARFIL",
-      "entregado": false,
+      "entregado": true,
       "fecha_compromiso": "2026-10-23",
       "fecha_entrada": "2026-10-07",
       "fecha_inicial": "2026-10-23",
@@ -3355,7 +3355,8 @@
       "op_id": "OP-0040",
       "op_nombre": "PANTALON DONATELLA",
       "satelite_id": "id_1791041869265_ydmh32xp5",
-      "uds": 84
+      "uds": 84,
+      "fecha_entrega_real": "2026-12-10"
     },
     {
       "color": "NEGRO",
@@ -5718,18 +5719,14 @@
       "uds": 72
     },
     {
+      "color": "CAFE",
+      "entregado": false,
+      "fecha_entrada": "2026-12-09",
       "id": "id_1796859578597_bngofx65f",
       "op_id": "OP-2026-201",
       "op_nombre": "SET BOMBER CORTA",
-      "color": "CAFE",
       "satelite_id": "id_1791041828921_s5369mflr",
-      "uds": 154,
-      "fecha_entrada": "2026-12-09",
-      "fecha_compromiso": null,
-      "fecha_inicial": null,
-      "historial": [],
-      "entregado": false,
-      "fecha_entrega_real": null
+      "uds": 154
     }
   ]
 }
