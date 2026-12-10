@@ -16247,24 +16247,24 @@
     },
     {
       "cantidades": {
-        "MARFIL_T4": 10,
-        "MARFIL_T8": 10,
+        "BEIGE_T10": 16,
+        "BEIGE_T12": 16,
+        "BEIGE_T14": 22,
+        "BEIGE_T16": 22,
+        "BEIGE_T4": 12,
+        "BEIGE_T6": 12,
+        "BEIGE_T8": 12,
         "MARFIL_T10": 21,
         "MARFIL_T12": 21,
         "MARFIL_T14": 21,
         "MARFIL_T16": 21,
-        "NEGRO_T8": 12,
+        "MARFIL_T4": 10,
+        "MARFIL_T8": 10,
         "NEGRO_T10": 23,
         "NEGRO_T12": 23,
         "NEGRO_T14": 23,
         "NEGRO_T16": 11,
-        "BEIGE_T4": 12,
-        "BEIGE_T6": 12,
-        "BEIGE_T8": 12,
-        "BEIGE_T10": 16,
-        "BEIGE_T12": 16,
-        "BEIGE_T14": 22,
-        "BEIGE_T16": 22
+        "NEGRO_T8": 12
       },
       "categoria": "CHAQUETAS",
       "colores": [
@@ -16295,15 +16295,35 @@
       "receta_nombre": "OVERSIZED CAPOTA - REF: 1058",
       "referencias": [
         {
-          "nombre": "OVERSIZED CAPOTA",
-          "ref": "1058",
+          "cantidades": {
+            "BEIGE_T10": 16,
+            "BEIGE_T12": 16,
+            "BEIGE_T14": 22,
+            "BEIGE_T16": 22,
+            "BEIGE_T4": 12,
+            "BEIGE_T6": 12,
+            "BEIGE_T8": 12,
+            "MARFIL_T10": 21,
+            "MARFIL_T12": 21,
+            "MARFIL_T14": 21,
+            "MARFIL_T16": 21,
+            "MARFIL_T4": 10,
+            "MARFIL_T8": 10,
+            "NEGRO_T10": 23,
+            "NEGRO_T12": 23,
+            "NEGRO_T14": 23,
+            "NEGRO_T16": 11,
+            "NEGRO_T8": 12
+          },
           "cat": "CHAQUETAS",
-          "vmo": 10510,
           "colores": [
             "MARFIL",
             "NEGRO",
             "BEIGE"
           ],
+          "maquilador_id": "",
+          "nombre": "OVERSIZED CAPOTA",
+          "ref": "1058",
           "tallas": [
             "T4",
             "T6",
@@ -16313,33 +16333,14 @@
             "T14",
             "T16"
           ],
-          "cantidades": {
-            "MARFIL_T4": 10,
-            "MARFIL_T8": 10,
-            "MARFIL_T10": 21,
-            "MARFIL_T12": 21,
-            "MARFIL_T14": 21,
-            "MARFIL_T16": 21,
-            "NEGRO_T8": 12,
-            "NEGRO_T10": 23,
-            "NEGRO_T12": 23,
-            "NEGRO_T14": 23,
-            "NEGRO_T16": 11,
-            "BEIGE_T4": 12,
-            "BEIGE_T6": 12,
-            "BEIGE_T8": 12,
-            "BEIGE_T10": 16,
-            "BEIGE_T12": 16,
-            "BEIGE_T14": 22,
-            "BEIGE_T16": 22
-          },
-          "maquilador_id": ""
+          "vmo": 10510
         }
       ],
       "subg_estados": {
         "OP-2026-243||CAMEL": "CORTE_POR_ALISTAR",
         "OP-2026-243||MARFIL": "PAGO_PENDIENTE",
-        "OP-2026-243||NEGRO": "PAGO_PENDIENTE"
+        "OP-2026-243||NEGRO": "PAGO_PENDIENTE",
+        "OP-2026-243||BEIGE": "EN_CONFECCION"
       },
       "tallas": [
         "T4",
@@ -16350,9 +16351,7 @@
         "T14",
         "T16"
       ],
-      "updated_at": "2026-12-10",
-      "diseno_origen_id": null,
-      "diseno_origen_nombre": null
+      "updated_at": "2026-12-10"
     },
     {
       "cantidades": {
