@@ -49339,22 +49339,38 @@
       "user": "Jefa de Producción"
     },
     {
-      "id": "evt_1797000860715_0xrln",
-      "ts": 1797000860715,
-      "user": "Jefa de Producción",
-      "tipo": "generar_ots",
-      "op_id": "OP-2026-127",
-      "op_nombre": "BEISBOLERA 2.0",
       "categoria": "CHAQUETAS",
-      "total_ots": 6,
-      "total_uds": 120,
       "colores": [
         "ROSA"
       ],
       "estado_inicial": "PENDIENTE_CORTAR",
+      "id": "evt_1797000860715_0xrln",
+      "op_id": "OP-2026-127",
+      "op_nombre": "BEISBOLERA 2.0",
       "referencias": [
         "BEISBOLERA 2.0"
-      ]
+      ],
+      "tipo": "generar_ots",
+      "total_ots": 6,
+      "total_uds": 120,
+      "ts": 1797000860715,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1797000872557_hd44n",
+      "ts": 1797000872557,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-127",
+      "op_nombre": "BEISBOLERA 2.0",
+      "referencia": "BEISBOLERA 2.0",
+      "color": "ROSA",
+      "talla": "todas las tallas",
+      "estado_anterior": "CORTE_POR_ALISTAR",
+      "estado_nuevo": "CORTE_POR_ALISTAR",
+      "bulk": true,
+      "uds": 120,
+      "motivo": "en insumos"
     }
   ]
 }
