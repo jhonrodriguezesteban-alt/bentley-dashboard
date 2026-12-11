@@ -9461,27 +9461,27 @@
     },
     {
       "cantidades": {
-        "AZUL OSCURO_T10": 12,
-        "AZUL OSCURO_T12": 16,
-        "AZUL OSCURO_T14": 16,
-        "AZUL OSCURO_T16": 16,
-        "AZUL OSCURO_T4": 8,
-        "AZUL OSCURO_T6": 12,
-        "AZUL OSCURO_T8": 12,
+        "CAFE_T4": 8,
+        "CAFE_T6": 12,
+        "CAFE_T8": 12,
         "CAFE_T10": 12,
         "CAFE_T12": 16,
         "CAFE_T14": 16,
         "CAFE_T16": 16,
-        "CAFE_T4": 8,
-        "CAFE_T6": 12,
-        "CAFE_T8": 12,
+        "AZUL OSCURO_T4": 8,
+        "AZUL OSCURO_T6": 12,
+        "AZUL OSCURO_T8": 12,
+        "AZUL OSCURO_T10": 12,
+        "AZUL OSCURO_T12": 16,
+        "AZUL OSCURO_T14": 16,
+        "AZUL OSCURO_T16": 16,
+        "GRIS CLARO_T4": 8,
+        "GRIS CLARO_T6": 12,
+        "GRIS CLARO_T8": 12,
         "GRIS CLARO_T10": 12,
         "GRIS CLARO_T12": 16,
         "GRIS CLARO_T14": 16,
-        "GRIS CLARO_T16": 16,
-        "GRIS CLARO_T4": 8,
-        "GRIS CLARO_T6": 12,
-        "GRIS CLARO_T8": 12
+        "GRIS CLARO_T16": 16
       },
       "categoria": "BUZOS",
       "colores": [
@@ -9521,38 +9521,15 @@
       "receta_nombre": "BUZO COUNTRY 2.0",
       "referencias": [
         {
-          "cantidades": {
-            "AZUL OSCURO_T10": 12,
-            "AZUL OSCURO_T12": 16,
-            "AZUL OSCURO_T14": 16,
-            "AZUL OSCURO_T16": 16,
-            "AZUL OSCURO_T4": 8,
-            "AZUL OSCURO_T6": 12,
-            "AZUL OSCURO_T8": 12,
-            "CAFE_T10": 12,
-            "CAFE_T12": 16,
-            "CAFE_T14": 16,
-            "CAFE_T16": 16,
-            "CAFE_T4": 8,
-            "CAFE_T6": 12,
-            "CAFE_T8": 12,
-            "GRIS CLARO_T10": 12,
-            "GRIS CLARO_T12": 16,
-            "GRIS CLARO_T14": 16,
-            "GRIS CLARO_T16": 16,
-            "GRIS CLARO_T4": 8,
-            "GRIS CLARO_T6": 12,
-            "GRIS CLARO_T8": 12
-          },
+          "nombre": "COUNTRY 2.0",
+          "ref": "1173",
           "cat": "BUZOS",
+          "vmo": 1151,
           "colores": [
             "CAFE",
             "AZUL OSCURO",
             "GRIS CLARO"
           ],
-          "maquilador_id": "",
-          "nombre": "COUNTRY 2.0",
-          "ref": "1173",
           "tallas": [
             "T4",
             "T6",
@@ -9562,8 +9539,30 @@
             "T14",
             "T16"
           ],
-          "totalUds": 276,
-          "vmo": 1151
+          "cantidades": {
+            "CAFE_T4": 8,
+            "CAFE_T6": 12,
+            "CAFE_T8": 12,
+            "CAFE_T10": 12,
+            "CAFE_T12": 16,
+            "CAFE_T14": 16,
+            "CAFE_T16": 16,
+            "AZUL OSCURO_T4": 8,
+            "AZUL OSCURO_T6": 12,
+            "AZUL OSCURO_T8": 12,
+            "AZUL OSCURO_T10": 12,
+            "AZUL OSCURO_T12": 16,
+            "AZUL OSCURO_T14": 16,
+            "AZUL OSCURO_T16": 16,
+            "GRIS CLARO_T4": 8,
+            "GRIS CLARO_T6": 12,
+            "GRIS CLARO_T8": 12,
+            "GRIS CLARO_T10": 12,
+            "GRIS CLARO_T12": 16,
+            "GRIS CLARO_T14": 16,
+            "GRIS CLARO_T16": 16
+          },
+          "maquilador_id": ""
         }
       ],
       "tallas": [
@@ -9584,7 +9583,10 @@
           "lineas": 4,
           "solicitud_id": "id_1795212991882_12chiqfxj"
         }
-      ]
+      ],
+      "updated_at": "2026-12-11",
+      "diseno_origen_id": null,
+      "diseno_origen_nombre": null
     },
     {
       "cantidades": {
