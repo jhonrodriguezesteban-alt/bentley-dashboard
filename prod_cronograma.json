@@ -4903,6 +4903,7 @@
       "entregado": true,
       "fecha_compromiso": "2026-12-10",
       "fecha_entrada": "2026-11-21",
+      "fecha_entrega_real": "2026-12-11",
       "fecha_inicial": "2026-12-10",
       "historial": [
         {
@@ -4916,8 +4917,7 @@
       "op_id": "OP-2026-240",
       "op_nombre": "CONJUNTO CHILLY",
       "satelite_id": "sat_11",
-      "uds": 75,
-      "fecha_entrega_real": "2026-12-11"
+      "uds": 75
     },
     {
       "color": "MARFIL",
@@ -5636,12 +5636,12 @@
       "color": "VINOTINTO",
       "entregado": true,
       "fecha_entrada": "2026-12-03",
+      "fecha_entrega_real": "2026-12-11",
       "id": "id_1796325767440_ffryw6ycl",
       "op_id": "OP-2026-201",
       "op_nombre": "SET BOMBER CORTA",
       "satelite_id": "id_1796252390932_o3w2iwujl",
-      "uds": 80,
-      "fecha_entrega_real": "2026-12-11"
+      "uds": 80
     },
     {
       "color": "MARFIL",
@@ -5752,6 +5752,20 @@
       "op_nombre": "OVERSIZED CAPOTA",
       "satelite_id": "id_1796910401691_fl8h6ofbi",
       "uds": 112
+    },
+    {
+      "id": "id_1797027779873_pvemsfen6",
+      "op_id": "OP-2026-201",
+      "op_nombre": "SET BOMBER CORTA",
+      "color": "ROSA",
+      "satelite_id": "id_1797027675800_wcpug6my8",
+      "uds": 80,
+      "fecha_entrada": "2026-12-11",
+      "fecha_compromiso": null,
+      "fecha_inicial": null,
+      "historial": [],
+      "entregado": false,
+      "fecha_entrega_real": null
     }
   ]
 }
