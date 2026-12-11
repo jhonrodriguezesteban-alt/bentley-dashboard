@@ -49280,20 +49280,31 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "AZUL BEBE",
+      "estado_anterior": "CORTE_POR_ALISTAR",
+      "estado_nuevo": "CORTE_POR_ALISTAR",
       "id": "evt_1797000604086_loebu",
-      "ts": 1797000604086,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "en insumos",
       "op_id": "OP-2026-192",
       "op_nombre": "CHAQUETA LENTEJUELAS",
       "referencia": "CHAQUETA LENTEJUELAS",
-      "color": "AZUL BEBE",
       "talla": "todas las tallas",
-      "estado_anterior": "CORTE_POR_ALISTAR",
-      "estado_nuevo": "CORTE_POR_ALISTAR",
-      "bulk": true,
+      "tipo": "estado_ot",
+      "ts": 1797000604086,
       "uds": 124,
-      "motivo": "en insumos"
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1797000674363_3dxgd",
+      "ts": 1797000674363,
+      "user": "Jefa de Producción",
+      "tipo": "editar_op_refs",
+      "op_id": "OP-2026-122",
+      "nombre": "COUNTRY 2.0",
+      "categoria": "BUZOS",
+      "colores": 3,
+      "refs": 1
     }
   ]
 }
