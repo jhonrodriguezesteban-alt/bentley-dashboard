@@ -9461,27 +9461,27 @@
     },
     {
       "cantidades": {
-        "CAFE_T4": 8,
-        "CAFE_T6": 12,
-        "CAFE_T8": 12,
-        "CAFE_T10": 12,
-        "CAFE_T12": 16,
-        "CAFE_T14": 16,
-        "CAFE_T16": 16,
-        "AZUL OSCURO_T4": 8,
-        "AZUL OSCURO_T6": 12,
-        "AZUL OSCURO_T8": 12,
         "AZUL OSCURO_T10": 12,
         "AZUL OSCURO_T12": 16,
         "AZUL OSCURO_T14": 16,
         "AZUL OSCURO_T16": 16,
-        "GRIS CLARO_T4": 8,
-        "GRIS CLARO_T6": 12,
-        "GRIS CLARO_T8": 12,
+        "AZUL OSCURO_T4": 8,
+        "AZUL OSCURO_T6": 12,
+        "AZUL OSCURO_T8": 12,
+        "CAFE_T10": 12,
+        "CAFE_T12": 16,
+        "CAFE_T14": 16,
+        "CAFE_T16": 16,
+        "CAFE_T4": 8,
+        "CAFE_T6": 12,
+        "CAFE_T8": 12,
         "GRIS CLARO_T10": 12,
         "GRIS CLARO_T12": 16,
         "GRIS CLARO_T14": 16,
-        "GRIS CLARO_T16": 16
+        "GRIS CLARO_T16": 16,
+        "GRIS CLARO_T4": 8,
+        "GRIS CLARO_T6": 12,
+        "GRIS CLARO_T8": 12
       },
       "categoria": "BUZOS",
       "colores": [
@@ -9521,15 +9521,38 @@
       "receta_nombre": "BUZO COUNTRY 2.0",
       "referencias": [
         {
-          "nombre": "COUNTRY 2.0",
-          "ref": "1173",
+          "cantidades": {
+            "AZUL OSCURO_T10": 12,
+            "AZUL OSCURO_T12": 16,
+            "AZUL OSCURO_T14": 16,
+            "AZUL OSCURO_T16": 16,
+            "AZUL OSCURO_T4": 8,
+            "AZUL OSCURO_T6": 12,
+            "AZUL OSCURO_T8": 12,
+            "CAFE_T10": 12,
+            "CAFE_T12": 16,
+            "CAFE_T14": 16,
+            "CAFE_T16": 16,
+            "CAFE_T4": 8,
+            "CAFE_T6": 12,
+            "CAFE_T8": 12,
+            "GRIS CLARO_T10": 12,
+            "GRIS CLARO_T12": 16,
+            "GRIS CLARO_T14": 16,
+            "GRIS CLARO_T16": 16,
+            "GRIS CLARO_T4": 8,
+            "GRIS CLARO_T6": 12,
+            "GRIS CLARO_T8": 12
+          },
           "cat": "BUZOS",
-          "vmo": 1151,
           "colores": [
             "CAFE",
             "AZUL OSCURO",
             "GRIS CLARO"
           ],
+          "maquilador_id": "",
+          "nombre": "COUNTRY 2.0",
+          "ref": "1173",
           "tallas": [
             "T4",
             "T6",
@@ -9539,32 +9562,13 @@
             "T14",
             "T16"
           ],
-          "cantidades": {
-            "CAFE_T4": 8,
-            "CAFE_T6": 12,
-            "CAFE_T8": 12,
-            "CAFE_T10": 12,
-            "CAFE_T12": 16,
-            "CAFE_T14": 16,
-            "CAFE_T16": 16,
-            "AZUL OSCURO_T4": 8,
-            "AZUL OSCURO_T6": 12,
-            "AZUL OSCURO_T8": 12,
-            "AZUL OSCURO_T10": 12,
-            "AZUL OSCURO_T12": 16,
-            "AZUL OSCURO_T14": 16,
-            "AZUL OSCURO_T16": 16,
-            "GRIS CLARO_T4": 8,
-            "GRIS CLARO_T6": 12,
-            "GRIS CLARO_T8": 12,
-            "GRIS CLARO_T10": 12,
-            "GRIS CLARO_T12": 16,
-            "GRIS CLARO_T14": 16,
-            "GRIS CLARO_T16": 16
-          },
-          "maquilador_id": ""
+          "vmo": 1151
         }
       ],
+      "subg_estados": {
+        "OP-2026-122||CAFE": "CORTE_POR_ALISTAR",
+        "OP-2026-122||GRIS CLARO": "CORTE_POR_ALISTAR"
+      },
       "tallas": [
         "T4",
         "T6",
@@ -9584,13 +9588,7 @@
           "solicitud_id": "id_1795212991882_12chiqfxj"
         }
       ],
-      "updated_at": "2026-12-11",
-      "diseno_origen_id": null,
-      "diseno_origen_nombre": null,
-      "subg_estados": {
-        "OP-2026-122||CAFE": "CORTE_POR_ALISTAR",
-        "OP-2026-122||GRIS CLARO": "CORTE_POR_ALISTAR"
-      }
+      "updated_at": "2026-12-11"
     },
     {
       "cantidades": {
@@ -9993,10 +9991,10 @@
         }
       ],
       "subg_estados": {
+        "OP-2026-127||CAFE": "CORTE_POR_ALISTAR",
         "OP-2026-127||GRIS OSCURO": "CORTE_POR_ALISTAR",
-        "OP-2026-127||VINOTINTO": "CORTE_POR_ALISTAR",
         "OP-2026-127||ROSA": "CORTE_POR_ALISTAR",
-        "OP-2026-127||CAFE": "CORTE_POR_ALISTAR"
+        "OP-2026-127||VINOTINTO": "CORTE_POR_ALISTAR"
       },
       "tallas": [
         "T6",
@@ -10459,20 +10457,20 @@
     },
     {
       "cantidades": {
-        "ROSA_T4": 12,
-        "ROSA_T6": 12,
-        "ROSA_T8": 12,
+        "AZUL BEBE_T10": 22,
+        "AZUL BEBE_T12": 22,
+        "AZUL BEBE_T14": 22,
+        "AZUL BEBE_T16": 22,
+        "AZUL BEBE_T4": 12,
+        "AZUL BEBE_T6": 12,
+        "AZUL BEBE_T8": 12,
         "ROSA_T10": 12,
         "ROSA_T12": 12,
         "ROSA_T14": 12,
         "ROSA_T16": 12,
-        "AZUL BEBE_T4": 12,
-        "AZUL BEBE_T6": 12,
-        "AZUL BEBE_T8": 12,
-        "AZUL BEBE_T10": 22,
-        "AZUL BEBE_T12": 22,
-        "AZUL BEBE_T14": 22,
-        "AZUL BEBE_T16": 22
+        "ROSA_T4": 12,
+        "ROSA_T6": 12,
+        "ROSA_T8": 12
       },
       "categoria": "CHAQUETAS",
       "colores": [
@@ -10507,14 +10505,30 @@
       "numero": 192,
       "referencias": [
         {
-          "nombre": "CHAQUETA LENTEJUELAS",
-          "ref": "",
+          "cantidades": {
+            "AZUL BEBE_T10": 22,
+            "AZUL BEBE_T12": 22,
+            "AZUL BEBE_T14": 22,
+            "AZUL BEBE_T16": 22,
+            "AZUL BEBE_T4": 12,
+            "AZUL BEBE_T6": 12,
+            "AZUL BEBE_T8": 12,
+            "ROSA_T10": 12,
+            "ROSA_T12": 12,
+            "ROSA_T14": 12,
+            "ROSA_T16": 12,
+            "ROSA_T4": 12,
+            "ROSA_T6": 12,
+            "ROSA_T8": 12
+          },
           "cat": "CHAQUETAS",
-          "vmo": 1151,
           "colores": [
             "ROSA",
             "AZUL BEBE"
           ],
+          "maquilador_id": "",
+          "nombre": "CHAQUETA LENTEJUELAS",
+          "ref": "",
           "tallas": [
             "T4",
             "T6",
@@ -10524,23 +10538,7 @@
             "T14",
             "T16"
           ],
-          "cantidades": {
-            "ROSA_T4": 12,
-            "ROSA_T6": 12,
-            "ROSA_T8": 12,
-            "ROSA_T10": 12,
-            "ROSA_T12": 12,
-            "ROSA_T14": 12,
-            "ROSA_T16": 12,
-            "AZUL BEBE_T4": 12,
-            "AZUL BEBE_T6": 12,
-            "AZUL BEBE_T8": 12,
-            "AZUL BEBE_T10": 22,
-            "AZUL BEBE_T12": 22,
-            "AZUL BEBE_T14": 22,
-            "AZUL BEBE_T16": 22
-          },
-          "maquilador_id": ""
+          "vmo": 1151
         }
       ],
       "subg_estados": {
@@ -11813,7 +11811,7 @@
       "subg_estados": {
         "OP-2026-202||AVENA": "CORTE_POR_ALISTAR",
         "OP-2026-202||CAFE": "ALISTAMIENTO",
-        "OP-2026-202||GRIS OSCURO": "EN_CONFECCION",
+        "OP-2026-202||GRIS OSCURO": "PAGO_PENDIENTE",
         "OP-2026-202||MARFIL": "ALISTAMIENTO",
         "OP-2026-202||NEGRO": "ALISTAMIENTO"
       },
