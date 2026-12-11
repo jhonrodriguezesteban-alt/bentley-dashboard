@@ -315,7 +315,7 @@
       "cortador": "Corte Carbajal",
       "created_at": "2026-01-21",
       "created_by": "migrado_matriz",
-      "estado_op": "EN_PROCESO",
+      "estado_op": "PAGO_PENDIENTE",
       "fecha_op": "2026-01-21",
       "id": "OP-0008",
       "migrado": true,
@@ -390,24 +390,24 @@
         }
       ],
       "subg_estados": {
-        "OP-0008||AMARILLO": "ALISTAMIENTO",
-        "OP-0008||AZUL BEBE": "ALISTAMIENTO",
-        "OP-0008||AZUL OSCURO": "ALISTAMIENTO",
-        "OP-0008||BEIGE": "ALISTAMIENTO",
-        "OP-0008||BLANCO": "ALISTAMIENTO",
-        "OP-0008||CAMEL": "ALISTAMIENTO",
-        "OP-0008||CAMUFLADO AZUL": "ALISTAMIENTO",
-        "OP-0008||CAMUFLADO VERDE": "ALISTAMIENTO",
-        "OP-0008||GRIS CLARO": "ALISTAMIENTO",
-        "OP-0008||GRIS OSCURO": "ALISTAMIENTO",
-        "OP-0008||LILA": "ALISTAMIENTO",
-        "OP-0008||MARFIL": "ALISTAMIENTO",
-        "OP-0008||NEGRO": "ALISTAMIENTO",
-        "OP-0008||ROJO": "ALISTAMIENTO",
-        "OP-0008||ROSA": "ALISTAMIENTO",
-        "OP-0008||SALMON": "ALISTAMIENTO",
-        "OP-0008||VERDE MANZANA": "ALISTAMIENTO",
-        "OP-0008||VERDE MENTA": "ALISTAMIENTO"
+        "OP-0008||AMARILLO": "PAGO_PENDIENTE",
+        "OP-0008||AZUL BEBE": "PAGO_PENDIENTE",
+        "OP-0008||AZUL OSCURO": "PAGO_PENDIENTE",
+        "OP-0008||BEIGE": "PAGO_PENDIENTE",
+        "OP-0008||BLANCO": "PAGO_PENDIENTE",
+        "OP-0008||CAMEL": "PAGO_PENDIENTE",
+        "OP-0008||CAMUFLADO AZUL": "PAGO_PENDIENTE",
+        "OP-0008||CAMUFLADO VERDE": "PAGO_PENDIENTE",
+        "OP-0008||GRIS CLARO": "PAGO_PENDIENTE",
+        "OP-0008||GRIS OSCURO": "PAGO_PENDIENTE",
+        "OP-0008||LILA": "PAGO_PENDIENTE",
+        "OP-0008||MARFIL": "PAGO_PENDIENTE",
+        "OP-0008||NEGRO": "PAGO_PENDIENTE",
+        "OP-0008||ROJO": "PAGO_PENDIENTE",
+        "OP-0008||ROSA": "PAGO_PENDIENTE",
+        "OP-0008||SALMON": "PAGO_PENDIENTE",
+        "OP-0008||VERDE MANZANA": "PAGO_PENDIENTE",
+        "OP-0008||VERDE MENTA": "PAGO_PENDIENTE"
       },
       "total_uds": 224,
       "updated_at": "2026-09-19"
@@ -10880,7 +10880,7 @@
         "OP-2026-194||AZUL OSCURO": "EN_CONFECCION",
         "OP-2026-194||CAFE": "POR_REVISAR",
         "OP-2026-194||ROJO": "POR_REVISAR",
-        "OP-2026-194||ROSA": "ALISTAMIENTO"
+        "OP-2026-194||ROSA": "PAGO_PENDIENTE"
       },
       "tallas": [
         "T4",
@@ -11658,7 +11658,7 @@
         "OP-2026-201||GRIS CLARO": "EN_CONFECCION",
         "OP-2026-201||MARFIL": "EN_CONFECCION",
         "OP-2026-201||ROSA": "CORTE_POR_ALISTAR",
-        "OP-2026-201||VINOTINTO": "ALISTAMIENTO"
+        "OP-2026-201||VINOTINTO": "PAGO_PENDIENTE"
       },
       "tallas": [
         "T6",
@@ -11814,10 +11814,10 @@
       ],
       "subg_estados": {
         "OP-2026-202||AVENA": "CORTE_POR_ALISTAR",
-        "OP-2026-202||CAFE": "ALISTAMIENTO",
+        "OP-2026-202||CAFE": "PAGO_PENDIENTE",
         "OP-2026-202||GRIS OSCURO": "PAGO_PENDIENTE",
-        "OP-2026-202||MARFIL": "ALISTAMIENTO",
-        "OP-2026-202||NEGRO": "ALISTAMIENTO"
+        "OP-2026-202||MARFIL": "PAGO_PENDIENTE",
+        "OP-2026-202||NEGRO": "PAGO_PENDIENTE"
       },
       "tallas": [
         "T6",
