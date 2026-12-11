@@ -49269,15 +49269,31 @@
       "user": "Jefa de Producción"
     },
     {
-      "id": "evt_1797000533238_vr4zv",
-      "ts": 1797000533238,
-      "user": "Jefa de Producción",
-      "tipo": "editar_op_refs",
-      "op_id": "OP-2026-192",
-      "nombre": "CHAQUETA LENTEJUELAS",
       "categoria": "CHAQUETAS",
       "colores": 2,
-      "refs": 1
+      "id": "evt_1797000533238_vr4zv",
+      "nombre": "CHAQUETA LENTEJUELAS",
+      "op_id": "OP-2026-192",
+      "refs": 1,
+      "tipo": "editar_op_refs",
+      "ts": 1797000533238,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1797000604086_loebu",
+      "ts": 1797000604086,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-192",
+      "op_nombre": "CHAQUETA LENTEJUELAS",
+      "referencia": "CHAQUETA LENTEJUELAS",
+      "color": "AZUL BEBE",
+      "talla": "todas las tallas",
+      "estado_anterior": "CORTE_POR_ALISTAR",
+      "estado_nuevo": "CORTE_POR_ALISTAR",
+      "bulk": true,
+      "uds": 124,
+      "motivo": "en insumos"
     }
   ]
 }
