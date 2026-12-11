@@ -50586,13 +50586,29 @@
       "user": "Carolina Telles"
     },
     {
+      "capacidad": 0,
       "id": "evt_1797027675801_uyqch",
-      "ts": 1797027675801,
-      "user": "Jefa de Producción",
-      "tipo": "satelite_crear",
       "nombre": "CLARA EMILCE RIVERA",
       "personas": 1,
-      "capacidad": 0
+      "tipo": "satelite_crear",
+      "ts": 1797027675801,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1797027780013_n0i35",
+      "ts": 1797027780013,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-201",
+      "op_nombre": "SET BOMBER CORTA",
+      "referencia": "SET BOMBER CORTA",
+      "color": "ROSA",
+      "talla": "todas las tallas",
+      "estado_anterior": "EN_CONFECCION",
+      "estado_nuevo": "EN_CONFECCION",
+      "bulk": true,
+      "uds": 80,
+      "motivo": "EN TALLER"
     }
   ]
 }
