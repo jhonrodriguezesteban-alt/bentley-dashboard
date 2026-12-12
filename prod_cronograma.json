@@ -4260,7 +4260,7 @@
     },
     {
       "color": "MISO - BEIGE 322",
-      "entregado": false,
+      "entregado": true,
       "fecha_compromiso": "2026-11-13",
       "fecha_entrada": "2026-10-30",
       "fecha_inicial": "2026-11-13",
@@ -4276,7 +4276,8 @@
       "op_id": "OP-2026-228",
       "op_nombre": "CAMIBUSO HOUSER",
       "satelite_id": "id_1791041828921_s5369mflr",
-      "uds": 88
+      "uds": 88,
+      "fecha_entrega_real": "2026-12-12"
     },
     {
       "color": "MISO - NEGRO 200",
@@ -4954,18 +4955,18 @@
           "motivo": "Asignación inicial"
         },
         {
+          "at": "2026-12-12",
+          "by": "Jefa de Producción",
           "fecha_anterior": "2026-12-12",
           "fecha_nueva": "2026-12-14",
-          "motivo": "Reubicado en tablero",
-          "by": "Jefa de Producción",
-          "at": "2026-12-12"
+          "motivo": "Reubicado en tablero"
         },
         {
+          "at": "2026-12-12",
+          "by": "Jefa de Producción",
           "fecha_anterior": "2026-12-14",
           "fecha_nueva": "2026-12-16",
-          "motivo": "Reubicado en tablero",
-          "by": "Jefa de Producción",
-          "at": "2026-12-12"
+          "motivo": "Reubicado en tablero"
         }
       ],
       "id": "id_1795547762458_8xkd21wji",
@@ -5243,11 +5244,11 @@
           "motivo": "Asignación inicial"
         },
         {
+          "at": "2026-12-12",
+          "by": "Jefa de Producción",
           "fecha_anterior": "2026-12-12",
           "fecha_nueva": "2026-12-14",
-          "motivo": "Reubicado en tablero",
-          "by": "Jefa de Producción",
-          "at": "2026-12-12"
+          "motivo": "Reubicado en tablero"
         }
       ],
       "id": "id_1795802341934_h50ewx46l",
@@ -5775,18 +5776,14 @@
       "uds": 112
     },
     {
+      "color": "ROSA",
+      "entregado": false,
+      "fecha_entrada": "2026-12-11",
       "id": "id_1797027779873_pvemsfen6",
       "op_id": "OP-2026-201",
       "op_nombre": "SET BOMBER CORTA",
-      "color": "ROSA",
       "satelite_id": "id_1797027675800_wcpug6my8",
-      "uds": 80,
-      "fecha_entrada": "2026-12-11",
-      "fecha_compromiso": null,
-      "fecha_inicial": null,
-      "historial": [],
-      "entregado": false,
-      "fecha_entrega_real": null
+      "uds": 80
     }
   ]
 }
