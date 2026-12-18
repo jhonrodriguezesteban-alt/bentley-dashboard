@@ -9566,9 +9566,9 @@
         }
       ],
       "subg_estados": {
+        "OP-2026-122||AZUL OSCURO": "POR_REVISAR",
         "OP-2026-122||CAFE": "CORTE_POR_ALISTAR",
-        "OP-2026-122||GRIS CLARO": "CORTE_POR_ALISTAR",
-        "OP-2026-122||AZUL OSCURO": "POR_REVISAR"
+        "OP-2026-122||GRIS CLARO": "CORTE_POR_ALISTAR"
       },
       "tallas": [
         "T4",
@@ -9593,36 +9593,35 @@
     },
     {
       "cantidades": {
-        "CAMEL_T10": 16,
-        "CAMEL_T12": 16,
-        "CAMEL_T14": 16,
-        "CAMEL_T16": 16,
-        "CAMEL_T6": 8,
-        "CAMEL_T8": 8,
-        "GRIS OSCURO_T10": 17,
-        "GRIS OSCURO_T12": 17,
-        "GRIS OSCURO_T14": 17,
-        "GRIS OSCURO_T16": 17,
-        "GRIS OSCURO_T6": 10,
-        "GRIS OSCURO_T8": 10,
-        "MORA LECHE_T10": 11,
-        "MORA LECHE_T12": 11,
-        "MORA LECHE_T14": 11,
-        "MORA LECHE_T16": 11,
-        "MORA LECHE_T6": 8,
-        "MORA LECHE_T8": 8,
+        "NEGRO_T6": 8,
         "NEGRO_T10": 19,
         "NEGRO_T12": 19,
         "NEGRO_T14": 19,
-        "NEGRO_T16": 19,
-        "NEGRO_T6": 8,
-        "NEGRO_T8": 8,
+        "NEGRO_T16": 11,
+        "VERDE MILITAR_T6": 8,
+        "VERDE MILITAR_T8": 8,
         "VERDE MILITAR_T10": 16,
         "VERDE MILITAR_T12": 16,
         "VERDE MILITAR_T14": 16,
         "VERDE MILITAR_T16": 16,
-        "VERDE MILITAR_T6": 8,
-        "VERDE MILITAR_T8": 8
+        "CAMEL_T6": 8,
+        "CAMEL_T8": 8,
+        "CAMEL_T10": 16,
+        "CAMEL_T12": 16,
+        "CAMEL_T14": 16,
+        "CAMEL_T16": 16,
+        "GRIS OSCURO_T6": 10,
+        "GRIS OSCURO_T8": 10,
+        "GRIS OSCURO_T10": 17,
+        "GRIS OSCURO_T12": 17,
+        "GRIS OSCURO_T14": 17,
+        "GRIS OSCURO_T16": 17,
+        "MORA LECHE_T6": 8,
+        "MORA LECHE_T8": 8,
+        "MORA LECHE_T10": 11,
+        "MORA LECHE_T12": 11,
+        "MORA LECHE_T14": 11,
+        "MORA LECHE_T16": 11
       },
       "categoria": "CHAQUETAS",
       "colores": [
@@ -9668,39 +9667,10 @@
       "receta_nombre": "OVERSIZED CAPOTA - REF: 1058",
       "referencias": [
         {
-          "cantidades": {
-            "CAMEL_T10": 16,
-            "CAMEL_T12": 16,
-            "CAMEL_T14": 16,
-            "CAMEL_T16": 16,
-            "CAMEL_T6": 8,
-            "CAMEL_T8": 8,
-            "GRIS OSCURO_T10": 17,
-            "GRIS OSCURO_T12": 17,
-            "GRIS OSCURO_T14": 17,
-            "GRIS OSCURO_T16": 17,
-            "GRIS OSCURO_T6": 10,
-            "GRIS OSCURO_T8": 10,
-            "MORA LECHE_T10": 11,
-            "MORA LECHE_T12": 11,
-            "MORA LECHE_T14": 11,
-            "MORA LECHE_T16": 11,
-            "MORA LECHE_T6": 8,
-            "MORA LECHE_T8": 8,
-            "NEGRO_T10": 19,
-            "NEGRO_T12": 19,
-            "NEGRO_T14": 19,
-            "NEGRO_T16": 19,
-            "NEGRO_T6": 8,
-            "NEGRO_T8": 8,
-            "VERDE MILITAR_T10": 16,
-            "VERDE MILITAR_T12": 16,
-            "VERDE MILITAR_T14": 16,
-            "VERDE MILITAR_T16": 16,
-            "VERDE MILITAR_T6": 8,
-            "VERDE MILITAR_T8": 8
-          },
+          "nombre": "OVERSIZED CAPOTA",
+          "ref": "1058",
           "cat": "CHAQUETAS",
+          "vmo": 10510,
           "colores": [
             "NEGRO",
             "VERDE MILITAR",
@@ -9708,9 +9678,6 @@
             "GRIS OSCURO",
             "MORA LECHE"
           ],
-          "maquilador_id": "",
-          "nombre": "OVERSIZED CAPOTA",
-          "ref": "1058",
           "tallas": [
             "T6",
             "T8",
@@ -9719,7 +9686,38 @@
             "T14",
             "T16"
           ],
-          "vmo": 10510
+          "cantidades": {
+            "NEGRO_T6": 8,
+            "NEGRO_T10": 19,
+            "NEGRO_T12": 19,
+            "NEGRO_T14": 19,
+            "NEGRO_T16": 11,
+            "VERDE MILITAR_T6": 8,
+            "VERDE MILITAR_T8": 8,
+            "VERDE MILITAR_T10": 16,
+            "VERDE MILITAR_T12": 16,
+            "VERDE MILITAR_T14": 16,
+            "VERDE MILITAR_T16": 16,
+            "CAMEL_T6": 8,
+            "CAMEL_T8": 8,
+            "CAMEL_T10": 16,
+            "CAMEL_T12": 16,
+            "CAMEL_T14": 16,
+            "CAMEL_T16": 16,
+            "GRIS OSCURO_T6": 10,
+            "GRIS OSCURO_T8": 10,
+            "GRIS OSCURO_T10": 17,
+            "GRIS OSCURO_T12": 17,
+            "GRIS OSCURO_T14": 17,
+            "GRIS OSCURO_T16": 17,
+            "MORA LECHE_T6": 8,
+            "MORA LECHE_T8": 8,
+            "MORA LECHE_T10": 11,
+            "MORA LECHE_T12": 11,
+            "MORA LECHE_T14": 11,
+            "MORA LECHE_T16": 11
+          },
+          "maquilador_id": ""
         }
       ],
       "subg_estados": {
@@ -9742,7 +9740,9 @@
         "GRIS OSCURO": true,
         "NEGRO": true
       },
-      "updated_at": "2026-11-06"
+      "updated_at": "2026-12-18",
+      "diseno_origen_id": null,
+      "diseno_origen_nombre": null
     },
     {
       "cantidades": {
@@ -17239,20 +17239,20 @@
     },
     {
       "cantidades": {
-        "LOVELY- MARFIL_T4": 11,
-        "LOVELY- MARFIL_T6": 11,
-        "LOVELY- MARFIL_T8": 17,
+        "CANADA- MARFIL_T10": 17,
+        "CANADA- MARFIL_T12": 17,
+        "CANADA- MARFIL_T14": 17,
+        "CANADA- MARFIL_T16": 17,
+        "CANADA- MARFIL_T4": 11,
+        "CANADA- MARFIL_T6": 11,
+        "CANADA- MARFIL_T8": 17,
         "LOVELY- MARFIL_T10": 17,
         "LOVELY- MARFIL_T12": 17,
         "LOVELY- MARFIL_T14": 17,
         "LOVELY- MARFIL_T16": 17,
-        "CANADA- MARFIL_T4": 11,
-        "CANADA- MARFIL_T6": 11,
-        "CANADA- MARFIL_T8": 17,
-        "CANADA- MARFIL_T10": 17,
-        "CANADA- MARFIL_T12": 17,
-        "CANADA- MARFIL_T14": 17,
-        "CANADA- MARFIL_T16": 17
+        "LOVELY- MARFIL_T4": 11,
+        "LOVELY- MARFIL_T6": 11,
+        "LOVELY- MARFIL_T8": 17
       },
       "categoria": "BUZOS",
       "colores": [
@@ -17278,14 +17278,30 @@
       "receta_nombre": "RANGLAND SOFT - REF: 1105",
       "referencias": [
         {
-          "nombre": "RANGLAND SOFT",
-          "ref": "1105",
+          "cantidades": {
+            "CANADA- MARFIL_T10": 17,
+            "CANADA- MARFIL_T12": 17,
+            "CANADA- MARFIL_T14": 17,
+            "CANADA- MARFIL_T16": 17,
+            "CANADA- MARFIL_T4": 11,
+            "CANADA- MARFIL_T6": 11,
+            "CANADA- MARFIL_T8": 17,
+            "LOVELY- MARFIL_T10": 17,
+            "LOVELY- MARFIL_T12": 17,
+            "LOVELY- MARFIL_T14": 17,
+            "LOVELY- MARFIL_T16": 17,
+            "LOVELY- MARFIL_T4": 11,
+            "LOVELY- MARFIL_T6": 11,
+            "LOVELY- MARFIL_T8": 17
+          },
           "cat": "BUZOS",
-          "vmo": 5781,
           "colores": [
             "LOVELY- MARFIL",
             "CANADA- MARFIL"
           ],
+          "maquilador_id": "",
+          "nombre": "RANGLAND SOFT",
+          "ref": "1105",
           "tallas": [
             "T4",
             "T6",
@@ -17295,23 +17311,7 @@
             "T14",
             "T16"
           ],
-          "cantidades": {
-            "LOVELY- MARFIL_T4": 11,
-            "LOVELY- MARFIL_T6": 11,
-            "LOVELY- MARFIL_T8": 17,
-            "LOVELY- MARFIL_T10": 17,
-            "LOVELY- MARFIL_T12": 17,
-            "LOVELY- MARFIL_T14": 17,
-            "LOVELY- MARFIL_T16": 17,
-            "CANADA- MARFIL_T4": 11,
-            "CANADA- MARFIL_T6": 11,
-            "CANADA- MARFIL_T8": 17,
-            "CANADA- MARFIL_T10": 17,
-            "CANADA- MARFIL_T12": 17,
-            "CANADA- MARFIL_T14": 17,
-            "CANADA- MARFIL_T16": 17
-          },
-          "maquilador_id": ""
+          "vmo": 5781
         }
       ],
       "subg_estados": {
@@ -17338,9 +17338,7 @@
           "solicitud_id": "id_1795016532858_h1k8bkk42"
         }
       ],
-      "updated_at": "2026-12-16",
-      "diseno_origen_id": null,
-      "diseno_origen_nombre": null
+      "updated_at": "2026-12-16"
     },
     {
       "cantidades": {
