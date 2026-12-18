@@ -4600,6 +4600,7 @@
       "entregado": true,
       "fecha_compromiso": "2026-11-28",
       "fecha_entrada": "2026-11-11",
+      "fecha_entrega_real": "2026-12-18",
       "fecha_inicial": "2026-11-28",
       "historial": [
         {
@@ -4613,14 +4614,14 @@
       "op_id": "OP-2026-229",
       "op_nombre": "PANTALON HOUSER",
       "satelite_id": "id_1792708381586_ojk8nscek",
-      "uds": 139,
-      "fecha_entrega_real": "2026-12-18"
+      "uds": 139
     },
     {
       "color": "MISO - BEIGE 322",
       "entregado": true,
       "fecha_compromiso": "2026-11-28",
       "fecha_entrada": "2026-11-11",
+      "fecha_entrega_real": "2026-12-18",
       "fecha_inicial": "2026-11-28",
       "historial": [
         {
@@ -4634,14 +4635,14 @@
       "op_id": "OP-2026-229",
       "op_nombre": "PANTALON HOUSER",
       "satelite_id": "id_1792708381586_ojk8nscek",
-      "uds": 109,
-      "fecha_entrega_real": "2026-12-18"
+      "uds": 109
     },
     {
       "color": "MISO - NEGRO 200",
       "entregado": true,
       "fecha_compromiso": "2026-11-28",
       "fecha_entrada": "2026-11-11",
+      "fecha_entrega_real": "2026-12-18",
       "fecha_inicial": "2026-11-28",
       "historial": [
         {
@@ -4655,8 +4656,7 @@
       "op_id": "OP-2026-229",
       "op_nombre": "PANTALON HOUSER",
       "satelite_id": "id_1792708381586_ojk8nscek",
-      "uds": 133,
-      "fecha_entrega_real": "2026-12-18"
+      "uds": 133
     },
     {
       "color": "NEGRO",
@@ -4725,6 +4725,7 @@
       "entregado": true,
       "fecha_compromiso": "2026-12-12",
       "fecha_entrada": "2026-11-13",
+      "fecha_entrega_real": "2026-12-18",
       "fecha_inicial": "2026-12-12",
       "historial": [
         {
@@ -4738,8 +4739,7 @@
       "op_id": "OP-2026-231",
       "op_nombre": "VESTIDO MINI DRESS",
       "satelite_id": "id_1785259712827_cwczmsu5r",
-      "uds": 86,
-      "fecha_entrega_real": "2026-12-18"
+      "uds": 86
     },
     {
       "color": "ROSA",
@@ -4993,6 +4993,7 @@
       "entregado": true,
       "fecha_compromiso": "2026-12-09",
       "fecha_entrada": "2026-11-24",
+      "fecha_entrega_real": "2026-12-18",
       "fecha_inicial": "2026-12-09",
       "historial": [
         {
@@ -5006,8 +5007,7 @@
       "op_id": "OP-2026-242",
       "op_nombre": "RANGLAND SOFT",
       "satelite_id": "id_1795183403829_4t0yyi9va",
-      "uds": 99,
-      "fecha_entrega_real": "2026-12-18"
+      "uds": 99
     },
     {
       "color": "VINOTINTO",
@@ -5188,6 +5188,7 @@
       "entregado": true,
       "fecha_compromiso": "2026-12-14",
       "fecha_entrada": "2026-11-26",
+      "fecha_entrega_real": "2026-12-18",
       "fecha_inicial": "2026-12-14",
       "historial": [
         {
@@ -5201,8 +5202,7 @@
       "op_id": "OP-2026-194",
       "op_nombre": "HOODIE RANGLAND PAÑO ALGODON ABIERTO",
       "satelite_id": "sat_04",
-      "uds": 112,
-      "fecha_entrega_real": "2026-12-18"
+      "uds": 112
     },
     {
       "color": "AZUL OSCURO",
@@ -5390,7 +5390,7 @@
     },
     {
       "color": "CAFE",
-      "entregado": false,
+      "entregado": true,
       "fecha_compromiso": "2026-12-15",
       "fecha_entrada": "2026-12-01",
       "fecha_inicial": "2026-12-15",
@@ -5406,7 +5406,8 @@
       "op_id": "OP-2026-193",
       "op_nombre": "CHALECO PUFFY",
       "satelite_id": "sat_22",
-      "uds": 76
+      "uds": 76,
+      "fecha_entrega_real": "2026-12-18"
     },
     {
       "color": "VERDE MILITAR",
@@ -5808,18 +5809,14 @@
       "uds": 80
     },
     {
+      "color": "AVENA",
+      "entregado": false,
+      "fecha_entrada": "2026-12-18",
       "id": "id_1797606067294_wyno8qw6g",
       "op_id": "OP-2026-202",
       "op_nombre": "PANTALON CHICAGO",
-      "color": "AVENA",
       "satelite_id": "id_1797605972857_5tpp3it2p",
-      "uds": 84,
-      "fecha_entrada": "2026-12-18",
-      "fecha_compromiso": null,
-      "fecha_inicial": null,
-      "historial": [],
-      "entregado": false,
-      "fecha_entrega_real": null
+      "uds": 84
     }
   ]
 }
