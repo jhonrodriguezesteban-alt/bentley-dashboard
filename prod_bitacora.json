@@ -52915,19 +52915,35 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "GRIS CLARO",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1797606551491_xebby",
-      "ts": 1797606551491,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-231",
       "op_nombre": "VESTIDO MINI DRESS",
       "referencia": "VESTIDO MINI DRESS",
-      "color": "GRIS CLARO",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1797606551491,
+      "uds": 126,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1797606681286_hcrwo",
+      "ts": 1797606681286,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-194",
+      "op_nombre": "HOODIE RANGLAND PAÑO ALGODON ABIERTO",
+      "referencia": "HOODIE RANGLAND PAÑO ALGODON ABIERTO",
+      "color": "AZUL BEBE",
       "talla": "todas las tallas",
       "estado_anterior": "ENTREGADO",
       "estado_nuevo": "ENTREGADO",
       "bulk": true,
-      "uds": 126,
+      "uds": 112,
       "motivo": "ENTREGADO"
     }
   ]
