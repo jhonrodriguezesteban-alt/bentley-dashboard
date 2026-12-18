@@ -307,7 +307,9 @@
         "rec_buzo_yinky_1046__c19_20": true,
         "rec_buzo_yinky_1046__c19_24": true,
         "rec_buzo_yinky_1046__c19_25": true,
-        "rec_buzo_yinky_1046__c19_26": false
+        "rec_buzo_yinky_1046__c19_26": false,
+        "rec_buzo_yinky_1046__c19_26||SALMON": true,
+        "rec_buzo_yinky_1046__c19_26||VERDE MANZANA": true
       },
       "consumibles_desagregado": {
         "rec_buzo_yinky_1046__c19_26": true
@@ -9593,35 +9595,35 @@
     },
     {
       "cantidades": {
-        "NEGRO_T6": 8,
-        "NEGRO_T10": 19,
-        "NEGRO_T12": 19,
-        "NEGRO_T14": 19,
-        "NEGRO_T16": 11,
-        "VERDE MILITAR_T6": 8,
-        "VERDE MILITAR_T8": 8,
-        "VERDE MILITAR_T10": 16,
-        "VERDE MILITAR_T12": 16,
-        "VERDE MILITAR_T14": 16,
-        "VERDE MILITAR_T16": 16,
-        "CAMEL_T6": 8,
-        "CAMEL_T8": 8,
         "CAMEL_T10": 16,
         "CAMEL_T12": 16,
         "CAMEL_T14": 16,
         "CAMEL_T16": 16,
-        "GRIS OSCURO_T6": 10,
-        "GRIS OSCURO_T8": 10,
+        "CAMEL_T6": 8,
+        "CAMEL_T8": 8,
         "GRIS OSCURO_T10": 17,
         "GRIS OSCURO_T12": 17,
         "GRIS OSCURO_T14": 17,
         "GRIS OSCURO_T16": 17,
-        "MORA LECHE_T6": 8,
-        "MORA LECHE_T8": 8,
+        "GRIS OSCURO_T6": 10,
+        "GRIS OSCURO_T8": 10,
         "MORA LECHE_T10": 11,
         "MORA LECHE_T12": 11,
         "MORA LECHE_T14": 11,
-        "MORA LECHE_T16": 11
+        "MORA LECHE_T16": 11,
+        "MORA LECHE_T6": 8,
+        "MORA LECHE_T8": 8,
+        "NEGRO_T10": 19,
+        "NEGRO_T12": 19,
+        "NEGRO_T14": 19,
+        "NEGRO_T16": 11,
+        "NEGRO_T6": 8,
+        "VERDE MILITAR_T10": 16,
+        "VERDE MILITAR_T12": 16,
+        "VERDE MILITAR_T14": 16,
+        "VERDE MILITAR_T16": 16,
+        "VERDE MILITAR_T6": 8,
+        "VERDE MILITAR_T8": 8
       },
       "categoria": "CHAQUETAS",
       "colores": [
@@ -9667,10 +9669,38 @@
       "receta_nombre": "OVERSIZED CAPOTA - REF: 1058",
       "referencias": [
         {
-          "nombre": "OVERSIZED CAPOTA",
-          "ref": "1058",
+          "cantidades": {
+            "CAMEL_T10": 16,
+            "CAMEL_T12": 16,
+            "CAMEL_T14": 16,
+            "CAMEL_T16": 16,
+            "CAMEL_T6": 8,
+            "CAMEL_T8": 8,
+            "GRIS OSCURO_T10": 17,
+            "GRIS OSCURO_T12": 17,
+            "GRIS OSCURO_T14": 17,
+            "GRIS OSCURO_T16": 17,
+            "GRIS OSCURO_T6": 10,
+            "GRIS OSCURO_T8": 10,
+            "MORA LECHE_T10": 11,
+            "MORA LECHE_T12": 11,
+            "MORA LECHE_T14": 11,
+            "MORA LECHE_T16": 11,
+            "MORA LECHE_T6": 8,
+            "MORA LECHE_T8": 8,
+            "NEGRO_T10": 19,
+            "NEGRO_T12": 19,
+            "NEGRO_T14": 19,
+            "NEGRO_T16": 11,
+            "NEGRO_T6": 8,
+            "VERDE MILITAR_T10": 16,
+            "VERDE MILITAR_T12": 16,
+            "VERDE MILITAR_T14": 16,
+            "VERDE MILITAR_T16": 16,
+            "VERDE MILITAR_T6": 8,
+            "VERDE MILITAR_T8": 8
+          },
           "cat": "CHAQUETAS",
-          "vmo": 10510,
           "colores": [
             "NEGRO",
             "VERDE MILITAR",
@@ -9678,6 +9708,9 @@
             "GRIS OSCURO",
             "MORA LECHE"
           ],
+          "maquilador_id": "",
+          "nombre": "OVERSIZED CAPOTA",
+          "ref": "1058",
           "tallas": [
             "T6",
             "T8",
@@ -9686,38 +9719,7 @@
             "T14",
             "T16"
           ],
-          "cantidades": {
-            "NEGRO_T6": 8,
-            "NEGRO_T10": 19,
-            "NEGRO_T12": 19,
-            "NEGRO_T14": 19,
-            "NEGRO_T16": 11,
-            "VERDE MILITAR_T6": 8,
-            "VERDE MILITAR_T8": 8,
-            "VERDE MILITAR_T10": 16,
-            "VERDE MILITAR_T12": 16,
-            "VERDE MILITAR_T14": 16,
-            "VERDE MILITAR_T16": 16,
-            "CAMEL_T6": 8,
-            "CAMEL_T8": 8,
-            "CAMEL_T10": 16,
-            "CAMEL_T12": 16,
-            "CAMEL_T14": 16,
-            "CAMEL_T16": 16,
-            "GRIS OSCURO_T6": 10,
-            "GRIS OSCURO_T8": 10,
-            "GRIS OSCURO_T10": 17,
-            "GRIS OSCURO_T12": 17,
-            "GRIS OSCURO_T14": 17,
-            "GRIS OSCURO_T16": 17,
-            "MORA LECHE_T6": 8,
-            "MORA LECHE_T8": 8,
-            "MORA LECHE_T10": 11,
-            "MORA LECHE_T12": 11,
-            "MORA LECHE_T14": 11,
-            "MORA LECHE_T16": 11
-          },
-          "maquilador_id": ""
+          "vmo": 10510
         }
       ],
       "subg_estados": {
@@ -9740,9 +9742,7 @@
         "GRIS OSCURO": true,
         "NEGRO": true
       },
-      "updated_at": "2026-12-18",
-      "diseno_origen_id": null,
-      "diseno_origen_nombre": null
+      "updated_at": "2026-12-18"
     },
     {
       "cantidades": {
