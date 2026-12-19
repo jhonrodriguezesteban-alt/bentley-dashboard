@@ -17364,12 +17364,12 @@
     },
     {
       "cantidades": {
+        "NEGRO_T6": 12,
+        "NEGRO_T8": 14,
         "NEGRO_T10": 16,
         "NEGRO_T12": 16,
         "NEGRO_T14": 16,
-        "NEGRO_T16": 16,
-        "NEGRO_T6": 14,
-        "NEGRO_T8": 14
+        "NEGRO_T16": 16
       },
       "categoria": "CHAQUETAS",
       "colores": [
@@ -17390,7 +17390,7 @@
       "cortador": "Corte Carbajal",
       "created_at": "2026-11-25",
       "created_by": "Jefa de Producción",
-      "estado_op": "EN_PROCESO",
+      "estado_op": "PAGO_PENDIENTE",
       "fecha_op": "2026-11-25",
       "id": "OP-2026-254",
       "nombre_producto": "PILOTO PANCAKE",
@@ -17399,21 +17399,13 @@
       "receta_nombre": "PILOTO PANCAKE - REF: 1099",
       "referencias": [
         {
-          "cantidades": {
-            "NEGRO_T10": 16,
-            "NEGRO_T12": 16,
-            "NEGRO_T14": 16,
-            "NEGRO_T16": 16,
-            "NEGRO_T6": 14,
-            "NEGRO_T8": 14
-          },
+          "nombre": "PILOTO PANCAKE",
+          "ref": "1099",
           "cat": "CHAQUETAS",
+          "vmo": 9459,
           "colores": [
             "NEGRO"
           ],
-          "maquilador_id": "",
-          "nombre": "PILOTO PANCAKE",
-          "ref": "1099",
           "tallas": [
             "T6",
             "T8",
@@ -17422,12 +17414,19 @@
             "T14",
             "T16"
           ],
-          "totalUds": 92,
-          "vmo": 9459
+          "cantidades": {
+            "NEGRO_T6": 12,
+            "NEGRO_T8": 14,
+            "NEGRO_T10": 16,
+            "NEGRO_T12": 16,
+            "NEGRO_T14": 16,
+            "NEGRO_T16": 16
+          },
+          "maquilador_id": ""
         }
       ],
       "subg_estados": {
-        "OP-2026-254||NEGRO": "ALISTAMIENTO"
+        "OP-2026-254||NEGRO": "PAGO_PENDIENTE"
       },
       "tallas": [
         "T6",
@@ -17436,7 +17435,10 @@
         "T12",
         "T14",
         "T16"
-      ]
+      ],
+      "updated_at": "2026-12-19",
+      "diseno_origen_id": null,
+      "diseno_origen_nombre": null
     }
   ]
 }
