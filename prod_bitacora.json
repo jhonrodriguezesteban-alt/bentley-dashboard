@@ -54218,16 +54218,32 @@
       "user": "Jefa de Producción"
     },
     {
-      "id": "evt_1798028207655_cuc3v",
-      "ts": 1798028207655,
-      "user": "Jefa de Producción",
-      "tipo": "kanban_color",
-      "op_id": "OP-2026-120",
-      "op_nombre": "ROMPEVIENTOS",
       "color": "AZUL OSCURO",
       "estado_anterior": "ARCHIVADO",
       "estado_nuevo": "NOVEDAD",
-      "uds": 84
+      "id": "evt_1798028207655_cuc3v",
+      "op_id": "OP-2026-120",
+      "op_nombre": "ROMPEVIENTOS",
+      "tipo": "kanban_color",
+      "ts": 1798028207655,
+      "uds": 84,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798028259441_2q6fz",
+      "ts": 1798028259441,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-201",
+      "op_nombre": "SET BOMBER CORTA",
+      "referencia": "SET BOMBER CORTA",
+      "color": "MARFIL",
+      "talla": "todas las tallas",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
+      "bulk": true,
+      "uds": 48,
+      "motivo": "ENTREGADO"
     }
   ]
 }
