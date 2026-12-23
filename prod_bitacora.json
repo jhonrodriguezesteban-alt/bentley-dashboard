@@ -54342,20 +54342,36 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "TAUPE",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798028910745_xf596",
-      "ts": 1798028910745,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "EN TALLER",
       "op_id": "OP-0021",
       "op_nombre": "BLUSA MANGA LARGA SELENA",
       "referencia": "BLUSA MANGA LARGA SELENA",
-      "color": "TAUPE",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1798028910745,
+      "uds": 120,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798029088011_i33qh",
+      "ts": 1798029088011,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-209",
+      "op_nombre": "BLUSA COSMO",
+      "referencia": "BLUSA COSMO",
+      "color": "BEIGE",
       "talla": "todas las tallas",
       "estado_anterior": "ENTREGADO",
       "estado_nuevo": "ENTREGADO",
       "bulk": true,
-      "uds": 120,
-      "motivo": "EN TALLER"
+      "uds": 80,
+      "motivo": "ENTREGADO"
     }
   ]
 }
