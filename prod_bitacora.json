@@ -54186,19 +54186,35 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "NEGRO -200",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798027566421_xaagh",
-      "ts": 1798027566421,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-230",
       "op_nombre": "BLUSA MANGA BOLERO",
       "referencia": "BLUSA MANGA BOLERO",
-      "color": "NEGRO -200",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1798027566421,
+      "uds": 207,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798028096630_6lest",
+      "ts": 1798028096630,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-0167",
+      "op_nombre": "CONJUNTO TRENZAS",
+      "referencia": "CONJUNTO TRENZAS",
+      "color": "MARFIL",
       "talla": "todas las tallas",
       "estado_anterior": "ENTREGADO",
       "estado_nuevo": "ENTREGADO",
       "bulk": true,
-      "uds": 207,
+      "uds": 96,
       "motivo": "ENTREGADO"
     }
   ]
