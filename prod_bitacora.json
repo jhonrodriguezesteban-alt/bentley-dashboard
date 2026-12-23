@@ -54126,16 +54126,32 @@
       "user": "Carolina Telles"
     },
     {
-      "id": "evt_1798027378186_0jgpv",
-      "ts": 1798027378186,
-      "user": "Jefa de Producción",
-      "tipo": "kanban_color",
-      "op_id": "OP-2026-250",
-      "op_nombre": "PANTALON RAVE",
       "color": "—",
       "estado_anterior": "POR_REVISAR",
       "estado_nuevo": "CORTE_POR_ALISTAR",
-      "uds": 0
+      "id": "evt_1798027378186_0jgpv",
+      "op_id": "OP-2026-250",
+      "op_nombre": "PANTALON RAVE",
+      "tipo": "kanban_color",
+      "ts": 1798027378186,
+      "uds": 0,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798027437065_i25gx",
+      "ts": 1798027437065,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-240",
+      "op_nombre": "CONJUNTO CHILLY",
+      "referencia": "CONJUNTO CHILLY",
+      "color": "AZUL OSCURO",
+      "talla": "todas las tallas",
+      "estado_anterior": "CORTE_POR_ALISTAR",
+      "estado_nuevo": "CORTE_POR_ALISTAR",
+      "bulk": true,
+      "uds": 75,
+      "motivo": "en insumos"
     }
   ]
 }
