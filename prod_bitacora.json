@@ -54154,19 +54154,35 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "ROSA",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798027476270_eljqj",
-      "ts": 1798027476270,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-231",
       "op_nombre": "VESTIDO MINI DRESS",
       "referencia": "VESTIDO MINI DRESS",
-      "color": "ROSA",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1798027476270,
+      "uds": 96,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798027541733_abiri",
+      "ts": 1798027541733,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-230",
+      "op_nombre": "BLUSA MANGA BOLERO",
+      "referencia": "BLUSA MANGA BOLERO",
+      "color": "FUCSIA 618",
       "talla": "todas las tallas",
       "estado_anterior": "ENTREGADO",
       "estado_nuevo": "ENTREGADO",
       "bulk": true,
-      "uds": 96,
+      "uds": 93,
       "motivo": "ENTREGADO"
     }
   ]
