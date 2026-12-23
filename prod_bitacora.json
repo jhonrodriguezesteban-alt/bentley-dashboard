@@ -54454,19 +54454,35 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "TAUPE",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798029178866_vw22n",
-      "ts": 1798029178866,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-209",
       "op_nombre": "BLUSA COSMO",
       "referencia": "BLUSA COSMO",
-      "color": "TAUPE",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1798029178866,
+      "uds": 80,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798029250479_yrd6k",
+      "ts": 1798029250479,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-112",
+      "op_nombre": "PILOTO PANCAKE",
+      "referencia": "PILOTO PANCAKE",
+      "color": "NEGRO",
       "talla": "todas las tallas",
       "estado_anterior": "ENTREGADO",
       "estado_nuevo": "ENTREGADO",
       "bulk": true,
-      "uds": 80,
+      "uds": 78,
       "motivo": "ENTREGADO"
     }
   ]
