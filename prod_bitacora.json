@@ -54470,20 +54470,36 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "NEGRO",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798029250479_yrd6k",
-      "ts": 1798029250479,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-112",
       "op_nombre": "PILOTO PANCAKE",
       "referencia": "PILOTO PANCAKE",
-      "color": "NEGRO",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1798029250479,
+      "uds": 78,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798029305074_p4kec",
+      "ts": 1798029305074,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-204",
+      "op_nombre": "HOODIE CAROLINA",
+      "referencia": "HOODIE CAROLINA",
+      "color": "AZUL BEBE",
       "talla": "todas las tallas",
       "estado_anterior": "ENTREGADO",
       "estado_nuevo": "ENTREGADO",
       "bulk": true,
-      "uds": 78,
-      "motivo": "ENTREGADO"
+      "uds": 96,
+      "motivo": "en insumos"
     }
   ]
 }
