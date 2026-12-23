@@ -54390,24 +54390,40 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "PALO DE ROSA",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798029130039_tbbox",
-      "ts": 1798029130039,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "en insumos",
       "op_id": "OP-2026-209",
       "op_nombre": "BLUSA COSMO",
       "referencia": "BLUSA COSMO",
-      "color": "PALO DE ROSA",
       "talla": "todas las tallas",
-      "estado_anterior": "ENTREGADO",
-      "estado_nuevo": "ENTREGADO",
-      "bulk": true,
+      "tipo": "estado_ot",
+      "ts": 1798029130039,
       "uds": 80,
-      "motivo": "en insumos"
+      "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "PALO DE ROSA",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798029131636_dpyl9",
+      "motivo": "en insumos",
+      "op_id": "OP-2026-209",
+      "op_nombre": "BLUSA COSMO",
+      "referencia": "BLUSA COSMO",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
       "ts": 1798029131636,
+      "uds": 80,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798029146857_6ffsi",
+      "ts": 1798029146857,
       "user": "Jefa de Producción",
       "tipo": "estado_ot",
       "op_id": "OP-2026-209",
@@ -54419,7 +54435,7 @@
       "estado_nuevo": "ENTREGADO",
       "bulk": true,
       "uds": 80,
-      "motivo": "en insumos"
+      "motivo": "ENTREGADO"
     }
   ]
 }
