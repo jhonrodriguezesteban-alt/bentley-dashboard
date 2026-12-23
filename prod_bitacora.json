@@ -54202,20 +54202,32 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "MARFIL",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798028096630_6lest",
-      "ts": 1798028096630,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-0167",
       "op_nombre": "CONJUNTO TRENZAS",
       "referencia": "CONJUNTO TRENZAS",
-      "color": "MARFIL",
       "talla": "todas las tallas",
-      "estado_anterior": "ENTREGADO",
-      "estado_nuevo": "ENTREGADO",
-      "bulk": true,
+      "tipo": "estado_ot",
+      "ts": 1798028096630,
       "uds": 96,
-      "motivo": "ENTREGADO"
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798028207655_cuc3v",
+      "ts": 1798028207655,
+      "user": "Jefa de Producción",
+      "tipo": "kanban_color",
+      "op_id": "OP-2026-120",
+      "op_nombre": "ROMPEVIENTOS",
+      "color": "AZUL OSCURO",
+      "estado_anterior": "ARCHIVADO",
+      "estado_nuevo": "NOVEDAD",
+      "uds": 84
     }
   ]
 }
