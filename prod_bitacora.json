@@ -54566,19 +54566,35 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "MARFIL",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798133337479_ia90g",
-      "ts": 1798133337479,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-197",
       "op_nombre": "CHAQUETA BAGGY PINZAS",
       "referencia": "CHAQUETA BAGGY PINZAS",
-      "color": "MARFIL",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1798133337479,
+      "uds": 108,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798133416916_3145h",
+      "ts": 1798133416916,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-231",
+      "op_nombre": "VESTIDO MINI DRESS",
+      "referencia": "VESTIDO MINI DRESS",
+      "color": "AZUL BEBE",
       "talla": "todas las tallas",
       "estado_anterior": "ENTREGADO",
       "estado_nuevo": "ENTREGADO",
       "bulk": true,
-      "uds": 108,
+      "uds": 96,
       "motivo": "ENTREGADO"
     }
   ]
