@@ -463,7 +463,7 @@
       "familia": "hilos/hiladillos",
       "id": "mp_32424_10110116",
       "nombre": "HILADILLO TAPA COSTURA BEIGE",
-      "precio_unitario": 400,
+      "precio_unitario": 700,
       "proveedor": "",
       "sku": "32424-10110116",
       "unidad": "mts"
@@ -47297,8 +47297,8 @@
     },
     {
       "id": "cid_1798467846090_5580",
-      "producto": "COPIA — CHAQUETA CHALECO SAN POLO HOMBRE",
-      "referencia": "",
+      "producto": "CHAQUETA SUPER DRY  SAN POLO HOMBRE",
+      "referencia": "1185",
       "componentes": [
         {
           "id": "cid_1798467846090_681",
@@ -47442,63 +47442,76 @@
           "consumo": 1
         },
         {
-          "id": "cid_1798467846090_2038",
+          "id": "cid_1798468370445_3839",
           "tipo": "MATERIAL",
-          "mp_id": "mp_31010_1501010",
+          "mp_id": "cid_1798468325692_6559",
+          "consumo": 2.38
+        },
+        {
+          "id": "cid_1798468404125_7998",
+          "tipo": "MATERIAL",
+          "mp_id": "mp_31010_1071011",
+          "consumo": 1
+        },
+        {
+          "id": "cid_1798468499883_3561",
+          "tipo": "MATERIAL",
+          "mp_id": "mp_31313_1021101",
+          "consumo": 1
+        },
+        {
+          "id": "cid_1798468547416_885",
+          "tipo": "MATERIAL",
+          "mp_id": "mp_31313_10711026",
+          "consumo": 1
+        },
+        {
+          "id": "cid_1798468560031_8907",
+          "tipo": "MATERIAL",
+          "mp_id": "mp_31212_10111233",
+          "consumo": 3
+        },
+        {
+          "id": "cid_1798468572623_2338",
+          "tipo": "MATERIAL",
+          "mp_id": "mp_32424_10210116",
+          "consumo": 2
+        },
+        {
+          "id": "cid_1798468597424_6415",
+          "tipo": "MATERIAL",
+          "mp_id": "mp_31212_10810233",
           "consumo": 4
         },
         {
-          "id": "cid_1798467846090_8864",
-          "tipo": "SERVICIO",
-          "servicio_id": "svc_52121_1011010",
-          "cantidad": 1.6
-        },
-        {
-          "id": "cid_1798467846090_5150",
+          "id": "cid_1798468638131_6822",
           "tipo": "MATERIAL",
-          "mp_id": "mp_31010_1441020",
+          "mp_id": "cid_1798468637047_5388",
           "consumo": 0.2
         },
         {
-          "id": "cid_1798467846090_1062",
+          "id": "cid_1798468661156_4331",
           "tipo": "MATERIAL",
-          "mp_id": "cid_1798467490107_6760",
-          "consumo": 4
+          "mp_id": "mp_32424_10110116",
+          "consumo": 2
         },
         {
-          "id": "cid_1798467846090_5790",
-          "tipo": "MATERIAL",
-          "mp_id": "mp_31212_10111333",
-          "consumo": 4
-        },
-        {
-          "id": "cid_1798467846090_3762",
-          "tipo": "MATERIAL",
-          "mp_id": "mp_31818_10110729",
-          "consumo": 1.6
-        },
-        {
-          "id": "cid_1798467846090_9034",
-          "tipo": "MATERIAL",
-          "mp_id": "mp_31313_1061101",
-          "consumo": 4
-        },
-        {
-          "id": "cid_1798467846090_2754",
+          "id": "cid_1798468689876_1242",
           "tipo": "SERVICIO",
-          "servicio_id": "cid_1798467765918_436",
+          "servicio_id": "cid_1798468688783_6214",
           "cantidad": 1
         }
       ]
     }
   ],
-  "referencia_siguiente_propio": 1185,
+  "referencia_siguiente_propio": 1186,
   "referencia_siguiente_proveedor": 2066,
   "referencias_asignadas": {
     "CAMIBUZO MANGA REDONDA": "1181",
     "COPIA — CAMIBUZO MANGA OVER": "1182",
     "CAMICHAQUETA SAN POLO HOMBRE": "1183",
-    "CHAQUETA CHALECO SAN POLO HOMBRE": "1184"
+    "CHAQUETA CHALECO SAN POLO HOMBRE": "1184",
+    "CHAQUETA SUPER DRY  SAN POLO HOMBRE": "1185"
   },
   "servicios": [
     {
@@ -48327,6 +48340,11 @@
       "id": "cid_1798467765918_436",
       "nombre": "SERVICIO CONFECCION CHAQUETA CHALECO SP",
       "costo_unitario": 25000
+    },
+    {
+      "id": "cid_1798468688783_6214",
+      "nombre": "SERVICIO CONFECCION SUPERDRY SP",
+      "costo_unitario": 32000
     }
   ],
   "tarifas_cif": [
