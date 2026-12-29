@@ -54614,19 +54614,35 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "BEIGE",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798146394877_4xta7",
-      "ts": 1798146394877,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-205",
       "op_nombre": "CAMIBUZO NEVADO",
       "referencia": "CAMIBUZO NEVADO",
-      "color": "BEIGE",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1798146394877,
+      "uds": 100,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798562949357_m5oyv",
+      "ts": 1798562949357,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-248",
+      "op_nombre": "CAMIBUZO NEVADO",
+      "referencia": "CAMIBUZO NEVADO",
+      "color": "NEGRO",
       "talla": "todas las tallas",
       "estado_anterior": "ENTREGADO",
       "estado_nuevo": "ENTREGADO",
       "bulk": true,
-      "uds": 100,
+      "uds": 166,
       "motivo": "ENTREGADO"
     }
   ]
