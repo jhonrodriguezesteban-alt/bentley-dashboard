@@ -54694,19 +54694,35 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "ROSA",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798574318203_cvax2",
-      "ts": 1798574318203,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-201",
       "op_nombre": "SET BOMBER CORTA",
       "referencia": "SET BOMBER CORTA",
-      "color": "ROSA",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1798574318203,
+      "uds": 80,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798575038757_v6uq9",
+      "ts": 1798575038757,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-214",
+      "op_nombre": "BLAZER DONATELLA",
+      "referencia": "BLAZER DONATELLA",
+      "color": "MARFIL",
       "talla": "todas las tallas",
       "estado_anterior": "ENTREGADO",
       "estado_nuevo": "ENTREGADO",
       "bulk": true,
-      "uds": 80,
+      "uds": 84,
       "motivo": "ENTREGADO"
     }
   ]
