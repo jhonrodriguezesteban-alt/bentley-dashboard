@@ -54726,19 +54726,35 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "BEIGE",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798660573866_jzugc",
-      "ts": 1798660573866,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-249",
       "op_nombre": "CONJUNTO DAKOTA",
       "referencia": "CONJUNTO DAKOTA",
+      "talla": "todas las tallas",
+      "tipo": "estado_ot",
+      "ts": 1798660573866,
+      "uds": 96,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798661207934_opae0",
+      "ts": 1798661207934,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-213",
+      "op_nombre": "VESTIDO KIKI",
+      "referencia": "VESTIDO KIKI",
       "color": "BEIGE",
       "talla": "todas las tallas",
       "estado_anterior": "ENTREGADO",
       "estado_nuevo": "ENTREGADO",
       "bulk": true,
-      "uds": 96,
+      "uds": 80,
       "motivo": "ENTREGADO"
     }
   ]
