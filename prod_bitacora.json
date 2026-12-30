@@ -54833,15 +54833,31 @@
       "user": "Jefa de Producción"
     },
     {
-      "id": "evt_1798661632979_gxzvl",
-      "ts": 1798661632979,
-      "user": "Jefa de Producción",
-      "tipo": "editar_op_refs",
-      "op_id": "OP-2026-213",
-      "nombre": "VESTIDO KIKI",
       "categoria": "VESTIDOS",
       "colores": 5,
-      "refs": 1
+      "id": "evt_1798661632979_gxzvl",
+      "nombre": "VESTIDO KIKI",
+      "op_id": "OP-2026-213",
+      "refs": 1,
+      "tipo": "editar_op_refs",
+      "ts": 1798661632979,
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798661651802_y1lrs",
+      "ts": 1798661651802,
+      "user": "Jefa de Producción",
+      "tipo": "estado_ot",
+      "op_id": "OP-2026-213",
+      "op_nombre": "VESTIDO KIKI",
+      "referencia": "VESTIDO KIKI",
+      "color": "ROSA",
+      "talla": "todas las tallas",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
+      "bulk": true,
+      "uds": 72,
+      "motivo": "ENTREGADO"
     }
   ]
 }
