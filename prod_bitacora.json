@@ -54806,20 +54806,31 @@
       "user": "Jefa de Producción"
     },
     {
+      "bulk": true,
+      "color": "GRIS JASPED",
+      "estado_anterior": "ENTREGADO",
+      "estado_nuevo": "ENTREGADO",
       "id": "evt_1798661349718_bxonf",
-      "ts": 1798661349718,
-      "user": "Jefa de Producción",
-      "tipo": "estado_ot",
+      "motivo": "ENTREGADO",
       "op_id": "OP-2026-213",
       "op_nombre": "VESTIDO KIKI",
       "referencia": "VESTIDO KIKI",
-      "color": "GRIS JASPED",
       "talla": "todas las tallas",
-      "estado_anterior": "ENTREGADO",
-      "estado_nuevo": "ENTREGADO",
-      "bulk": true,
+      "tipo": "estado_ot",
+      "ts": 1798661349718,
       "uds": 56,
-      "motivo": "ENTREGADO"
+      "user": "Jefa de Producción"
+    },
+    {
+      "id": "evt_1798661489085_5mglg",
+      "ts": 1798661489085,
+      "user": "Jefa de Producción",
+      "tipo": "editar_op_refs",
+      "op_id": "OP-2026-213",
+      "nombre": "VESTIDO KIKI",
+      "categoria": "VESTIDOS",
+      "colores": 5,
+      "refs": 1
     }
   ]
 }
