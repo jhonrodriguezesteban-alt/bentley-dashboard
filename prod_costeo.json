@@ -4046,62 +4046,62 @@
     {
       "id": "cid_1798467338376_1661",
       "nombre": "GUATA LISA",
-      "unidad": "mts",
-      "precio_unitario": 4200
+      "precio_unitario": 4200,
+      "unidad": "mts"
     },
     {
       "id": "cid_1798467384186_5325",
       "nombre": "MICROFIBRA",
-      "unidad": "mts",
-      "precio_unitario": 16000
+      "precio_unitario": 16000,
+      "unidad": "mts"
     },
     {
       "id": "cid_1798467384852_7553",
       "nombre": "MICROFIBRA",
-      "unidad": "mts",
-      "precio_unitario": 16000
+      "precio_unitario": 16000,
+      "unidad": "mts"
     },
     {
       "id": "cid_1798467445750_3339",
       "nombre": "BROCHE SEMICASUELA PLASTICO",
-      "unidad": "und",
-      "precio_unitario": 400
+      "precio_unitario": 400,
+      "unidad": "und"
     },
     {
       "id": "cid_1798467450208_5073",
       "nombre": "BROCHE SEMICASUELA PLASTICO",
-      "unidad": "und",
-      "precio_unitario": 400
+      "precio_unitario": 400,
+      "unidad": "und"
     },
     {
       "id": "cid_1798467489393_4760",
       "nombre": "CREMALLERA NYLON 20 CM",
-      "unidad": "und",
-      "precio_unitario": 800
+      "precio_unitario": 800,
+      "unidad": "und"
     },
     {
       "id": "cid_1798467490107_6760",
       "nombre": "CREMALLERA NYLON 20 CM",
-      "unidad": "und",
-      "precio_unitario": 800
+      "precio_unitario": 800,
+      "unidad": "und"
     },
     {
       "id": "cid_1798468325692_6559",
       "nombre": "TELA ARTIKA",
-      "unidad": "mts",
-      "precio_unitario": 14000
+      "precio_unitario": 14000,
+      "unidad": "mts"
     },
     {
       "id": "cid_1798468635425_6610",
       "nombre": "VELCRO",
-      "unidad": "und",
-      "precio_unitario": 8000
+      "precio_unitario": 8000,
+      "unidad": "und"
     },
     {
       "id": "cid_1798468637047_5388",
       "nombre": "VELCRO",
-      "unidad": "und",
-      "precio_unitario": 8000
+      "precio_unitario": 8000,
+      "unidad": "und"
     }
   ],
   "params": {
@@ -5077,25 +5077,25 @@
       "producto": "CONJUNTO SUECIA"
     },
     {
-      "producto": "CAMICHAQUETA SAN POLO HOMBRE",
-      "precio_mayorista": 130000,
       "precio_detal": 185000,
-      "precio_web": 170000,
-      "precios_pvp": true
-    },
-    {
-      "producto": "CHAQUETA CHALECO SAN POLO HOMBRE",
       "precio_mayorista": 130000,
-      "precio_detal": 180000,
-      "precio_web": 165000,
-      "precios_pvp": true
+      "precio_web": 170000,
+      "precios_pvp": true,
+      "producto": "CAMICHAQUETA SAN POLO HOMBRE"
     },
     {
-      "producto": "CHAQUETA SUPER DRY -  SAN POLO HOMBRE",
-      "precio_mayorista": 175000,
+      "precio_detal": 180000,
+      "precio_mayorista": 130000,
+      "precio_web": 165000,
+      "precios_pvp": true,
+      "producto": "CHAQUETA CHALECO SAN POLO HOMBRE"
+    },
+    {
       "precio_detal": 245000,
+      "precio_mayorista": 175000,
       "precio_web": 225000,
-      "precios_pvp": true
+      "precios_pvp": true,
+      "producto": "CHAQUETA SUPER DRY -  SAN POLO HOMBRE"
     }
   ],
   "puestos": [
@@ -46893,639 +46893,639 @@
       "referencia": "1182"
     },
     {
-      "id": "cid_1798467526004_3190",
-      "producto": "CAMICHAQUETA SAN POLO HOMBRE",
-      "referencia": "1183",
       "componentes": [
         {
           "id": "cid_1798467043811_5803",
-          "tipo": "MOD",
           "puesto_id": "puesto_3cort2",
           "tiempo_minutos": 223.8,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467043814_9356",
-          "tipo": "MOD",
           "puesto_id": "puesto_3cort1",
           "tiempo_minutos": 223.8,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467043814_6097",
-          "tipo": "MOD",
           "puesto_id": "puesto_4insu1",
           "tiempo_minutos": 78.4,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467043815_3329",
-          "tipo": "MOD",
           "puesto_id": "puesto_11broc1",
           "tiempo_minutos": 62.1,
+          "tipo": "MOD",
           "unidades": 20
         },
         {
           "id": "cid_1798467043815_4782",
-          "tipo": "MOD",
           "puesto_id": "puesto_6cali1",
           "tiempo_minutos": 450.6,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467043815_569",
-          "tipo": "MOD",
           "puesto_id": "puesto_5logi1",
           "tiempo_minutos": 216.5,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467043815_2366",
-          "tipo": "MOD",
           "puesto_id": "puesto_7empa1",
           "tiempo_minutos": 436.1,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467043815_2533",
-          "tipo": "MOD",
           "puesto_id": "puesto_8bode1",
           "tiempo_minutos": 66.4,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467043816_3609",
-          "tipo": "CIF",
-          "zona": "corte",
           "tiempo_minutos": 226.8,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "corte"
         },
         {
           "id": "cid_1798467043816_141",
-          "tipo": "CIF",
-          "zona": "insumos/alistamiento",
           "tiempo_minutos": 81.9,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "insumos/alistamiento"
         },
         {
           "id": "cid_1798467043817_4803",
-          "tipo": "CIF",
-          "zona": "broches/ ojales",
           "tiempo_minutos": 62.9,
-          "unidades": 20
+          "tipo": "CIF",
+          "unidades": 20,
+          "zona": "broches/ ojales"
         },
         {
           "id": "cid_1798467043817_4146",
-          "tipo": "CIF",
-          "zona": "calidad",
           "tiempo_minutos": 450.6,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "calidad"
         },
         {
           "id": "cid_1798467043817_7791",
-          "tipo": "CIF",
-          "zona": "logisitica",
           "tiempo_minutos": 216.6,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "logisitica"
         },
         {
           "id": "cid_1798467043817_1651",
-          "tipo": "CIF",
-          "zona": "empaque",
           "tiempo_minutos": 436.1,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "empaque"
         },
         {
           "id": "cid_1798467043817_4665",
-          "tipo": "CIF",
-          "zona": "bodega almacenamiento",
           "tiempo_minutos": 3362.7,
-          "unidades": 1120
+          "tipo": "CIF",
+          "unidades": 1120,
+          "zona": "bodega almacenamiento"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467043819_8058",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1021020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467043820_4164",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1011020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467043820_9071",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1031020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467043820_9504",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1041020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467043820_6281",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1051020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467043820_7080",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1061020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "cantidad": 1,
           "id": "cid_1798467180204_2233",
-          "tipo": "SERVICIO",
           "servicio_id": "cid_1798467175660_6366",
-          "cantidad": 1
+          "tipo": "SERVICIO"
         },
         {
+          "cantidad": 1,
           "id": "cid_1798467206784_9341",
-          "tipo": "SERVICIO",
           "servicio_id": "cid_1798467205845_8695",
-          "cantidad": 1
+          "tipo": "SERVICIO"
         },
         {
+          "consumo": 4,
           "id": "cid_1798467270928_4367",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31010_1501010",
-          "consumo": 4
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1.5,
           "id": "cid_1798467294877_7445",
-          "tipo": "MATERIAL",
           "mp_id": "cid_1783376746133_5010",
-          "consumo": 1.5
+          "tipo": "MATERIAL"
         },
         {
+          "cantidad": 1.5,
           "id": "cid_1798467307300_6750",
-          "tipo": "SERVICIO",
           "servicio_id": "svc_52121_1011010",
-          "cantidad": 1.5
+          "tipo": "SERVICIO"
         },
         {
+          "consumo": 0.25,
           "id": "cid_1798467350984_6497",
-          "tipo": "MATERIAL",
           "mp_id": "cid_1798467338376_1661",
-          "consumo": 0.25
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 0.07,
           "id": "cid_1798467385991_9302",
-          "tipo": "MATERIAL",
           "mp_id": "cid_1798467384852_7553",
-          "consumo": 0.07
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 0.25,
           "id": "cid_1798467401752_9980",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31010_1441020",
-          "consumo": 0.25
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 13,
           "id": "cid_1798467452541_9058",
-          "tipo": "MATERIAL",
           "mp_id": "cid_1798467445750_3339",
-          "consumo": 13
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467491451_1230",
-          "tipo": "MATERIAL",
           "mp_id": "cid_1798467490107_6760",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467500567_4246",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31212_10111333",
-          "consumo": 1
+          "tipo": "MATERIAL"
         }
-      ]
+      ],
+      "id": "cid_1798467526004_3190",
+      "producto": "CAMICHAQUETA SAN POLO HOMBRE",
+      "referencia": "1183"
     },
     {
-      "id": "cid_1798467572726_1575",
-      "producto": "CHAQUETA CHALECO SAN POLO HOMBRE",
-      "referencia": "1184",
       "componentes": [
         {
           "id": "cid_1798467572726_4513",
-          "tipo": "MOD",
           "puesto_id": "puesto_3cort2",
           "tiempo_minutos": 223.8,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467572726_6892",
-          "tipo": "MOD",
           "puesto_id": "puesto_3cort1",
           "tiempo_minutos": 223.8,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467572726_9696",
-          "tipo": "MOD",
           "puesto_id": "puesto_4insu1",
           "tiempo_minutos": 78.4,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467572726_2964",
-          "tipo": "MOD",
           "puesto_id": "puesto_11broc1",
           "tiempo_minutos": 62.1,
+          "tipo": "MOD",
           "unidades": 20
         },
         {
           "id": "cid_1798467572726_9901",
-          "tipo": "MOD",
           "puesto_id": "puesto_6cali1",
           "tiempo_minutos": 450.6,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467572726_9295",
-          "tipo": "MOD",
           "puesto_id": "puesto_5logi1",
           "tiempo_minutos": 216.5,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467572726_7385",
-          "tipo": "MOD",
           "puesto_id": "puesto_7empa1",
           "tiempo_minutos": 436.1,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467572726_190",
-          "tipo": "MOD",
           "puesto_id": "puesto_8bode1",
           "tiempo_minutos": 66.4,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467572726_7787",
-          "tipo": "CIF",
-          "zona": "corte",
           "tiempo_minutos": 226.8,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "corte"
         },
         {
           "id": "cid_1798467572726_4897",
-          "tipo": "CIF",
-          "zona": "insumos/alistamiento",
           "tiempo_minutos": 81.9,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "insumos/alistamiento"
         },
         {
           "id": "cid_1798467572726_4684",
-          "tipo": "CIF",
-          "zona": "broches/ ojales",
           "tiempo_minutos": 62.9,
-          "unidades": 20
+          "tipo": "CIF",
+          "unidades": 20,
+          "zona": "broches/ ojales"
         },
         {
           "id": "cid_1798467572726_1794",
-          "tipo": "CIF",
-          "zona": "calidad",
           "tiempo_minutos": 450.6,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "calidad"
         },
         {
           "id": "cid_1798467572726_9071",
-          "tipo": "CIF",
-          "zona": "logisitica",
           "tiempo_minutos": 216.6,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "logisitica"
         },
         {
           "id": "cid_1798467572726_1609",
-          "tipo": "CIF",
-          "zona": "empaque",
           "tiempo_minutos": 436.1,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "empaque"
         },
         {
           "id": "cid_1798467572726_6242",
-          "tipo": "CIF",
-          "zona": "bodega almacenamiento",
           "tiempo_minutos": 3362.7,
-          "unidades": 1120
+          "tipo": "CIF",
+          "unidades": 1120,
+          "zona": "bodega almacenamiento"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467572726_5913",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1021020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467572726_426",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1011020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467572726_5003",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1031020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467572726_8159",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1041020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467572726_1010",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1051020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467572726_7909",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1061020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 4,
           "id": "cid_1798467572726_328",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31010_1501010",
-          "consumo": 4
+          "tipo": "MATERIAL"
         },
         {
+          "cantidad": 1.6,
           "id": "cid_1798467572726_1578",
-          "tipo": "SERVICIO",
           "servicio_id": "svc_52121_1011010",
-          "cantidad": 1.6
+          "tipo": "SERVICIO"
         },
         {
+          "consumo": 0.2,
           "id": "cid_1798467572726_8665",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31010_1441020",
-          "consumo": 0.2
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 4,
           "id": "cid_1798467572726_998",
-          "tipo": "MATERIAL",
           "mp_id": "cid_1798467490107_6760",
-          "consumo": 4
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 4,
           "id": "cid_1798467572726_7813",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31212_10111333",
-          "consumo": 4
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1.6,
           "id": "cid_1798467640045_1131",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31818_10110729",
-          "consumo": 1.6
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 4,
           "id": "cid_1798467681486_9403",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31313_1061101",
-          "consumo": 4
+          "tipo": "MATERIAL"
         },
         {
+          "cantidad": 1,
           "id": "cid_1798467766800_3980",
-          "tipo": "SERVICIO",
           "servicio_id": "cid_1798467765918_436",
-          "cantidad": 1
+          "tipo": "SERVICIO"
         }
-      ]
+      ],
+      "id": "cid_1798467572726_1575",
+      "producto": "CHAQUETA CHALECO SAN POLO HOMBRE",
+      "referencia": "1184"
     },
     {
-      "id": "cid_1798467846090_5580",
-      "producto": "CHAQUETA SUPER DRY -  SAN POLO HOMBRE",
-      "referencia": "1186",
       "componentes": [
         {
           "id": "cid_1798467846090_681",
-          "tipo": "MOD",
           "puesto_id": "puesto_3cort2",
           "tiempo_minutos": 223.8,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467846090_402",
-          "tipo": "MOD",
           "puesto_id": "puesto_3cort1",
           "tiempo_minutos": 223.8,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467846090_8154",
-          "tipo": "MOD",
           "puesto_id": "puesto_4insu1",
           "tiempo_minutos": 78.4,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467846090_4268",
-          "tipo": "MOD",
           "puesto_id": "puesto_11broc1",
           "tiempo_minutos": 62.1,
+          "tipo": "MOD",
           "unidades": 20
         },
         {
           "id": "cid_1798467846090_6935",
-          "tipo": "MOD",
           "puesto_id": "puesto_6cali1",
           "tiempo_minutos": 450.6,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467846090_6998",
-          "tipo": "MOD",
           "puesto_id": "puesto_5logi1",
           "tiempo_minutos": 216.5,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467846090_7238",
-          "tipo": "MOD",
           "puesto_id": "puesto_7empa1",
           "tiempo_minutos": 436.1,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467846090_6507",
-          "tipo": "MOD",
           "puesto_id": "puesto_8bode1",
           "tiempo_minutos": 66.4,
+          "tipo": "MOD",
           "unidades": 120
         },
         {
           "id": "cid_1798467846090_8861",
-          "tipo": "CIF",
-          "zona": "corte",
           "tiempo_minutos": 226.8,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "corte"
         },
         {
           "id": "cid_1798467846090_6852",
-          "tipo": "CIF",
-          "zona": "insumos/alistamiento",
           "tiempo_minutos": 81.9,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "insumos/alistamiento"
         },
         {
           "id": "cid_1798467846090_325",
-          "tipo": "CIF",
-          "zona": "broches/ ojales",
           "tiempo_minutos": 62.9,
-          "unidades": 20
+          "tipo": "CIF",
+          "unidades": 20,
+          "zona": "broches/ ojales"
         },
         {
           "id": "cid_1798467846090_6259",
-          "tipo": "CIF",
-          "zona": "calidad",
           "tiempo_minutos": 450.6,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "calidad"
         },
         {
           "id": "cid_1798467846090_4116",
-          "tipo": "CIF",
-          "zona": "logisitica",
           "tiempo_minutos": 216.6,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "logisitica"
         },
         {
           "id": "cid_1798467846090_6975",
-          "tipo": "CIF",
-          "zona": "empaque",
           "tiempo_minutos": 436.1,
-          "unidades": 120
+          "tipo": "CIF",
+          "unidades": 120,
+          "zona": "empaque"
         },
         {
           "id": "cid_1798467846090_4840",
-          "tipo": "CIF",
-          "zona": "bodega almacenamiento",
           "tiempo_minutos": 3362.7,
-          "unidades": 1120
+          "tipo": "CIF",
+          "unidades": 1120,
+          "zona": "bodega almacenamiento"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467846090_373",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1021020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467846090_3519",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1011020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467846090_2028",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1031020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467846090_7012",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1041020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467846090_3956",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1051020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798467846090_4920",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31515_1061020",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 2.38,
           "id": "cid_1798468370445_3839",
-          "tipo": "MATERIAL",
           "mp_id": "cid_1798468325692_6559",
-          "consumo": 2.38
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798468404125_7998",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31010_1071011",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798468499883_3561",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31313_1021101",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 1,
           "id": "cid_1798468547416_885",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31313_10711026",
-          "consumo": 1
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 3,
           "id": "cid_1798468560031_8907",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31212_10111233",
-          "consumo": 3
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 2,
           "id": "cid_1798468572623_2338",
-          "tipo": "MATERIAL",
           "mp_id": "mp_32424_10210116",
-          "consumo": 2
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 4,
           "id": "cid_1798468597424_6415",
-          "tipo": "MATERIAL",
           "mp_id": "mp_31212_10810233",
-          "consumo": 4
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 0.2,
           "id": "cid_1798468638131_6822",
-          "tipo": "MATERIAL",
           "mp_id": "cid_1798468637047_5388",
-          "consumo": 0.2
+          "tipo": "MATERIAL"
         },
         {
+          "consumo": 2,
           "id": "cid_1798468661156_4331",
-          "tipo": "MATERIAL",
           "mp_id": "mp_32424_10110116",
-          "consumo": 2
+          "tipo": "MATERIAL"
         },
         {
+          "cantidad": 1,
           "id": "cid_1798468689876_1242",
-          "tipo": "SERVICIO",
           "servicio_id": "cid_1798468688783_6214",
-          "cantidad": 1
+          "tipo": "SERVICIO"
         },
         {
+          "consumo": 8,
           "id": "cid_1798468733346_8441",
-          "tipo": "MATERIAL",
           "mp_id": "mp_22323_10110233",
-          "consumo": 8
+          "tipo": "MATERIAL"
         }
-      ]
+      ],
+      "id": "cid_1798467846090_5580",
+      "producto": "CHAQUETA SUPER DRY -  SAN POLO HOMBRE",
+      "referencia": "1186"
     }
   ],
   "referencia_siguiente_propio": 1187,
   "referencia_siguiente_proveedor": 2066,
   "referencias_asignadas": {
     "CAMIBUZO MANGA REDONDA": "1181",
-    "COPIA — CAMIBUZO MANGA OVER": "1182",
     "CAMICHAQUETA SAN POLO HOMBRE": "1183",
     "CHAQUETA CHALECO SAN POLO HOMBRE": "1184",
     "CHAQUETA SUPER DRY  SAN POLO HOMBRE": "1185",
-    "CHAQUETA SUPER DRY -  SAN POLO HOMBRE": "1186"
+    "CHAQUETA SUPER DRY -  SAN POLO HOMBRE": "1186",
+    "COPIA — CAMIBUZO MANGA OVER": "1182"
   },
   "servicios": [
     {
@@ -47607,7 +47607,7 @@
       "sku": "51919-1101020"
     },
     {
-      "costo_unitario": 3600,
+      "costo_unitario": 3700,
       "id": "svc_51919_1171020",
       "nombre": "SERVICIO DE CONFECCION VESTIDO NAPOLES",
       "sku": "51919-1171020"
@@ -48316,49 +48316,49 @@
       "nombre": "BORDADO ARMIN"
     },
     {
+      "costo_unitario": 25000,
       "id": "cid_1798467171447_3823",
-      "nombre": "SERVICIO CONFECCION CAMICHAQUETA SAN POLOS",
-      "costo_unitario": 25000
+      "nombre": "SERVICIO CONFECCION CAMICHAQUETA SAN POLOS"
     },
     {
+      "costo_unitario": 25000,
       "id": "cid_1798467175660_6366",
-      "nombre": "SERVICIO CONFECCION CAMICHAQUETA SAN POLOS",
-      "costo_unitario": 25000
+      "nombre": "SERVICIO CONFECCION CAMICHAQUETA SAN POLOS"
     },
     {
+      "costo_unitario": 1500,
       "id": "cid_1798467203969_4245",
-      "nombre": "BORDADO SAN POLOS MANGA",
-      "costo_unitario": 1500
+      "nombre": "BORDADO SAN POLOS MANGA"
     },
     {
+      "costo_unitario": 1500,
       "id": "cid_1798467205845_8695",
-      "nombre": "BORDADO SAN POLOS MANGA",
-      "costo_unitario": 1500
+      "nombre": "BORDADO SAN POLOS MANGA"
     },
     {
+      "costo_unitario": 25000,
       "id": "cid_1798467740226_2879",
-      "nombre": "SERVICIO CONFECCION",
-      "costo_unitario": 25000
+      "nombre": "SERVICIO CONFECCION"
     },
     {
+      "costo_unitario": 25000,
       "id": "cid_1798467740970_5894",
-      "nombre": "SERVICIO CONFECCION",
-      "costo_unitario": 25000
+      "nombre": "SERVICIO CONFECCION"
     },
     {
+      "costo_unitario": 25000,
       "id": "cid_1798467763628_2308",
-      "nombre": "SERVICIO CONFECCION CHAQUETA CHALECO SP",
-      "costo_unitario": 25000
+      "nombre": "SERVICIO CONFECCION CHAQUETA CHALECO SP"
     },
     {
+      "costo_unitario": 25000,
       "id": "cid_1798467765918_436",
-      "nombre": "SERVICIO CONFECCION CHAQUETA CHALECO SP",
-      "costo_unitario": 25000
+      "nombre": "SERVICIO CONFECCION CHAQUETA CHALECO SP"
     },
     {
+      "costo_unitario": 32000,
       "id": "cid_1798468688783_6214",
-      "nombre": "SERVICIO CONFECCION SUPERDRY SP",
-      "costo_unitario": 32000
+      "nombre": "SERVICIO CONFECCION SUPERDRY SP"
     }
   ],
   "tarifas_cif": [
